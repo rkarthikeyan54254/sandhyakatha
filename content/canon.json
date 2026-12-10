@@ -2218,6 +2218,24 @@
       "status": "published",
       "wave": 5,
       "gated": false
+    },
+    {
+      "n": 111,
+      "id": "manikkavasakar-vaigai",
+      "title": "The Night the Horses Howled",
+      "corpus": "nayanmar",
+      "tradition": "tamil-shaiva",
+      "work": "Parañjōti Munivar, Tiruvilaiyādal Purāṇam",
+      "locus": "Tiruvālavāy Kāṇṭam, chapters 58–61",
+      "stability": "regional",
+      "minAge": 9,
+      "sensitivity": ["violence"],
+      "value": "admitting a wrong and asking forgiveness",
+      "hook": "A minister sets out to buy horses. By dawn, the king’s new stables are empty, and a woman who sells pittu has a part to play in saving Madurai.",
+      "festivals": [],
+      "status": "in-review",
+      "wave": 5,
+      "gated": false
     }
   ]
 }
