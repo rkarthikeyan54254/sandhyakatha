@@ -1,0 +1,106 @@
+{
+  "id": "manikkavasakar-vaigai",
+  "schemaVersion": "1.0",
+  "status": "in-review",
+  "version": 1,
+  "updated": "2026-12-10",
+  "title": "The Night the Horses Howled",
+  "tease": "The king’s new horses vanish by dawn. When the Vaigai floods, a woman who sells pittu hires a labourer.",
+  "source": {
+    "corpus": "nayanmar",
+    "tradition": "tamil-shaiva",
+    "work": "Parañjōti Munivar, Tiruvilaiyādal Purāṇam",
+    "locus": "Tiruvālavāy Kāṇṭam, chapters 58–61",
+    "stability": "regional",
+    "traditionNote": "This Naalvar companion follows the Tamil sacred plays of Madurai. Manikkavasakar’s Tiruvācakam also sings of the jackals turned into horses and of Śiva carrying earth for Vandi in return for pittu.",
+    "checkedAgainst": [
+      "Parañjōti Munivar, Tiruvilaiyādal Purāṇam, Tiruvālavāy Kāṇṭam 58–61, Tamil text, Project Madurai pmuni0497, https://www.projectmadurai.org/pm_etexts/utf8/pmuni0497.html",
+      "Tiruvācakam, Kīrttit Tiru Akaval, English translation, Project Madurai pmuni0659, https://www.projectmadurai.org/pm_etexts/utf8/pmuni0659.html"
+    ],
+    "variants": [
+      {
+        "differs": "Where the king meets the minister after the riverbank miracle.",
+        "tellings": "Parañjōti places the encounter at Śiva’s temple. The telling recorded in Letters from Sri Ramanasramam, letter 146, has the king visit Pittuvani Ammaiyar’s home along the way.",
+        "weTell": "The temple encounter in Parañjōti’s Tamil account."
+      }
+    ],
+    "sourcing": [
+      { "claim": "The Pandya king sends his minister to buy horses. Śiva becomes his teacher at Tirupperundurai, under the kurundai tree, and the royal wealth goes to temple service.", "locus": "Chapter 58, verses 2713–2798; 3053" },
+      { "claim": "Śiva turns jackals into horses and delivers them as a horseman. The horses return to their jackal forms at night and the minister is punished again.", "locus": "Chapters 59–60, verses 2799–2991; 3054" },
+      { "claim": "The Vaigai rises. The city is ordered to build up the bank and Śiva takes on Vandi’s share in return for pittu.", "locus": "Chapters 60–61; 2992–2996 and 3055" },
+      { "claim": "The king strikes the labourer and the blow is felt by others, including the king. Śiva fills the breach with a basket of earth, vanishes and explains his actions. The king later wonders whether he and all living beings belong to Śiva’s body.", "locus": "Chapter 61, verses 3040–3057 and 3070–3071" },
+      { "claim": "The king finds Manikkavasakar at Śiva’s temple, bows, asks forgiveness and asks him to resume his duties. The saint asks leave to go to Tillai (Chidambaram) and the king sees him off.", "locus": "Chapter 61, verses 3058–3068" },
+      { "claim": "The saint’s hymns remember both the jackal transformation and the carrying of earth for Vandi’s pittu.", "locus": "Tiruvācakam, Kīrttit Tiru Akaval, lines 21–60 in Project Madurai pmuni0659" }
+    ]
+  },
+  "audience": {
+    "minAge": 9,
+    "sensitivity": ["violence"],
+    "gated": false,
+    "careNote": "The king punishes his minister and strikes a labourer with a cane. The telling keeps the blow brief."
+  },
+  "values": ["admitting a wrong and asking forgiveness"],
+  "themes": ["nayanmar", "tamil"],
+  "characters": [
+    { "ref": "Manikkavasakar", "role": "lead" },
+    { "ref": "Śiva", "role": "present" },
+    { "ref": "Vandi", "role": "present" }
+  ],
+  "lengths": {
+    "short": {
+      "minutes": 3,
+      "blocks": [
+        { "t": "p", "text": "The Pandya king gave his minister «Manikkavasakar» gold to buy horses. On the way, he stopped at «Tirupperundurai». Under a kurundai tree, he found a teacher." },
+        { "t": "p", "text": "The teacher was «Śiva». «Manikkavasakar» became his disciple and spent the gold on temple service. When the king called him back to «Madurai», he had no horses to bring." },
+        { "t": "p", "text": "He asked «Śiva» for help. The king had his minister punished while he waited for the horses." },
+        { "t": "p", "text": "Then a horseman rode into the city with a fine herd. The king had the horses put in his stables. The horseman was «Śiva», and the horses he had brought were jackals he had changed into horses." },
+        { "t": "beat" },
+        { "t": "p", "text": "That night the royal stables filled with howls. The jackals had taken back their own shapes. They ran away, and the furious king had «Manikkavasakar» punished again." },
+        { "t": "p", "text": "Then the «Vaigai» rose. Water poured into the city, and the king ordered the people to build up the riverbank. An old woman named «Vandi» had nobody to do her share." },
+        { "t": "p", "text": "A labourer offered to work for some of the «pittu» she sold. She fed him, and he went down to the river. When the king came to inspect the bank, «Vandi»’s stretch was still unfinished and the labourer had lain down." },
+        { "t": "p", "text": "The king struck him with his cane. The king felt the blow on his own back. All around him, others felt it too." },
+        { "t": "beat" },
+        { "t": "p", "text": "The labourer tipped a basket of earth into the gap. The bank rose, and the labourer vanished. Then the voice of «Śiva» told the king who had brought the horses, who had carried earth for «Vandi», and why he had come to help «Manikkavasakar»." },
+        { "t": "p", "text": "The king went looking for the minister he had punished. He found him at the temple of «Śiva» and asked for forgiveness." },
+        { "t": "slow", "text": "And there, the king bowed at his minister’s feet." }
+      ]
+    },
+    "full": {
+      "minutes": 6,
+      "blocks": [
+        { "t": "p", "text": "The Pandya king needed horses for his army. He gave his minister «Manikkavasakar» gold from the royal treasury and sent him to buy them. The king would wait in «Madurai» for the horses to come." },
+        { "t": "p", "text": "On the way, the minister stopped at «Tirupperundurai». There he saw a teacher sitting under a kurundai tree. He went to him, bowed and received his teaching." },
+        { "t": "p", "text": "The teacher under the tree was «Śiva». «Manikkavasakar» became his disciple and spent the wealth he had brought on the temple and its service. The king’s horses had still to be bought, and the gold for buying them had already been spent." },
+        { "t": "p", "text": "The king called his minister back. «Manikkavasakar» turned to «Śiva» for help and told the king the horses would come. The king had him punished while he waited for the horses he had paid for." },
+        { "t": "beat" },
+        { "t": "p", "text": "Then a herd of fine horses came into «Madurai». A horseman led them to the king, who accepted the animals and had them tied up in the royal stables. With the horses delivered, he let his minister go." },
+        { "t": "p", "text": "The horseman was «Śiva». To help his disciple, he had gathered jackals and changed them into horses. He had brought them right up to the king himself." },
+        { "t": "p", "text": "That night, the creatures in the stables took back their own shapes. The king had been expecting the sounds of horses. What came out of his stables were the howls of jackals." },
+        { "t": "p", "text": "The jackals ran away in the dark. When the king learned what had happened, he blamed «Manikkavasakar». He ordered that the minister be punished again." },
+        { "t": "beat" },
+        { "t": "p", "text": "Then the «Vaigai» began to rise. The river pushed into «Madurai». The king ordered the people to carry earth down to the river and build the banks higher before more water came through." },
+        { "t": "p", "text": "Each household had a stretch of bank to raise. So did «Vandi», an old woman who earned her living selling a steamed rice-flour dish called «pittu». She had nobody to carry the earth for her and no money to hire a worker." },
+        { "t": "p", "text": "A labourer came to her. He offered to take on her stretch of bank if she would give him some «pittu» to eat. «Vandi» fed him, and he went down to the river to take her place." },
+        { "t": "p", "text": "The king came down to see how the work was going. People were bringing earth to the riverbank, but there was still a gap in the stretch assigned to «Vandi». The man she had hired had lain down instead of filling it." },
+        { "t": "p", "text": "The king raised his cane and struck the labourer across the back. At once the king felt the blow on his own back. Those around him felt it too. Each felt as though the cane had landed on them." },
+        { "t": "beat" },
+        { "t": "p", "text": "The labourer tipped a basket of earth into the opening. The bank rose, and the labourer vanished. Then the king and the people heard the voice of «Śiva»." },
+        { "t": "p", "text": "It was «Śiva» who had brought the horses to the king. It was «Śiva» who had come to «Vandi», eaten her «pittu» and carried her earth. He had come to relieve the suffering of his devotee and to show the king who his minister was." },
+        { "t": "p", "text": "The king went to look for «Manikkavasakar». He found him at the temple of «Śiva» and fell at his feet." },
+        { "t": "p", "text": "The king had called him to account for horses and gold. Now he spoke of the harm he himself had done. He asked the minister to forgive him and to come back to govern as he had before." },
+        { "t": "p", "text": "«Manikkavasakar» asked the king to go on ruling. He himself had been called by «Śiva» to Tillai, the place we call Chidambaram. He asked the king for leave to go there." },
+        { "t": "p", "text": "The king followed him as far as the edge of the city. There he bowed again and took leave of the man he had sent out to buy horses." },
+        { "t": "slow", "text": "There, at the edge of the city, the king let him go." }
+      ]
+    }
+  },
+  "close": {
+    "question": "When have you found it hard to go back and say you were wrong?",
+    "seed": "The king could give an order from his palace. To ask forgiveness, he went himself.",
+    "ifTheyAsk": [
+      { "q": "Were the horses really jackals?", "a": "In the Tamil telling, Śiva gives the jackals the shape of horses and leads them to the king. The night in the stables is when that gift comes undone and they return to their own forms." },
+      { "q": "Why did the king feel the blow?", "a": "The labourer was Śiva. In the poem the blow is felt far beyond the person the king meant to strike. The king himself later wonders aloud whether he and all living beings belong to Śiva’s own body." },
+      { "q": "Where can I find Manikkavasakar’s songs?", "a": "The Tiruvācakam is part of the eighth Tirumurai. In the hymn called Kīrttit Tiru Akaval, Manikkavasakar remembers both the jackals and the earth carried in exchange for Vandi’s pittu." }
+    ]
+  }
+}

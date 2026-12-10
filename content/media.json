@@ -1617,6 +1617,23 @@
         }
       }
     },
+    "manikkavasakar-vaigai": {
+      "canonStatus": "in-review",
+      "storyVersion": 1,
+      "image": {
+        "status": "approved",
+        "type": "illustration",
+        "file": "/media/stories/manikkavasakar-vaigai/hero.webp",
+        "reviewedBy": "codex-art-review",
+        "reviewedOn": "2026-12-10"
+      },
+      "voiceover": {
+        "en": {
+          "status": "not_started",
+          "file": null
+        }
+      }
+    },
     "shatrughna-ramayana-song": {
       "canonStatus": "published",
       "storyVersion": 1,

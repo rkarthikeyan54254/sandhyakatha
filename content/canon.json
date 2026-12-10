@@ -2218,6 +2218,24 @@
       "status": "published",
       "wave": 5,
       "gated": false
+    },
+    {
+      "n": 111,
+      "id": "manikkavasakar-vaigai",
+      "title": "The Night the Horses Howled",
+      "corpus": "nayanmar",
+      "tradition": "tamil-shaiva",
+      "work": "Parañjōti Munivar, Tiruvilaiyādal Purāṇam",
+      "locus": "Tiruvālavāy Kāṇṭam, chapters 58–61",
+      "stability": "regional",
+      "minAge": 9,
+      "sensitivity": ["violence"],
+      "value": "admitting a wrong and asking forgiveness",
+      "hook": "The king’s new horses vanish by dawn. When the Vaigai floods, a woman who sells pittu hires a labourer.",
+      "festivals": [],
+      "status": "in-review",
+      "wave": 5,
+      "gated": false
     }
   ]
 }
