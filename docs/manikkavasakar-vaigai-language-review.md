@@ -2,6 +2,8 @@
 
 Tamil and Hindi review copy for `manikkavasakar-vaigai`, canonical version 1. Human language-editor, read-aloud and source-fidelity approvals are pending. The two versions in each language are separately written. The story follows the Tamil *Tiruvilaiyādal Purāṇam* chapters 58–61. The numbered claims in the canonical JSON cover the commission and initiation, the horses, the flood and Vandi’s wages, the shared blow, the king’s apology, and the echoes of the two episodes in the *Tiruvācakam*.
 
+The complete review editions are [Tamil JSON](review-drafts/manikkavasakar-vaigai/ta-IN.json) and [Hindi JSON](review-drafts/manikkavasakar-vaigai/hi-IN.json). They include the closing seed, three parent answers, and paragraph-to-source mappings. Review the rendered short and full versions in each language, record the actual elapsed seconds for each, and confirm native voice and source fidelity separately. Reviewers can record their name, date, findings, and timings in PR #40. The draft JSON lives outside the public locale directory while the English story is in review. On approval, update the source blob to the published canonical revision before applying the locale locks.
+
 ## தமிழ்
 
 ### குதிரை லாயத்தில் கேட்ட ஊளை
