@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-21",
+  "generated": "2026-12-14",
   "locales": {
     "hi-IN/abhimanyu-spiral": {
       "sourceVersion": 2,
@@ -250,6 +250,11 @@
       "sourceVersion": 2,
       "status": "approved",
       "hash": "baf006b78b1646ea"
+    },
+    "hi-IN/manikkavasakar-vaigai": {
+      "sourceVersion": 1,
+      "status": "approved",
+      "hash": "39b01993c90dee37"
     },
     "hi-IN/markandeya-leaf": {
       "sourceVersion": 1,
@@ -725,6 +730,11 @@
       "sourceVersion": 2,
       "status": "approved",
       "hash": "023703fb53907bcc"
+    },
+    "ta-IN/manikkavasakar-vaigai": {
+      "sourceVersion": 1,
+      "status": "approved",
+      "hash": "0db94858849c35e0"
     },
     "ta-IN/markandeya-leaf": {
       "sourceVersion": 1,

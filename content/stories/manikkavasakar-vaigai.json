@@ -1,12 +1,14 @@
 {
   "id": "manikkavasakar-vaigai",
   "schemaVersion": "1.0",
-  "status": "in-review",
+  "status": "published",
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "title": "The Night the Horses Howled",
   "tease": "The king’s new horses vanish by dawn. When the Vaigai floods, a woman who sells pittu hires a labourer.",
   "source": {
+    "reviewedBy": "Rama",
+    "reviewedOn": "2026-12-14",
     "corpus": "nayanmar",
     "tradition": "tamil-shaiva",
     "work": "Parañjōti Munivar, Tiruvilaiyādal Purāṇam",

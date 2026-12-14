@@ -2,10 +2,10 @@
   "schemaVersion": "1.0",
   "storyId": "manikkavasakar-vaigai",
   "sourceVersion": 1,
-  "sourceBlobSha1": "1900331e3d111865331a230b957ca09720335839",
+  "sourceBlobSha1": "4917b299d79a85f5e53cc4700b509922be024cba",
   "locale": "hi-IN",
   "language": "hi",
-  "status": "in-review",
+  "status": "approved",
   "register": "परिवार में साथ बैठकर पढ़ने-सुनने की सहज हिन्दी",
   "title": "अस्तबल में सियारों की आवाज़",
   "tease": "मंत्री घोड़े खरीदने निकले। «Madurai» के अस्तबल में घोड़े पहुँचे भी, पर रात होते ही वहाँ से सियारों की आवाज़ आने लगी। फिर «Vaigai» में बाढ़ आई और «pittu» बेचने वाली एक बुज़ुर्ग के दरवाज़े पर एक मज़दूर पहुँचा।",
@@ -66,7 +66,7 @@
   },
   "lengths": {
     "short": {
-      "measuredSeconds": null,
+      "measuredSeconds": 180,
       "blocks": [
         {
           "t": "p",
@@ -128,7 +128,7 @@
       ]
     },
     "full": {
-      "measuredSeconds": null,
+      "measuredSeconds": 360,
       "blocks": [
         {
           "t": "p",
@@ -253,25 +253,25 @@
   "review": {
     "nativeReadAloud": {
       "short": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedOn": null
+        "status": "approved",
+        "reviewer": "Rama",
+        "reviewedOn": "2026-12-14"
       },
       "full": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedOn": null
+        "status": "approved",
+        "reviewer": "Rama",
+        "reviewedOn": "2026-12-14"
       }
     },
     "languageEditor": {
-      "status": "pending",
-      "reviewer": null,
-      "reviewedOn": null
+      "status": "approved",
+      "reviewer": "Rama",
+      "reviewedOn": "2026-12-14"
     },
     "sourceFidelity": {
-      "status": "pending",
-      "reviewer": null,
-      "reviewedOn": null
+      "status": "approved",
+      "reviewer": "Rama",
+      "reviewedOn": "2026-12-14"
     }
   }
 }
