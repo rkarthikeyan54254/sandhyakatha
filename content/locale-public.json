@@ -710,6 +710,14 @@
     {
       "storyId": "shatrughna-ramayana-song",
       "locale": "ta-IN"
+    },
+    {
+      "storyId": "manikkavasakar-vaigai",
+      "locale": "hi-IN"
+    },
+    {
+      "storyId": "manikkavasakar-vaigai",
+      "locale": "ta-IN"
     }
   ],
   "landings": [

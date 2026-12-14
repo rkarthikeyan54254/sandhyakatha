@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-21",
+  "generated": "2026-12-14",
   "stories": {
     "abhimanyu-spiral": {
       "version": 2,
@@ -250,6 +250,11 @@
       "version": 2,
       "status": "published",
       "hash": "939e3c591677cdca"
+    },
+    "manikkavasakar-vaigai": {
+      "version": 1,
+      "status": "published",
+      "hash": "7da9d85151063195"
     },
     "markandeya-leaf": {
       "version": 1,

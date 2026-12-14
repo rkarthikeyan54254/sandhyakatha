@@ -3924,6 +3924,54 @@
     "gloss": "Sacred grass used in Vālmīki’s protective rite for Sītā’s newborn sons.",
     "aliases": []
   },
+  "Manikkavasakar": {
+    "id": "manikkavasakar",
+    "native": { "taml": "மாணிக்கவாசகர்", "deva": "माणिक्कवाचकर" },
+    "say": "MAA-nik-kuh-VAA-suh-gur",
+    "kind": "person",
+    "gloss": "Tamil Śaiva poet-saint of the Naalvar, whose Tiruvācakam forms part of the eighth Tirumurai.",
+    "aliases": ["Manikkavacakar"]
+  },
+  "Vandi": {
+    "id": "vandi",
+    "native": { "taml": "வந்தி", "deva": "वन्दि" },
+    "say": "VUN-dee",
+    "kind": "person",
+    "gloss": "The pittu seller for whom Śiva carried earth to the Vaigai.",
+    "aliases": []
+  },
+  "Tirupperundurai": {
+    "id": "tirupperundurai",
+    "native": { "taml": "திருப்பெருந்துறை", "deva": "तिरुप्पेरुन्दुरै" },
+    "say": "tee-roop-peh-roon-THOO-rye",
+    "kind": "place",
+    "gloss": "The sacred place where Śiva came as Manikkavasakar’s teacher.",
+    "aliases": []
+  },
+  "Madurai": {
+    "id": "madurai",
+    "native": { "taml": "மதுரை", "deva": "मदुरै" },
+    "say": "muh-DOO-rye",
+    "kind": "place",
+    "gloss": "The Pandya capital in the sacred plays of Śiva.",
+    "aliases": []
+  },
+  "Vaigai": {
+    "id": "vaigai",
+    "native": { "taml": "வைகை", "deva": "वैगै" },
+    "say": "VY-guy",
+    "kind": "place",
+    "gloss": "The river that flows through Madurai.",
+    "aliases": []
+  },
+  "pittu": {
+    "id": "pittu",
+    "native": { "taml": "பிட்டு", "deva": "पिट्टु" },
+    "say": "PIT-too",
+    "kind": "term",
+    "gloss": "A steamed rice-flour dish offered by Vandi to Śiva.",
+    "aliases": []
+  },
   "Śrāvaṇa": {
     "id": "shravana-month",
     "native": {
