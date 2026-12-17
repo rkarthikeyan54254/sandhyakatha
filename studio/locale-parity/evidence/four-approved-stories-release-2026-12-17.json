@@ -1,5 +1,5 @@
 {
-  "status": "approved-preparing-release",
+  "status": "live-verified",
   "reviewer": "rama",
   "reviewedOn": "2026-12-17",
   "userStatement": "All four reviewed and approved. Āṇḍāḷ and Nandanār are 3 minutes Short and 6 minutes Full in Tamil and Hindi.",
@@ -169,5 +169,141 @@
       "fullSeconds": 360,
       "timingProvenance": "2026-10-14"
     }
-  ]
+  ],
+  "verifiedAt": "2026-12-17T16:24:01Z",
+  "releaseCommit": "21cfdca58a8e7c017ac4f4f2de0359c99df667c4",
+  "localChecks": {
+    "build": "passed",
+    "strictContentValidation": "passed",
+    "testsPassed": 227,
+    "designParity": "passed",
+    "generatedPagesVerified": 12
+  },
+  "production": {
+    "nativeReaderDocumentsVerified": 8,
+    "origin": "https://sandhyakatha.com",
+    "commit": "21cfdca58a8e7c017ac4f4f2de0359c99df667c4",
+    "pages": [
+      {
+        "route": "/s/andal-garland/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "86d70a6782a9a7bfdfa7fc623ca28b357faa6434a038e278b4ad7ce9338f6a4d",
+        "shortSha256": "e6a285944047e49cb02d715291cdf5485016d287253ada1f6c5637f5c9a2acf3"
+      },
+      {
+        "route": "/s/andal-garland/ta/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "9372f7ba503d301261c7d00f87daf5ac35a7bfb3d0b681d753cc1925340baf2a",
+        "shortSha256": "25c8f2d6be65252c43a853ec870b10330085d286836fbd8db847b64bc7a5264b"
+      },
+      {
+        "route": "/s/andal-garland/hi/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "49a8c6689cb2a926df0f820eeb606db138395f44e65754148e4ff9e65bf25cce",
+        "shortSha256": "42641bcd760337f2e038c688bfb67cc0fda68d0cb81b7ffc5b71236fbb49ae6c"
+      },
+      {
+        "route": "/s/nammalvar-silence/",
+        "version": 3,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "4a160392a2c361e15b753bb2754136695b8e188f34522e6edea8159ceb047832",
+        "shortSha256": "0784442040bf679efd556518c66651bbdf8385981c5238cc8260d3769cfcaba2"
+      },
+      {
+        "route": "/s/nammalvar-silence/ta/",
+        "version": 3,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "31c1096aaf4b8fa695f8f3d0a81b312ea4126eb6aa1bcfed26c0f22672a07c98",
+        "shortSha256": "2284edaebb2b86f840df9f4578b8c5dcece5526ac2d0146377516777ea2391e9"
+      },
+      {
+        "route": "/s/nammalvar-silence/hi/",
+        "version": 3,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "9d26441f74bd99a3dbde70a5a6d2f8ca8e009dcbfe09481b4dbe2431cf7ca20e",
+        "shortSha256": "8640b460299b2941a2a4b54c8cb6ebb4fb2e736d7a3bbd91e540ae3d2aa7ad81"
+      },
+      {
+        "route": "/s/nandanar-bull/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "9b85ddafaf8ac39b190add3524e944de2e8d50e3fd9553843f2849e603919682",
+        "shortSha256": "ed9fa2af646f31cf7829f88aa274ed47fa072d4b81d8280877b3b7f425c1d63b"
+      },
+      {
+        "route": "/s/nandanar-bull/ta/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "11cf87b6351addc71f12b40d3cbb0ddc79aa876503acf97cb9229d22578998a4",
+        "shortSha256": "549f52899e2dbc1c27bcd721288b62b8a29269cd16e3320b347a97808abdd605"
+      },
+      {
+        "route": "/s/nandanar-bull/hi/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "fc5f6cce60044cb3c56940cec69dc44eae558683e77d8d330adc36ad3c46d2c8",
+        "shortSha256": "1d0754ed9cc60dafb0ebb903a87872d50c280a44f592089de6e018eef51510a3"
+      },
+      {
+        "route": "/s/three-in-doorway/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "373c8ca7e48cca4af623abb3fd06b185efc2ee12729b3b9c5062a70b8de123dd",
+        "shortSha256": "e86619c27575d9f7774945a370766b62d9b603a521eb71982fbb24194da2fb53"
+      },
+      {
+        "route": "/s/three-in-doorway/ta/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "f18818f61cb559e43ec5f2c403e79decd4e8053ce673a589f29033e4cb94a324",
+        "shortSha256": "91e1c851db61fe00f80fbf6e9f5b32df83aabfbf3c8d1cbdd2f535d1c8f836a5"
+      },
+      {
+        "route": "/s/three-in-doorway/hi/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "f9fe0a41a6ffb0be79b4371b2f355b5c31b2508a8cdfee9d3619c8142f70d4a8",
+        "shortSha256": "b152d62888bffa02475dfeb65cd1d1981ed82f6da88e59e972b16f473df5c493"
+      }
+    ]
+  }
 }

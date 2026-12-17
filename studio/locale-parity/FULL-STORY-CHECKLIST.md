@@ -7,15 +7,17 @@ Finish the Full tellings in English, Tamil, and Hindi. Keep Short available duri
 | Measure | Count |
 | --- | ---: |
 | Published stories in the catalog | 96 |
-| Stories with both Tamil and Hindi Full available | 37 |
-| Stories still missing both Tamil and Hindi Full | 59 |
-| Missing Tamil Full editions | 59 |
-| Missing Hindi Full editions | 59 |
-| Native Full editions published in this batch | 6 |
+| Stories with both Tamil and Hindi Full available | 41 |
+| Stories still missing both Tamil and Hindi Full | 55 |
+| Missing Tamil Full editions | 55 |
+| Missing Hindi Full editions | 55 |
+| Native Full editions published in the four-story release | 8 |
 
-The published-content counts come from GitHub main. A saved draft or approval advances review while the production count changes only after publication. [Catalog on main](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/canon.json) · [Tracked legacy gaps](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/locale-parity-baseline.json)
+The counts reflect the published catalog and the verified release on 17 December. [Catalog on main](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/canon.json) · [Tracked legacy gaps](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/locale-parity-baseline.json)
 
 ## Published and verified on 17 December
+
+### The Eye of the Bird, Govardhana, and Bhīma
 
 - [x] **The Eye of the Bird** — [English](https://sandhyakatha.com/s/birds-eye/) · [Tamil](https://sandhyakatha.com/s/birds-eye/ta/) · [Hindi](https://sandhyakatha.com/s/birds-eye/hi/)
 - [x] **The Mountain Held Up by Sticks** — [English](https://sandhyakatha.com/s/govardhana/) · [Tamil](https://sandhyakatha.com/s/govardhana/ta/) · [Hindi](https://sandhyakatha.com/s/govardhana/hi/)
@@ -23,18 +25,14 @@ The published-content counts come from GitHub main. A saved draft or approval ad
 
 All nine pages open on the six-minute Full telling. Short remains selectable. The six native editions also serve the approved Full text through the in-app reader. [Production verification](evidence/approved-full-release-2026-12-17.json) · [PR #42](https://github.com/rkarthikeyan54254/sandhyakatha/pull/42)
 
-## Stories in progress
+### Āṇḍāḷ, Nammāḻvār, Nandanār, and the three Āḻvārs
 
-The four editions below have human approval in English, Tamil, and Hindi. This release includes the eight native Full tellings and keeps Short selectable. [Release record](evidence/four-approved-stories-release-2026-12-17.json) · [Source decisions](evidence/four-approved-stories-sources-2026-12-17.md)
+- [x] **Āṇḍāḷ Wears It First** — [English](https://sandhyakatha.com/s/andal-garland/) · [Tamil](https://sandhyakatha.com/s/andal-garland/ta/) · [Hindi](https://sandhyakatha.com/s/andal-garland/hi/)
+- [x] **Sixteen Years Without a Word** — [English](https://sandhyakatha.com/s/nammalvar-silence/) · [Tamil](https://sandhyakatha.com/s/nammalvar-silence/ta/) · [Hindi](https://sandhyakatha.com/s/nammalvar-silence/hi/)
+- [x] **Nandanār and the Bull** — [English](https://sandhyakatha.com/s/nandanar-bull/) · [Tamil](https://sandhyakatha.com/s/nandanar-bull/ta/) · [Hindi](https://sandhyakatha.com/s/nandanar-bull/hi/)
+- [x] **Three in a Doorway** — [English](https://sandhyakatha.com/s/three-in-doorway/) · [Tamil](https://sandhyakatha.com/s/three-in-doorway/ta/) · [Hindi](https://sandhyakatha.com/s/three-in-doorway/hi/)
 
-| Story | English Full | Tamil Full | Hindi Full | Remaining before done |
-| --- | --- | --- | --- | --- |
-| Āṇḍāḷ Wears It First · `andal-garland` | v2 approved | Approved and newly timed | Approved and newly timed | Included in the release. Verify the live pages. |
-| Sixteen Years Without a Word · `nammalvar-silence` | v3 approved | Approved, prior timing retained | Approved, prior timing retained | Included in the release. Verify the live pages. |
-| Nandanār and the Bull · `nandanar-bull` | v2 approved | Approved and newly timed | Approved and newly timed | Included in the release. Verify the live pages. |
-| Three in a Doorway · `three-in-doorway` | v2 approved | Approved, prior timing retained | Approved, prior timing retained | Included in the release. Verify the live pages. |
-
-[Human approvals and durations](evidence/full-catalog-review-2026-12-17.json) · [Release verification](evidence/approved-full-release-2026-12-17.json)
+All twelve pages open on the six-minute Full telling with the three-minute Short selectable. The eight native editions also serve both approved tellings through the in-app reader data. [Production verification](evidence/four-approved-stories-release-2026-12-17.json) · [Source decisions](evidence/four-approved-stories-sources-2026-12-17.md)
 
 ## Checklist for each story
 
@@ -47,7 +45,7 @@ The four editions below have human approval in English, Tamil, and Hindi. This r
 
 ## Stories awaiting Full drafts in Tamil and Hindi
 
-Check off a story when the entire per-story checklist is done. The four active stories are listed above.
+Check off a story when the entire per-story checklist is done.
 
 ### Rāmāyaṇa
 
@@ -141,7 +139,7 @@ Check off a story when the entire per-story checklist is done. The four active s
 
 - [x] Record the Full-first rollout order.
 - [x] Save the first six native Full approvals, with durations attached where reported.
-- [ ] Bring all 59 outstanding stories through the per-story checklist.
+- [ ] Bring all 55 outstanding stories through the per-story checklist.
 - [ ] Resolve Guha's seven-minute English Full and the 32 parent-question count differences flagged by the rollout audit.
 - [ ] Pass `node scripts/locale-parity-gates.mjs --full-catalog` on the release checkout.
 - [ ] Verify all public story links and the parent-gated reader paths in English, Tamil, and Hindi.
