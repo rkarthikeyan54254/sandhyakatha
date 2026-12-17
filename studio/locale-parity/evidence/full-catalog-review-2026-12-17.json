@@ -1,0 +1,88 @@
+{
+  "reviewedBy": "rama",
+  "reviewedOn": "2026-12-17",
+  "userStatement": "all reviewed and approved.",
+  "scope": "The English Govardhana Full proposal and the Hindi and Tamil Full drafts of The Tail Bhīma Could Not Lift. The earlier receipt supplies timing for the four previously approved native drafts.",
+  "english": {
+    "path": "studio/locale-parity/full-drafts/en/govardhana.json",
+    "proof": "studio/locale-parity/full-drafts/govardhana-en-review.html",
+    "proofSha256": "80bf76503fb32307b3ff89bbcd8c965c9eea0756e58e78e6598fa016092ba9ed",
+    "beforeSourcePin": "ef893bbab543f14731dbc77d3ed32babe0ea2840",
+    "stagedSourcePin": "2a1613353f6b2a2bdc3e9af623b2ca7d5e885af4",
+    "fullRenditionSha256": "7795f0db77db0f084e2e3747c66250eea5c66bb21e5e3008a0aa96d3365634e3"
+  },
+  "nativeProofs": [
+    {
+      "path": "studio/locale-parity/birds-eye-govardhana-review.html",
+      "sha256": "6e2e907f767edfc68caefd354ef45df34d2ceb1d0ce1a9335abcd4e09e089135"
+    },
+    {
+      "path": "studio/locale-parity/full-drafts/hanuman-tail-review.html",
+      "sha256": "20112fdef576d110a2d17e200d18279039d42f853f89574cf796b1a94758f3a8"
+    }
+  ],
+  "native": [
+    {
+      "path": "studio/locale-parity/full-drafts/ta/birds-eye.json",
+      "reviewedFrom": "studio/locale-parity/review-drafts/ta/birds-eye.json",
+      "priorHash": "668936969024c019",
+      "candidateHash": "d476b141da624ea0",
+      "sourceBlobSha1": "634d0f3d0bd3bd268f4133574d8a8518fef7ae78",
+      "fullRenditionSha256": "a3cd77be3f9b920cf188b2cc620b87c813e050b164eae3966b8e9c4458b7a225",
+      "measuredSeconds": 360
+    },
+    {
+      "path": "studio/locale-parity/full-drafts/hi/birds-eye.json",
+      "reviewedFrom": "studio/locale-parity/review-drafts/hi/birds-eye.json",
+      "priorHash": "ccb8aeeadf799fb1",
+      "candidateHash": "a014184d6ecff794",
+      "sourceBlobSha1": "634d0f3d0bd3bd268f4133574d8a8518fef7ae78",
+      "fullRenditionSha256": "936d6385103f00303d049fa5e47658c9ff34411a4718ab1dc983d872206b6b6e",
+      "measuredSeconds": 360
+    },
+    {
+      "path": "studio/locale-parity/full-drafts/ta/govardhana.json",
+      "reviewedFrom": "studio/locale-parity/review-drafts/ta/govardhana.json",
+      "priorHash": "b61fab9a3673883d",
+      "candidateHash": "b8529e922b1653fd",
+      "sourceBlobSha1": "2a1613353f6b2a2bdc3e9af623b2ca7d5e885af4",
+      "fullRenditionSha256": "75e0a8de47e470d138895a944e9bf3adab51d981c257a47aad1964c4f547b15c",
+      "measuredSeconds": 360
+    },
+    {
+      "path": "studio/locale-parity/full-drafts/hi/govardhana.json",
+      "reviewedFrom": "studio/locale-parity/review-drafts/hi/govardhana.json",
+      "priorHash": "3dad4205449510ef",
+      "candidateHash": "a6001b002d6bed28",
+      "sourceBlobSha1": "2a1613353f6b2a2bdc3e9af623b2ca7d5e885af4",
+      "fullRenditionSha256": "9d19af198a1c02376abeebe0a23235da4010503d308e3f571969565d6ae839fe",
+      "measuredSeconds": 360
+    },
+    {
+      "path": "studio/locale-parity/full-drafts/ta/hanuman-tail.json",
+      "reviewedFrom": "studio/locale-parity/full-drafts/ta/hanuman-tail.json",
+      "priorHash": "0b385e6cede2f91c",
+      "candidateHash": "a1853c41ed2b9f16",
+      "sourceBlobSha1": "d5a9cd790aaa5b0d9b4e674069710061f9178389",
+      "fullRenditionSha256": "7fd39d09369e28a2038d078b0bb03ef15a8a301a2c2de29f03b2ea6d0d4ae515",
+      "measuredSeconds": 360,
+      "preTimingCandidateHash": "0b385e6cede2f91c"
+    },
+    {
+      "path": "studio/locale-parity/full-drafts/hi/hanuman-tail.json",
+      "reviewedFrom": "studio/locale-parity/full-drafts/hi/hanuman-tail.json",
+      "priorHash": "147ddca3ce822554",
+      "candidateHash": "033d6ac024b19b7c",
+      "sourceBlobSha1": "d5a9cd790aaa5b0d9b4e674069710061f9178389",
+      "fullRenditionSha256": "4ec6c19f45f4abbf02a79569b6e18980b5c33233bdbb0a529e10e1cdd6b17627",
+      "measuredSeconds": 360,
+      "preTimingCandidateHash": "147ddca3ce822554"
+    }
+  ],
+  "timingConfirmation": {
+    "reviewer": "rama",
+    "reviewedOn": "2026-12-17",
+    "userStatement": "Both Bhīma and Hanumān versions are 6 minutes too.",
+    "precision": "Six minutes reported at whole-minute precision for both language editions."
+  }
+}

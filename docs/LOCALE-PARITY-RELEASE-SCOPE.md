@@ -26,3 +26,18 @@ A passing release does not certify that catalog parity is complete.
 When repairing a legacy edition, author and review the missing content, obtain
 actual timing, rebind its source pin and locks, and remove the obsolete baseline
 entry. Never update an entry to cover edited content or grow the sealed set.
+
+## Full-first rollout
+
+Keep the existing Short available while the approved Full tellings roll out.
+For Bird’s Eye, Govardhana, and Bhīma and Hanumān, the published Short keeps its
+original text, its recorded duration, and its approval. The release validator
+uses a fingerprint of each retained Short and its rendered names. The English
+Govardhana Short keeps its previously published length while the revised Full
+passes the current six-minute requirement. Changes to a retained Short use the
+ordinary duration rules. Full approvals, timings, citations and locks are
+required throughout.
+
+Run `node scripts/locale-parity-gates.mjs --full-catalog` to check readiness to
+retire Short across the catalog. Verify the public pages and the parent-gated
+reader paths before removing Short.

@@ -29,3 +29,27 @@ describe('sealed legacy parity release scope',()=>{
   const shrunk=fixture([]);try{expect(releaseRenditionParityErrors(shrunk,source,edition)).toEqual(renditionParityErrors(source,edition));}finally{fs.rmSync(shrunk,{recursive:true});}
  });
 });
+
+it('retains the exact legacy Short while enforcing approval of the Full telling', () => {
+ const root = fixture([]);
+ try {
+  const story = read('content/stories/govardhana.json');
+  const doc = read('content/locales/ta/govardhana.json');
+  expect(releaseRenditionParityErrors(root, story, doc)).toEqual([]);
+  expect(runtimeRenditionKeys(root, story, doc)).toEqual(['full', 'short']);
+
+  const edited = structuredClone(doc);
+  edited.lengths.short.blocks.find(block => block.text).text += ' edited';
+  expect(releaseRenditionParityErrors(root, story, edited).join('\n')).toContain('short: measured 390s');
+
+  const changedName = structuredClone(doc);
+  changedName.displayNames['Kṛṣṇa'] += ' changed';
+  expect(releaseRenditionParityErrors(root, story, changedName).join('\n')).toContain('short: measured 390s');
+
+  const unapproved = structuredClone(doc);
+  unapproved.review.nativeReadAloud.full.status = 'pending';
+  expect(releaseRenditionParityErrors(root, story, unapproved)).toContain('full: native read-aloud lacks human approval');
+ } finally {
+  fs.rmSync(root, { recursive: true });
+ }
+});

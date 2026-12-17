@@ -50,6 +50,17 @@ describe('published rendition parity', () => {
     expect(errors).toContain('full: native read-aloud lacks human approval');
     expect(errors.join('\n')).toContain('not identical spoken text');
   });
+  it('audits approved Full independently of legacy Short timing', () => {
+    const { source, doc } = fixture();
+    doc.lengths.short.measuredSeconds = 360;
+    expect(renditionParityErrors(source, doc, { fullOnly: true })).toEqual([]);
+    expect(renditionParityErrors(source, doc)).toContain('short: measured 360s rounds to 6 min; canonical promises 3 min');
+
+    doc.lengths.full.blocks = doc.lengths.short.blocks;
+    expect(renditionParityErrors(source, doc, { fullOnly: true }).join('\n')).toContain('not identical spoken text');
+    delete doc.lengths.full;
+    expect(renditionParityErrors(source, doc, { fullOnly: true })).toContain('rendition keys (none) must match canonical full');
+  });
 });
 
 describe('release parity gate integration', () => {

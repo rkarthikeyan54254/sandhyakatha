@@ -15,6 +15,7 @@ import { join, basename } from 'node:path';
 import Ajv from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
 import { webpIntegrityProblem } from './lib/media.mjs';
+import { isRetainedEnglishShort } from './lib/release-rendition-parity.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const STRICT = process.argv.includes('--strict');
@@ -218,7 +219,8 @@ for (const file of files) {
     const spoken = Math.round(words / 110 + r.blocks.filter(b => b.t === 'beat').length * 0.05);
 
     const gate = LENGTH_GATES[len];
-    if (gate && REVIEW_READY.has(s.status) && !grandfatheredLength) {
+    const retainedShort = len === 'short' && isRetainedEnglishShort(s);
+    if (gate && REVIEW_READY.has(s.status) && !grandfatheredLength && !retainedShort) {
       if (r.minutes !== gate.minutes)
         err(where, `${s.status} ${len} must declare ${gate.minutes} minutes, not ${r.minutes}`);
       if (words < gate.minWords || words > gate.maxWords)

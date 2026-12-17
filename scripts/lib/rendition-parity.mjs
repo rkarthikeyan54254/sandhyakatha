@@ -5,13 +5,15 @@ export function humanReviewApproved(gate) {
   return !['chatgpt', 'openai', 'codex', 'astra', 'claude', 'gemini', 'copilot', 'gpt', 'llm', 'bot'].some(word => words.has(word));
 }
 
-export function renditionParityErrors(source, doc) {
+export function renditionParityErrors(source, doc, { fullOnly = false, retainShortTiming = false } = {}) {
   const errors = [];
-  const expected = Object.keys(source.lengths ?? {}).sort();
-  const actual = Object.keys(doc.lengths ?? {}).sort();
+  const keys = lengths => Object.keys(lengths ?? {}).filter(key => !fullOnly || key === 'full').sort();
+  if (fullOnly && !source.lengths?.full) return ['canonical Full telling is missing'];
+  const expected = keys(source.lengths);
+  const actual = keys(doc.lengths);
   if (JSON.stringify(expected) !== JSON.stringify(actual))
     errors.push(`rendition keys ${actual.join(',') || '(none)'} must match canonical ${expected.join(',')}`);
-  const reviews = Object.keys(doc.review?.nativeReadAloud ?? {}).sort();
+  const reviews = keys(doc.review?.nativeReadAloud);
   if (JSON.stringify(expected) !== JSON.stringify(reviews))
     errors.push(`nativeReadAloud keys ${reviews.join(',') || '(none)'} must match canonical ${expected.join(',')}`);
   for (const length of expected) {
@@ -22,7 +24,7 @@ export function renditionParityErrors(source, doc) {
     const seconds = rendition.measuredSeconds;
     if (!Number.isInteger(seconds) || seconds < 1)
       errors.push(`${length}: measured native read-aloud timing required`);
-    else if (Math.round(seconds / 60) !== source.lengths[length].minutes)
+    else if (Math.round(seconds / 60) !== source.lengths[length].minutes && !(length === 'short' && retainShortTiming))
       errors.push(`${length}: measured ${seconds}s rounds to ${Math.round(seconds / 60)} min; canonical promises ${source.lengths[length].minutes} min`);
     const gate = doc.review?.nativeReadAloud?.[length];
     if (!humanReviewApproved(gate))

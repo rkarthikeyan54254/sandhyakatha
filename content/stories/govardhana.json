@@ -2,17 +2,17 @@
   "id": "govardhana",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-08",
+  "version": 3,
+  "updated": "2026-12-17",
   "title": "The Mountain Held Up by Sticks",
-  "tease": "A seven-year-old holds a hill over a village for seven days. A cowherd puts his stick up to help.",
+  "tease": "The rain keeps falling. Under a hill held up by one small hand, cowherds raise their sticks to help.",
   "source": {
     "corpus": "bhagavata",
     "tradition": "sanskrit",
     "work": "Bhāgavata Purāṇa",
     "locus": "Skandha 10, chapters 24–25",
-    "stability": "stable",
-    "traditionNote": "Told the same way in the Viṣṇu Purāṇa and the Harivaṃśa. This is one of the stable ones.",
+    "stability": "variant",
+    "traditionNote": "The Bhāgavata Purāṇa tells how Kṛṣṇa lifts Govardhana with one hand to shelter Vraja for seven days. The Harivaṃśa specifies the left hand. The little finger and the cowherds’ staves are attested in devotional tellings. This edition keeps the staff scene as part of that telling.",
     "parallels": [
       {
         "work": "Viṣṇu Purāṇa",
@@ -21,42 +21,60 @@
       {
         "work": "Harivaṃśa",
         "locus": "2.16–19"
+      },
+      {
+        "work": "Vidagdha-mādhava",
+        "locus": "Act VI, 36(a)"
+      },
+      {
+        "work": "Śrī-Kṛṣṇāvatāra-līlā",
+        "locus": "XVII, vv. 325–328"
       }
     ],
     "checkedAgainst": [
       "Gita Press Bhāgavata (Hindi-Sanskrit)",
-      "Tagare, Motilal Banarsidass"
+      "Tagare, Motilal Banarsidass",
+      "Bhaktivedanta Book Trust, Śrīmad-Bhāgavatam 10.24–25",
+      "Rūpa Gosvāmin, Vidagdha-mādhava VI.36(a)",
+      "Paramānanda, Śrī-Kṛṣṇāvatāra-līlā XVII, vv. 325–328, translated by George A. Grierson"
     ],
-    "reviewedBy": "rama",
-    "reviewedOn": "2026-09-08",
     "sourcing": [
       {
         "claim": "Vraja makes an annual offering to Indra at the end of the rains",
         "locus": "Bhāg. 10.24.1–9"
       },
       {
-        "claim": "Kṛṣṇa argues the offering should go to Govardhana, which gives grass, water and shade",
-        "locus": "Bhāg. 10.24.21–25"
+        "claim": "Kṛṣṇa proposes an offering for Govardhana, the cows and the brāhmaṇas because the people make their living with cattle on the hills and in the woods.",
+        "locus": "Bhāg. 10.24.21–30"
       },
       {
-        "claim": "The elders accept and the offering is redirected; the village circumambulates the hill",
-        "locus": "Bhāg. 10.24.31–37"
+        "claim": "The elders agree. The cows are fed grass and lead the procession around the hill. Cowherd women sing from their carts.",
+        "locus": "Bhāg. 10.24.31–34"
       },
       {
-        "claim": "Indra sends destroying clouds; rain for seven days; cattle and people in danger",
-        "locus": "Bhāg. 10.25.1–12"
+        "claim": "Indra sends a violent storm. Floodwaters cover high and low ground. The cattle shiver and protect their calves, and the people ask Kṛṣṇa for shelter.",
+        "locus": "Bhāg. 10.25.1–15"
       },
       {
-        "claim": "Kṛṣṇa lifts Govardhana on the little finger of his left hand and shelters them",
-        "locus": "Bhāg. 10.25.19"
+        "claim": "Kṛṣṇa lifts Govardhana with one hand and bids the cowherds enter with their cattle. Harivaṃśa specifies the left hand, and Śrī-Kṛṣṇāvatāra-līlā specifies the little finger.",
+        "locus": "Bhāg. 10.25.19–23; Harivaṃśa 61; Śrī-Kṛṣṇāvatāra-līlā XVII.326–327"
       },
       {
-        "claim": "The cowherds support the hill with their staves",
-        "locus": "Bhāg. 10.25.20"
+        "claim": "In devotional tellings, cowherds raise their staves to help support the hill.",
+        "locus": "Vidagdha-mādhava VI.36(a); Śrī-Kṛṣṇāvatāra-līlā XVII.326"
       },
       {
-        "claim": "After seven days Indra withdraws; Kṛṣṇa replaces the hill",
-        "locus": "Bhāg. 10.25.25–30"
+        "claim": "After seven days Indra calls the clouds back. The sky clears. The community leaves with cattle, children, elders and carts. Kṛṣṇa puts Govardhana back, and his family embraces him.",
+        "locus": "Bhāg. 10.25.23–30"
+      }
+    ],
+    "reviewedBy": "rama",
+    "reviewedOn": "2026-12-17",
+    "variants": [
+      {
+        "differs": "How Kṛṣṇa holds the hill and whether the cowherds lift their staves.",
+        "tellings": "Bhāgavata Purāṇa 10.25.19 says one hand. Harivaṃśa 61 specifies the left hand. Śrī-Kṛṣṇāvatāra-līlā XVII.326–327 identifies the little finger and depicts the cowherds with their staves.",
+        "weTell": "The Bhāgavata supplies the events. The detail about the little finger and the cowherds’ staves follows the devotional telling."
       }
     ]
   },
@@ -158,7 +176,7 @@
     },
     "full": {
       "minutes": 6,
-      "words": 589,
+      "words": 659,
       "blocks": [
         {
           "t": "p",
@@ -166,37 +184,37 @@
         },
         {
           "t": "p",
-          "text": "It took a month to get ready. The rice came in on carts. The butter was churned in the big pots and carried out in the cool of the morning, and the children were told not to touch it about four hundred times."
+          "text": "The people were preparing an offering. When Kṛṣṇa saw the elders busy with the preparations, he asked what they were doing. The rains fed the grass and watered the fields, they told him. The whole village depended on that water, and this was the way they had always thanked Indra."
         },
         {
           "t": "p",
-          "text": "That year, a boy asked a question."
+          "text": "This time the question came from a boy who spent his days looking after the cows. He knew the paths they took out of the village. He knew which slopes they grazed on and where they stopped for water."
         },
         {
           "t": "p",
-          "text": "«Kṛṣṇa» was seven. He said: _whose grass do the cows eat? The mountain's. Whose water do we drink? The mountain's streams. Whose shade do we sit in all afternoon? «Govardhana»'s. So why do we never thank the mountain?_"
+          "text": "«Kṛṣṇa» asked, _Whose grass do the cows eat? The mountain's. Whose water do we drink? The mountain's streams. We spend our days on «Govardhana». Why don't we make our offering there?_"
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "The elders argued about it, and you would have argued too. Indra had been thanked for as long as anyone could remember, and nobody could say what would happen if he weren't."
+          "text": "He asked the elders to take the things they had already gathered and use them for an offering to the hill, the cows and the brāhmaṇas who tended the sacred fires."
         },
         {
           "t": "p",
-          "text": "But the boy was seven and would not let it go. And he was also — well. They knew what he was."
+          "text": "The elders agreed. Preparations went on, but this time the food was going to the hill. The cattle were given fresh grass."
         },
         {
           "t": "p",
-          "text": "So that year the food went to Govardhana. Mountains of rice, hills of butter, whole trees of banana leaf. The village walked the long way round the hill, the entire way, singing — and the cows walked it too, because nobody could think of a good reason to leave them behind."
+          "text": "The people made their offerings and walked in a procession around the hill. The cows, bulls and calves went in front. The people followed on foot and in carts, and some of the women sang as they went."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "Indra, up in the sky, was not thanked. And Indra had a temper."
+          "text": "When «Indra» found out that the people had changed the offering, he was furious. He called the storm clouds and sent them over «Vraja»."
         },
         {
           "t": "p",
@@ -204,11 +222,11 @@
         },
         {
           "t": "p",
-          "text": "It fell for a day, and then for two, and then the cattle were standing in water up to their knees, and the calves were being carried, and the children were crying, and the roofs were coming apart above them."
+          "text": "Water covered high and low ground alike. The cows shivered and bent over their calves to shield them from the storm."
         },
         {
           "t": "p",
-          "text": "The people ran to Kṛṣṇa. Because when you are frightened you run to whoever is not."
+          "text": "The people went to «Kṛṣṇa», taking their cattle with them. They asked him to find them a place out of the wind and rain."
         },
         {
           "t": "beat"
@@ -223,42 +241,46 @@
         },
         {
           "t": "p",
-          "text": "Govardhana came up out of the earth like a lid off a pot — the whole hill, with its trees and its goat paths and its streams still running down the sides of it — and he held it over the village on the little finger of his left hand, and he said, _come in._"
+          "text": "«Govardhana» came up out of the earth like a lid off a pot. In this telling, «Kṛṣṇa» held the whole hill up on the little finger of his left hand. _Come in under the hill,_ he called."
         },
         {
           "t": "p",
-          "text": "They came in. Everyone. The cows, the calves, the carts, the grandmothers, the dogs, and a truly unreasonable number of cooking pots. It was dry under there. After a while it was warm. Somebody started a fire."
+          "text": "He told them to bring their cattle and not be afraid that the hill would fall from his hand. The cows, calves, children, families and carts all came under the mountain. Outside, rain still poured down. Inside, the hill kept it off their heads, and the cattle could stand in shelter."
         },
         {
           "t": "p",
-          "text": "And they stood under the mountain and looked up at this seven-year-old holding it — and one of the cowherds, standing with the rain roaring six feet away and not touching him, thought: _he must be getting tired._"
+          "text": "The cowherds looked up at «Kṛṣṇa». They could see his little hand and the whole hill above it."
         },
         {
           "t": "p",
-          "text": "So he lifted his stick and pressed it up against the underside of the mountain. To help."
+          "text": "They lifted their sticks and held them against the underside of the mountain. They wanted to help."
         },
         {
           "t": "p",
-          "text": "And then another one did. And another."
+          "text": "The sticks stood under the mountain, held by the people who had brought their cattle in from the rain."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "Seven days. Seven days of rain, and the whole time a ring of cowherds standing with their sticks up against the roof of the world, absolutely certain they were holding it up. Changing shifts. Telling each other to mind their arms."
+          "text": "Seven days. For seven days the families and their herds stayed safely below the hill. Kṛṣṇa held it overhead all that time. He stayed there without taking food or water and did not move away while there were people and cattle to shelter."
         },
         {
           "t": "p",
-          "text": "On the eighth day the rain stopped, because Indra had run out of rain and had begun to work out what he had done. Kṛṣṇa waited until the last cow had wandered out. Then he set the hill down exactly where it had been."
+          "text": "At last «Indra» called his clouds back. The wind and rain stopped and the sun came out. «Kṛṣṇa» told the families that the floodwaters had gone down and they could come out from under the hill."
         },
         {
           "t": "p",
-          "text": "Kṛṣṇa never told them they weren't."
+          "text": "The cowherds gathered their cattle and brought their carts out into the daylight. The children and older people followed them. Once everyone was out, «Kṛṣṇa» lowered «Govardhana» to the ground where it had stood before the rain."
+        },
+        {
+          "t": "p",
+          "text": "The people came to greet «Kṛṣṇa». Some bowed and others put their arms around him. His family held him close and gave him their blessings."
         },
         {
           "t": "slow",
-          "text": "That is the part I like best. Not the lifting. The not telling."
+          "text": "For seven days the people had looked up at the hill from underneath. Now they stood together and saw the top of it under an open sky."
         }
       ]
     }
@@ -268,16 +290,16 @@
     "reason": "another story about help that looks too small to matter"
   },
   "close": {
-    "question": "Kṛṣṇa could have said, _put your sticks down, I've got it._ Why do you think he didn't?",
-    "seed": "Letting someone help you is its own kind of kindness.",
+    "question": "When you see someone doing something hard, how do you decide what you can do to help?",
+    "seed": "The cowherds gave what they had to give.",
     "ifTheyAsk": [
       {
         "q": "Was Indra bad, then?",
-        "a": "No — and it is worth saying so out loud. Indra was used to being thanked, and he stopped checking whether he had earned it. That is not a monster; that is a very ordinary way for a powerful person to go wrong. Children recognise it immediately, usually in a grown-up they know."
+        "a": "Indra sent a storm because he was angry that the people had changed their offering. After seeing Kṛṣṇa shelter them, he told the clouds to stop. In the next part of the Bhāgavata, he comes to Kṛṣṇa and acknowledges that his pride led him astray."
       },
       {
         "q": "Could a boy really lift a mountain?",
-        "a": "In the story, yes, and the story is not trying to be a report. What it is doing is putting a very large thing and a very small person in the same picture so you notice the difference. You can ask them back: what is the heaviest thing someone has ever carried for you?"
+        "a": "In the story Kṛṣṇa lifts the hill so there is room below it for people, animals and carts. The Bhāgavata says he uses one hand. Other tellings describe his little finger or the cowherds raising their sticks to help."
       }
     ]
   }

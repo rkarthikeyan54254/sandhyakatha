@@ -20,8 +20,15 @@ const read = p => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 const storyRoot = join(ROOT, 'content/stories');
 const lock = read('content/locale.lock.json');
 const publicCfg = read('content/locale-public.json');
+const fullCatalog = process.argv.includes('--full-catalog');
+const catalog = process.argv.includes('--catalog');
 const errors = [];
 const fail = m => errors.push(m);
+function renditionErrors(story, doc) {
+  if (fullCatalog) return renditionParityErrors(story, doc, { fullOnly: true });
+  if (catalog) return renditionParityErrors(story, doc);
+  return releaseRenditionParityErrors(ROOT, story, doc);
+}
 const required = [
   { locale: 'hi-IN', lang: 'hi' },
   { locale: 'ta-IN', lang: 'ta' }
@@ -41,6 +48,12 @@ for (const file of readdirSync(storyRoot).filter(x => x.endsWith('.json')).sort(
 
   published += 1;
   const sourceHash = gitBlobSha1(sourceText);
+  if (fullCatalog) {
+    if (story.lengths?.full?.minutes !== 6)
+      fail(`${story.id}: English Full telling must be six minutes`);
+    if (!story.lengths?.full?.blocks?.some(block => ['p', 'slow'].includes(block.t) && block.text?.trim()))
+      fail(`${story.id}: English Full telling has no spoken story text`);
+  }
 
   for (const { locale, lang } of required) {
     const key = `${locale}/${story.id}`;
@@ -52,7 +65,7 @@ for (const file of readdirSync(storyRoot).filter(x => x.endsWith('.json')).sort(
 
     const doc = read(rel);
     const locked = lock.locales?.[key];
-    for (const error of (process.argv.includes('--catalog') ? renditionParityErrors(story, doc) : releaseRenditionParityErrors(ROOT, story, doc))) fail(`${key}: ${error}`);
+    for (const error of renditionErrors(story, doc)) fail(`${key}: ${error}`);
 
     if (doc.status !== 'approved')
       fail(`${key}: published-story sibling is not approved`);
@@ -89,7 +102,6 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(
-  `locale parity gate: PASS — ${published} published canonical stories · ` +
-  `${checked} required Hindi/Tamil siblings approved, current and locked; new/changed editions require full parity (sealed legacy gaps tracked separately)`
-);
+const scope = fullCatalog ? 'Full tellings pass the catalog check' : catalog ? 'all renditions pass the catalog check'
+  : 'new/changed editions require full parity (sealed legacy gaps tracked separately)';
+console.log(`locale parity gate: PASS — ${published} published canonical stories · ${checked} required Hindi/Tamil siblings approved, current and locked; ${scope}`);

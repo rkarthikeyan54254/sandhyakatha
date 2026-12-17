@@ -146,26 +146,6 @@
       ]
     },
     {
-      "key": "hi-IN/birds-eye",
-      "sourceDigest": "0b2e00da1e20094bf2e42748a46b3cd61303d79605b9565e0a5e9775deae9337",
-      "editionDigest": "a2b28905628a17eb081436e8f8a357c2aea0b91b9d6873d9b47abf69e41c69da",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/birds-eye",
-      "sourceDigest": "0b2e00da1e20094bf2e42748a46b3cd61303d79605b9565e0a5e9775deae9337",
-      "editionDigest": "65614431336b65e27fa31bdd59bf4fc6d950963cafb33b4712c95a496bc053ee",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
       "key": "hi-IN/butter-rope",
       "sourceDigest": "f8eb3a689508d5fa45ef63c7737a7a0c755307fe2de83e8ff69230eb5fe33eba",
       "editionDigest": "674e2818eabe3a9e51d9e6aa11a303a15bc03262120ee7a9a28b548928fb1520",
@@ -432,26 +412,6 @@
       ]
     },
     {
-      "key": "hi-IN/govardhana",
-      "sourceDigest": "42583e1b20a5705425894d7d7919950ae1215b62dce0f464b6ee806d08f9f5fd",
-      "editionDigest": "ff94a57d2080acae229d3f3753eec9742a0f6cf2b9699d848e8afd626545524f",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 2 min"
-      ]
-    },
-    {
-      "key": "ta-IN/govardhana",
-      "sourceDigest": "42583e1b20a5705425894d7d7919950ae1215b62dce0f464b6ee806d08f9f5fd",
-      "editionDigest": "f7cbccdffb5a5d0c8c314fa8a98e387509705bc7b6d1b4c55a84ec8d63337bed",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 390s rounds to 7 min; canonical promises 2 min"
-      ]
-    },
-    {
       "key": "hi-IN/guha-boatman",
       "sourceDigest": "7ebd825f786f868fe655d0402cd3e402d342f0e8b888141a4b6bebcfb9a23691",
       "editionDigest": "421a4280053d152ed1a61622a35a027fdde978a4af0ffa0891c260334ca67b8d",
@@ -525,26 +485,6 @@
       "key": "ta-IN/hanuman-ring-sita",
       "sourceDigest": "58ce9089283d36d6ae651ecfd7b695bb2cceaac8442eff49ed48b7dea2690caa",
       "editionDigest": "bf5650fb1dae907e3e3da16dd0952a77510ace511caf32ebebd38a2b7c093d61",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "hi-IN/hanuman-tail",
-      "sourceDigest": "01ad1509bdf05ec63533a44ca97a75d1acae7f910ff0703a4e15fbfbb01623b2",
-      "editionDigest": "95e86c500a1d33665dd6d0aaa5ce9c14718ba184134652a08792a9d3f642e4ab",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/hanuman-tail",
-      "sourceDigest": "01ad1509bdf05ec63533a44ca97a75d1acae7f910ff0703a4e15fbfbb01623b2",
-      "editionDigest": "31eef106fc91747c6bcc6a646ca6c388bc3489e09ab8a972fe1bf54ded1aa4e2",
       "errors": [
         "rendition keys short must match canonical full,short",
         "nativeReadAloud keys short must match canonical full,short",

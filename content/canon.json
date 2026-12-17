@@ -295,11 +295,11 @@
       "tradition": "sanskrit",
       "work": "Bhāgavata Purāṇa",
       "locus": "Skandha 10, chapters 24–25",
-      "stability": "stable",
+      "stability": "variant",
       "minAge": 5,
       "sensitivity": [],
       "value": "letting others help",
-      "hook": "A seven-year-old holds a hill over a village for seven days. A cowherd puts his stick up to help.",
+      "hook": "The rain keeps falling. Under a hill held up by one small hand, cowherds raise their sticks to help.",
       "festivals": [
         "govardhan-puja",
         "annakut"
@@ -2229,7 +2229,9 @@
       "locus": "Tiruvālavāy Kāṇṭam, chapters 58–61",
       "stability": "regional",
       "minAge": 9,
-      "sensitivity": ["violence"],
+      "sensitivity": [
+        "violence"
+      ],
       "value": "admitting a wrong and asking forgiveness",
       "hook": "The king’s new horses vanish by dawn. When the Vaigai floods, a woman who sells pittu hires a labourer.",
       "festivals": [],
