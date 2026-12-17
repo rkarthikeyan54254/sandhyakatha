@@ -1,5 +1,5 @@
 {
-  "status": "approved-preparing-release",
+  "status": "live-verified",
   "reviewer": "rama",
   "reviewedOn": "2026-12-17",
   "userStatement": "All four reviewed and approved. The Tamil and Hindi Full versions are six minutes.",
@@ -219,5 +219,148 @@
       },
       "fullTimingReportedOn": "2026-12-17"
     }
-  ]
+  ],
+  "verifiedAt": "2026-12-17T17:41:47Z",
+  "releaseCommit": "120d384e8624c90e42a04f393a8b85b1f684730d",
+  "localChecks": {
+    "build": "passed",
+    "strictContentValidation": "passed",
+    "testsPassed": 227,
+    "designParity": "passed",
+    "generatedPagesVerified": 12,
+    "fullCatalogAudit": {
+      "releaseStoriesWithFindings": 0,
+      "outstandingStories": 51,
+      "missingNativeFullEditions": 102,
+      "followUpCountDifferences": 32
+    }
+  },
+  "production": {
+    "nativeReaderDocumentsVerified": 8,
+    "shabariAttributionVerifiedInAllThreeLanguages": true,
+    "origin": "https://sandhyakatha.com",
+    "commit": "120d384e8624c90e42a04f393a8b85b1f684730d",
+    "pages": [
+      {
+        "route": "/s/squirrel-setu/",
+        "version": 1,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 2,
+        "fullSha256": "8b27dc721f4501c6b1746d8a531a24df50666d36114fcec6c51ee9b0b7405841",
+        "shortSha256": "7daaa1a2f2fb1767794b983930845a96d3270b8aaa48666743fc9016cc85096a"
+      },
+      {
+        "route": "/s/squirrel-setu/ta/",
+        "version": 1,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "19fa504a4d1bee8c5528290536a2636aca9b261f7166bc0a1fe037d32ead08e2",
+        "shortSha256": "3b5960e0c35c8cd32948b86af87b65c52c5a1f822c0469bd1a820298d5abeca1"
+      },
+      {
+        "route": "/s/squirrel-setu/hi/",
+        "version": 1,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "4c6e3c26a710cb482b1820eac6b79045ecbb8643f2c5d083917e53474f863191",
+        "shortSha256": "1306ddfc577fe4f3821f00d760be92388d2428364c8f95d935bd2b3e26b4c4ba"
+      },
+      {
+        "route": "/s/shabari-berries/",
+        "version": 3,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "5c7c7cb243c82feae10d4403e7daf3900e393bbdf55b4bd36c655dd18f78d8e8",
+        "shortSha256": "398b8c0845628d828695ed4217a108c00d554ea2b96dcedcb68b61903f398d8a"
+      },
+      {
+        "route": "/s/shabari-berries/ta/",
+        "version": 3,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "4aa567def94923b963c0dd838354ac596dd11d9ebe44e65f91cc5499d96d5244",
+        "shortSha256": "2eaf352198b16ce8b10a61dac0a593dad66990b1edc401080343238ae8844279"
+      },
+      {
+        "route": "/s/shabari-berries/hi/",
+        "version": 3,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "acf1cdc48825f44d2386d4984a6851e53e2812ef04e0b9fafcade89d4443e2b8",
+        "shortSha256": "9ae3bdb94283d1f59cb6d654bd55462cee4cf6a00c76f27b07a82e1fc3044299"
+      },
+      {
+        "route": "/s/hanuman-reminded/",
+        "version": 1,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "27833fe45f58c490fa67d114eea9637bc59245ab9e5d1b6b888b0f5d8caf07ce",
+        "shortSha256": "603d9b9fe90b035921c2ff3487454521ce0fa69cf2131801b9d58d1fde8ced9c"
+      },
+      {
+        "route": "/s/hanuman-reminded/ta/",
+        "version": 1,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "69d3328d032aea80aed7df1e89475589e1302757599f51020f9e9457904f89f3",
+        "shortSha256": "b9d92c34842a2b0e78ffec78635406b4f05cc93e757cd192afc522f370224c44"
+      },
+      {
+        "route": "/s/hanuman-reminded/hi/",
+        "version": 1,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "e2a92ecfbb401c20438bc3468fbbbddd4b839af6a90c7007fecceca9f1f0da21",
+        "shortSha256": "59a7f938d323289e9ee99170df72fd4717542ac22d5cc7fb9022ccc331055608"
+      },
+      {
+        "route": "/s/guha-boatman/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "5a938beda5cad604206072b062063b48764833bea1f5cda2bb7b92b42e0f4583",
+        "shortSha256": "94fb49b7f19ec2d76ba48850016ef0172dd1f89ee4f0f286c3b29e1f27263edb"
+      },
+      {
+        "route": "/s/guha-boatman/ta/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "55ee692475522e92f08dffc97ff973d9f8ea40e6d9dd35a30ffe4c764898d1f6",
+        "shortSha256": "2f380e06354ccd75f965bb3ef0382fe30b693d49bf61abeb46cb00d710132565"
+      },
+      {
+        "route": "/s/guha-boatman/hi/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "cd465433b0eb73cbecad33b1cccc59e30a0a3a7bca48170221652fd5cb8f5c89",
+        "shortSha256": "eb95cb33d22b5fd6488f63174a1cc557b77551d5a271d9e23abc4666a1ce5703"
+      }
+    ]
+  }
 }

@@ -7,11 +7,11 @@ Finish the Full tellings in English, Tamil, and Hindi. Keep Short available duri
 | Measure | Count |
 | --- | ---: |
 | Published stories in the catalog | 96 |
-| Stories with both Tamil and Hindi Full available | 41 |
-| Stories still missing both Tamil and Hindi Full | 55 |
-| Missing Tamil Full editions | 55 |
-| Missing Hindi Full editions | 55 |
-| Native Full editions published in the four-story release | 8 |
+| Stories with both Tamil and Hindi Full available | 45 |
+| Stories still missing both Tamil and Hindi Full | 51 |
+| Missing Tamil Full editions | 51 |
+| Missing Hindi Full editions | 51 |
+| Native Full editions published in the latest four-story release | 8 |
 
 The counts reflect the published catalog and the verified release on 17 December. [Catalog on main](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/canon.json) · [Tracked legacy gaps](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/locale-parity-baseline.json)
 
@@ -34,9 +34,14 @@ All nine pages open on the six-minute Full telling. Short remains selectable. Th
 
 All twelve pages open on the six-minute Full telling with the three-minute Short selectable. The eight native editions also serve both approved tellings through the in-app reader data. [Production verification](evidence/four-approved-stories-release-2026-12-17.json) · [Source decisions](evidence/four-approved-stories-sources-2026-12-17.md)
 
-## Approved for the next release
+### The squirrel, Śabarī, Jāmbavān’s reminder, and Guha
 
-The Squirrel Who Carried Sand, Śabarī’s Tasted Berries, Jāmbavān Reminds Hanumān, and Guha Keeps Watch have approved six-minute Tamil and Hindi Full tellings. The release includes Śabarī’s source correction and Guha’s six-minute English Full. The existing Shorts are retained. [Release record](evidence/ramayana-four-release-2026-12-17.json) · [Source notes](evidence/ramayana-four-sources-2026-12-17.md)
+- [x] **The Squirrel Who Carried Sand** — [English](https://sandhyakatha.com/s/squirrel-setu/) · [Tamil](https://sandhyakatha.com/s/squirrel-setu/ta/) · [Hindi](https://sandhyakatha.com/s/squirrel-setu/hi/)
+- [x] **Śabarī's Tasted Berries** — [English](https://sandhyakatha.com/s/shabari-berries/) · [Tamil](https://sandhyakatha.com/s/shabari-berries/ta/) · [Hindi](https://sandhyakatha.com/s/shabari-berries/hi/)
+- [x] **Jāmbavān Reminds Hanumān** — [English](https://sandhyakatha.com/s/hanuman-reminded/) · [Tamil](https://sandhyakatha.com/s/hanuman-reminded/ta/) · [Hindi](https://sandhyakatha.com/s/hanuman-reminded/hi/)
+- [x] **Guha Keeps Watch** — [English](https://sandhyakatha.com/s/guha-boatman/) · [Tamil](https://sandhyakatha.com/s/guha-boatman/ta/) · [Hindi](https://sandhyakatha.com/s/guha-boatman/hi/)
+
+All twelve pages open on the six-minute Full. The existing Shorts remain selectable. The native reader files serve both tellings. Śabarī’s parent notes distinguish the later tasted-berries tradition, and Guha’s English Full now displays six minutes. [Production verification](evidence/ramayana-four-release-2026-12-17.json) · [Source notes](evidence/ramayana-four-sources-2026-12-17.md)
 
 ## Checklist for each story
 
@@ -53,10 +58,6 @@ Check off a story when the entire per-story checklist is done.
 
 ### Rāmāyaṇa
 
-- [ ] **The Squirrel Who Carried Sand** — `squirrel-setu`
-- [ ] **Śabarī's Tasted Berries** — `shabari-berries`
-- [ ] **Jāmbavān Reminds Hanumān** — `hanuman-reminded`
-- [ ] **Guha Keeps Watch** — `guha-boatman`
 - [ ] **Jaṭāyu's Last Flight** — `jatayu-last-flight`
 - [ ] **Śravaṇa and the Two Baskets** — `shravana-baskets`
 - [ ] **The Night They Lit the Whole Road** — `rama-returns`
@@ -143,8 +144,9 @@ Check off a story when the entire per-story checklist is done.
 
 - [x] Record the Full-first rollout order.
 - [x] Save the first six native Full approvals, with durations attached where reported.
-- [ ] Bring all 55 outstanding stories through the per-story checklist.
-- [ ] Resolve Guha's seven-minute English Full and the 32 parent-question count differences flagged by the rollout audit.
+- [ ] Bring all 51 outstanding stories through the per-story checklist.
+- [x] Bring Guha’s English Full to six minutes.
+- [ ] Resolve the 32 parent-question count differences flagged by the rollout audit.
 - [ ] Pass `node scripts/locale-parity-gates.mjs --full-catalog` on the release checkout.
 - [ ] Verify all public story links and the parent-gated reader paths in English, Tamil, and Hindi.
 - [ ] Remove Short from the website and its reading controls after the catalog passes.
