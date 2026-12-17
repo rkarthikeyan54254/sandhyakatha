@@ -7,27 +7,32 @@ Finish the Full tellings in English, Tamil, and Hindi. Keep Short available duri
 | Measure | Count |
 | --- | ---: |
 | Published stories in the catalog | 96 |
-| Stories with both Tamil and Hindi Full present in the catalog baseline | 34 |
-| Stories still missing both Tamil and Hindi Full in production content | 62 |
-| Missing Tamil Full editions | 62 |
-| Missing Hindi Full editions | 62 |
-| Missing native Full editions with approvals and recorded timings in this release | 6 |
+| Stories with both Tamil and Hindi Full available | 37 |
+| Stories still missing both Tamil and Hindi Full | 59 |
+| Missing Tamil Full editions | 59 |
+| Missing Hindi Full editions | 59 |
+| Native Full editions published in this batch | 6 |
 
 The published-content counts come from GitHub main. A saved draft or approval advances review while the production count changes only after publication. [Catalog on main](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/canon.json) · [Tracked legacy gaps](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/locale-parity-baseline.json)
+
+## Published and verified on 17 December
+
+- [x] **The Eye of the Bird** — [English](https://sandhyakatha.com/s/birds-eye/) · [Tamil](https://sandhyakatha.com/s/birds-eye/ta/) · [Hindi](https://sandhyakatha.com/s/birds-eye/hi/)
+- [x] **The Mountain Held Up by Sticks** — [English](https://sandhyakatha.com/s/govardhana/) · [Tamil](https://sandhyakatha.com/s/govardhana/ta/) · [Hindi](https://sandhyakatha.com/s/govardhana/hi/)
+- [x] **The Tail Bhīma Could Not Lift** — [English](https://sandhyakatha.com/s/hanuman-tail/) · [Tamil](https://sandhyakatha.com/s/hanuman-tail/ta/) · [Hindi](https://sandhyakatha.com/s/hanuman-tail/hi/)
+
+All nine pages open on the six-minute Full telling. Short remains selectable. The six native editions also serve the approved Full text through the in-app reader. [Production verification](evidence/approved-full-release-2026-12-17.json) · [PR #42](https://github.com/rkarthikeyan54254/sandhyakatha/pull/42)
 
 ## Stories in progress
 
 | Story | English Full | Tamil Full | Hindi Full | Remaining before done |
 | --- | --- | --- | --- | --- |
-| The Eye of the Bird · `birds-eye` | Published | Approved · 6 min reported | Approved · 6 min reported | Included in this release. Verify all three live pages. |
-| The Mountain Held Up by Sticks · `govardhana` | Published v2. Revised v3 approved and staged. | Approved · 6 min reported | Approved · 6 min reported | v3 and both native Full editions are included in this release. Verify the live source version and all three pages. |
-| The Tail Bhīma Could Not Lift · `hanuman-tail` | Published | Approved · 6 min reported | Approved · 6 min reported | Included in this release. Verify all three live pages. |
 | Āṇḍāḷ Wears It First · `andal-garland` | Published | Language and timing recorded | Language and timing recorded | Resolve source corrections and verify against the final story version. |
 | Sixteen Years Without a Word · `nammalvar-silence` | Published | Language and timing recorded | Language and timing recorded | Resolve source corrections and verify against the final story version. |
 | Nandanār and the Bull · `nandanar-bull` | Published | Language and timing recorded | Language and timing recorded | Resolve source corrections and verify against the final story version. |
 | Three in a Doorway · `three-in-doorway` | Published | Language and timing recorded | Language and timing recorded | Resolve source corrections and verify against the final story version. |
 
-[Human approvals and durations](evidence/full-catalog-review-2026-12-17.json) · [Release source pins and retained Shorts](evidence/approved-full-release-2026-12-17.json)
+[Human approvals and durations](evidence/full-catalog-review-2026-12-17.json) · [Release verification](evidence/approved-full-release-2026-12-17.json)
 
 ## Checklist for each story
 
@@ -40,7 +45,7 @@ The published-content counts come from GitHub main. A saved draft or approval ad
 
 ## Stories awaiting Full drafts in Tamil and Hindi
 
-Check off a story when the entire per-story checklist is done. The seven active stories are listed above.
+Check off a story when the entire per-story checklist is done. The four active stories are listed above.
 
 ### Rāmāyaṇa
 
@@ -133,8 +138,8 @@ Check off a story when the entire per-story checklist is done. The seven active 
 ## Website cutover
 
 - [x] Record the Full-first rollout order.
-- [x] Save all six native Full approvals and reported six-minute durations.
-- [ ] Bring all 62 outstanding stories through the per-story checklist.
+- [x] Save the first six native Full approvals, with durations attached where reported.
+- [ ] Bring all 59 outstanding stories through the per-story checklist.
 - [ ] Resolve Guha's seven-minute English Full and the 32 parent-question count differences flagged by the rollout audit.
 - [ ] Pass `node scripts/locale-parity-gates.mjs --full-catalog` on the release checkout.
 - [ ] Verify all public story links and the parent-gated reader paths in English, Tamil, and Hindi.
@@ -143,6 +148,6 @@ Check off a story when the entire per-story checklist is done. The seven active 
 
 ## Current release dependency
 
-This release keeps all six existing native Shorts and the English Govardhana Short. Full keeps its six-minute label and opens by default. Short keeps its recorded duration and remains available to select. [Release contract](../../docs/LOCALE-PARITY-RELEASE-SCOPE.md)
+The first release keeps the existing Shorts with their original wording and recorded durations. The remaining stories follow the same review and publication process before the website retires Short. [Release contract and implementation](https://github.com/rkarthikeyan54254/sandhyakatha/pull/42)
 
 The Full catalog check bypasses the legacy exception list for Full coverage. It checks English spoken text and duration, native Full timing, human review, source pins, locks, and the public locale shelf. Run the ordinary release gate and the public page checks as well before deploying.

@@ -68,5 +68,99 @@
       "fullSha256": "7fd39d09369e28a2038d078b0bb03ef15a8a301a2c2de29f03b2ea6d0d4ae515",
       "shortSeal": "3bebb01251b8a7e89a76c846699528cb186e21e8bcd5bfb35a3bd56a89282c98"
     }
-  ]
+  ],
+  "status": "live-verified",
+  "verifiedAt": "2026-12-17T12:48:45+00:00",
+  "pullRequest": "https://github.com/rkarthikeyan54254/sandhyakatha/pull/42",
+  "releaseHead": "aaff11ca5b2dd5033a797cb491208ffa42d55fad",
+  "mergedCommit": "411a264a5324052de068f0778983fbf4ce5b0843",
+  "build": "passed",
+  "testsPassed": 227,
+  "production": {
+    "origin": "https://sandhyakatha.com",
+    "commit": "411a264a5324052de068f0778983fbf4ce5b0843",
+    "pages": [
+      {
+        "route": "/s/birds-eye/",
+        "version": 1,
+        "fullMinutes": 6,
+        "shortMinutes": 3,
+        "fullOpen": true,
+        "shortSelectable": true,
+        "fullSha256": "b40720c6f85b698edb6ae52ad6548be08a79737ef751cb9b124e03a658a3bb71"
+      },
+      {
+        "route": "/s/birds-eye/hi/",
+        "version": 1,
+        "fullMinutes": 6,
+        "shortMinutes": 6,
+        "fullOpen": true,
+        "shortSelectable": true,
+        "fullSha256": "936d6385103f00303d049fa5e47658c9ff34411a4718ab1dc983d872206b6b6e"
+      },
+      {
+        "route": "/s/birds-eye/ta/",
+        "version": 1,
+        "fullMinutes": 6,
+        "shortMinutes": 6,
+        "fullOpen": true,
+        "shortSelectable": true,
+        "fullSha256": "a3cd77be3f9b920cf188b2cc620b87c813e050b164eae3966b8e9c4458b7a225"
+      },
+      {
+        "route": "/s/govardhana/",
+        "version": 3,
+        "fullMinutes": 6,
+        "shortMinutes": 2,
+        "fullOpen": true,
+        "shortSelectable": true,
+        "fullSha256": "7795f0db77db0f084e2e3747c66250eea5c66bb21e5e3008a0aa96d3365634e3"
+      },
+      {
+        "route": "/s/govardhana/hi/",
+        "version": 3,
+        "fullMinutes": 6,
+        "shortMinutes": 6,
+        "fullOpen": true,
+        "shortSelectable": true,
+        "fullSha256": "9d19af198a1c02376abeebe0a23235da4010503d308e3f571969565d6ae839fe"
+      },
+      {
+        "route": "/s/govardhana/ta/",
+        "version": 3,
+        "fullMinutes": 6,
+        "shortMinutes": 7,
+        "fullOpen": true,
+        "shortSelectable": true,
+        "fullSha256": "75e0a8de47e470d138895a944e9bf3adab51d981c257a47aad1964c4f547b15c"
+      },
+      {
+        "route": "/s/hanuman-tail/",
+        "version": 1,
+        "fullMinutes": 6,
+        "shortMinutes": 3,
+        "fullOpen": true,
+        "shortSelectable": true,
+        "fullSha256": "3935dcc81cd78c7c1b2fa6c38e84945fc54ee2447d43fa9b1ef216f39056c24d"
+      },
+      {
+        "route": "/s/hanuman-tail/hi/",
+        "version": 1,
+        "fullMinutes": 6,
+        "shortMinutes": 6,
+        "fullOpen": true,
+        "shortSelectable": true,
+        "fullSha256": "4ec6c19f45f4abbf02a79569b6e18980b5c33233bdbb0a529e10e1cdd6b17627"
+      },
+      {
+        "route": "/s/hanuman-tail/ta/",
+        "version": 1,
+        "fullMinutes": 6,
+        "shortMinutes": 6,
+        "fullOpen": true,
+        "shortSelectable": true,
+        "fullSha256": "7fd39d09369e28a2038d078b0bb03ef15a8a301a2c2de29f03b2ea6d0d4ae515"
+      }
+    ]
+  }
 }

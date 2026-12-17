@@ -41,3 +41,10 @@ required throughout.
 Run `node scripts/locale-parity-gates.mjs --full-catalog` to check readiness to
 retire Short across the catalog. Verify the public pages and the parent-gated
 reader paths before removing Short.
+
+## Publishing a reviewed batch
+
+Use a clean checkout of the latest main branch. Run `npm run build` and
+`npm test` locally, and check the generated pages for the affected stories.
+Merge the verified changes locally and push main with Git. Check the live
+deploy marker and story pages, then update the rollout checklist.
