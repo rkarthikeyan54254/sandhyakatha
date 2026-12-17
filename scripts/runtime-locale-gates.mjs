@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { legacyParityEntry, runtimeRenditionKeys, releaseRenditionParityErrors } from './lib/release-rendition-parity.mjs';
+import { isRetainedNativeShort, legacyParityEntry, runtimeRenditionKeys, releaseRenditionParityErrors } from './lib/release-rendition-parity.mjs';
 import { existsSync, readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
@@ -60,7 +60,7 @@ for (const [locale, entry] of Object.entries(catalog.locales ?? {})) {
       if (rendition.measuredSeconds !== edition.lengths?.[length]?.measuredSeconds ||
           !Number.isInteger(rendition.measuredSeconds) ||
           rendition.minutes !== Math.round(rendition.measuredSeconds / 60) ||
-          (!legacy && rendition.minutes !== source.lengths[length].minutes))
+          (!legacy && !(length === 'short' && isRetainedNativeShort(source, edition)) && rendition.minutes !== source.lengths[length].minutes))
         fail(`${key}/${length}: runtime timing does not match reviewed/canonical duration`);
       if (story.renditionMinutes?.[length] !== rendition.minutes)
         fail(`${key}/${length}: catalog rendition duration missing or mismatched`);

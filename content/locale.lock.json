@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-17",
   "locales": {
     "hi-IN/abhimanyu-spiral": {
       "sourceVersion": 2,
@@ -59,7 +59,7 @@
     "hi-IN/birds-eye": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "97ddc07aa482a749"
+      "hash": "32ccedeb7d1a8e12"
     },
     "hi-IN/blue-jackal": {
       "sourceVersion": 1,
@@ -147,9 +147,9 @@
       "hash": "d0f43b4021712e64"
     },
     "hi-IN/govardhana": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "870c04f5c07e802d"
+      "hash": "21d533b19feddd4e"
     },
     "hi-IN/guha-boatman": {
       "sourceVersion": 1,
@@ -174,7 +174,7 @@
     "hi-IN/hanuman-tail": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "3c4df0277bacb0cd"
+      "hash": "668ae5cbf6cafe3a"
     },
     "hi-IN/indra-virocana": {
       "sourceVersion": 1,
@@ -539,7 +539,7 @@
     "ta-IN/birds-eye": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "1fa3561964742288"
+      "hash": "f5c4bd168c5882c4"
     },
     "ta-IN/blue-jackal": {
       "sourceVersion": 1,
@@ -627,9 +627,9 @@
       "hash": "a41c6a581c481f87"
     },
     "ta-IN/govardhana": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "f17daa4fdeb216e1"
+      "hash": "3937f01f6b7abfad"
     },
     "ta-IN/guha-boatman": {
       "sourceVersion": 1,
@@ -654,7 +654,7 @@
     "ta-IN/hanuman-tail": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "342079dc2579083d"
+      "hash": "39afad90da098cce"
     },
     "ta-IN/indra-virocana": {
       "sourceVersion": 1,

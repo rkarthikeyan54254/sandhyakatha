@@ -1,0 +1,72 @@
+{
+  "reviewedBy": "rama",
+  "reviewedOn": "2026-12-17",
+  "timingConfirmation": {
+    "reviewer": "rama",
+    "reviewedOn": "2026-12-17",
+    "userStatement": "Both Bhīma and Hanumān versions are 6 minutes too.",
+    "precision": "Six minutes reported at whole-minute precision for both language editions."
+  },
+  "englishGovardhana": {
+    "version": 3,
+    "publishedSourcePin": "89a45084d5bfe80c3ba188384d237725c2f06001",
+    "fullSha256": "7795f0db77db0f084e2e3747c66250eea5c66bb21e5e3008a0aa96d3365634e3",
+    "retainedShortSha256": "3ec60880d5e275aaa69b0d636b716809332904492019a0e301f93c1136dea6c3"
+  },
+  "editions": [
+    {
+      "rel": "content/locales/hi/birds-eye.json",
+      "storyId": "birds-eye",
+      "locale": "hi-IN",
+      "sourceVersion": 1,
+      "sourceBlobSha1": "634d0f3d0bd3bd268f4133574d8a8518fef7ae78",
+      "fullSha256": "936d6385103f00303d049fa5e47658c9ff34411a4718ab1dc983d872206b6b6e",
+      "shortSeal": "dfea1e3d3a6fa091fa90c4d6bc19d00c7c50b9b82140419fe0666de904d3bd4f"
+    },
+    {
+      "rel": "content/locales/ta/birds-eye.json",
+      "storyId": "birds-eye",
+      "locale": "ta-IN",
+      "sourceVersion": 1,
+      "sourceBlobSha1": "634d0f3d0bd3bd268f4133574d8a8518fef7ae78",
+      "fullSha256": "a3cd77be3f9b920cf188b2cc620b87c813e050b164eae3966b8e9c4458b7a225",
+      "shortSeal": "6734e639dc1beac954b15dc8d5fa3383c66b6bc79c2544cc8df94b34d3f4f229"
+    },
+    {
+      "rel": "content/locales/hi/govardhana.json",
+      "storyId": "govardhana",
+      "locale": "hi-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "89a45084d5bfe80c3ba188384d237725c2f06001",
+      "fullSha256": "9d19af198a1c02376abeebe0a23235da4010503d308e3f571969565d6ae839fe",
+      "shortSeal": "a4cf7cb9b01d124d1294e5a73f0c0d97fd5d35a3b88275298aa92ddf08837ac0"
+    },
+    {
+      "rel": "content/locales/ta/govardhana.json",
+      "storyId": "govardhana",
+      "locale": "ta-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "89a45084d5bfe80c3ba188384d237725c2f06001",
+      "fullSha256": "75e0a8de47e470d138895a944e9bf3adab51d981c257a47aad1964c4f547b15c",
+      "shortSeal": "f775722acfb5875fac53bdf50312504794a53bd63a9934c0867d5170dd6d2554"
+    },
+    {
+      "rel": "content/locales/hi/hanuman-tail.json",
+      "storyId": "hanuman-tail",
+      "locale": "hi-IN",
+      "sourceVersion": 1,
+      "sourceBlobSha1": "d5a9cd790aaa5b0d9b4e674069710061f9178389",
+      "fullSha256": "4ec6c19f45f4abbf02a79569b6e18980b5c33233bdbb0a529e10e1cdd6b17627",
+      "shortSeal": "524f9fd8aab8ccf6cec8f968902d1d4083434a41f315738e25ff15b1ac060c39"
+    },
+    {
+      "rel": "content/locales/ta/hanuman-tail.json",
+      "storyId": "hanuman-tail",
+      "locale": "ta-IN",
+      "sourceVersion": 1,
+      "sourceBlobSha1": "d5a9cd790aaa5b0d9b4e674069710061f9178389",
+      "fullSha256": "7fd39d09369e28a2038d078b0bb03ef15a8a301a2c2de29f03b2ea6d0d4ae515",
+      "shortSeal": "3bebb01251b8a7e89a76c846699528cb186e21e8bcd5bfb35a3bd56a89282c98"
+    }
+  ]
+}

@@ -72,29 +72,6 @@
       ]
     },
     {
-      "id": "govardhana",
-      "version": 2,
-      "hash": "f7255d433f914a35",
-      "stats": {
-        "short": {
-          "declaredMinutes": 2,
-          "spokenWords": 256,
-          "computedMinutes": 2
-        },
-        "full": {
-          "declaredMinutes": 6,
-          "spokenWords": 589,
-          "computedMinutes": 6
-        }
-      },
-      "violations": [
-        "short: declares 2m not 3m",
-        "short: 256 words not 300–360",
-        "short: reads 2m not 3m",
-        "full: 589 words not 650–680"
-      ]
-    },
-    {
       "id": "guha-boatman",
       "version": 1,
       "hash": "f02e078b6f1f668e",

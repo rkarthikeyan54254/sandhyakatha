@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-17",
   "stories": {
     "abhimanyu-spiral": {
       "version": 2,
@@ -147,9 +147,9 @@
       "hash": "582e21b080fff426"
     },
     "govardhana": {
-      "version": 2,
+      "version": 3,
       "status": "published",
-      "hash": "f7255d433f914a35"
+      "hash": "44920bd286d56394"
     },
     "guha-boatman": {
       "version": 1,

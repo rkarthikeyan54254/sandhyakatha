@@ -84,7 +84,7 @@ for (const pub of editions) {
     throw new Error(`${key}: measured read-aloud seconds missing`);
 
   const hero = approvedHeroUrl({ root:ROOT, story, media });
-  const minutes = Math.max(1, Math.round(measuredSeconds / 60));
+  const minutes = Math.max(1, Math.round((doc.lengths.full?.measuredSeconds ?? measuredSeconds) / 60));
   const publicPath = publicLocaleHref(story.id, pub.locale);
 
   const builtStory = {
