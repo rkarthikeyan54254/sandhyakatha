@@ -392,26 +392,6 @@
       ]
     },
     {
-      "key": "hi-IN/guha-boatman",
-      "sourceDigest": "7ebd825f786f868fe655d0402cd3e402d342f0e8b888141a4b6bebcfb9a23691",
-      "editionDigest": "421a4280053d152ed1a61622a35a027fdde978a4af0ffa0891c260334ca67b8d",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/guha-boatman",
-      "sourceDigest": "7ebd825f786f868fe655d0402cd3e402d342f0e8b888141a4b6bebcfb9a23691",
-      "editionDigest": "0591b4039225f039ad6d5889a3e29c68d8943d280ea3f62251a0a842cca03177",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
       "key": "hi-IN/hanuman-own-ramayana",
       "sourceDigest": "87de6e192ec40fbd0e7e7cee74ef6360503c899486c8df1d392d886e857a3c85",
       "editionDigest": "ab4a44b46892f11b559842f9cebb1b0e247d5b70623003645ef5e1c85c05b556",
@@ -425,26 +405,6 @@
       "key": "ta-IN/hanuman-own-ramayana",
       "sourceDigest": "87de6e192ec40fbd0e7e7cee74ef6360503c899486c8df1d392d886e857a3c85",
       "editionDigest": "8dbd4ac4f4174135717fa0bafbe27ff4a74b85b710269d64989c4398c3274f6c",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "hi-IN/hanuman-reminded",
-      "sourceDigest": "7dce67e433a90bc7aec9287c3a5aab70424a686a2ca5b2522713ecb0dcac61a4",
-      "editionDigest": "d9f730b9461734ab7aaa96e00c00c4adb0ff9dada1b5810256c1c1fdf9b89e4c",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/hanuman-reminded",
-      "sourceDigest": "7dce67e433a90bc7aec9287c3a5aab70424a686a2ca5b2522713ecb0dcac61a4",
-      "editionDigest": "360aafffdde961007579f942b3ffb40b709e13385b3f8cf5eb350239f924542d",
       "errors": [
         "rendition keys short must match canonical full,short",
         "nativeReadAloud keys short must match canonical full,short",
@@ -944,26 +904,6 @@
       ]
     },
     {
-      "key": "hi-IN/shabari-berries",
-      "sourceDigest": "52b06e51e14a669c57fa0d3b032e983c8fbed56dbab637abf64c193cd5f0402d",
-      "editionDigest": "7589d8b233b64bdcb514cc4bcc1fab48fc04ca8ca52e7b109ce11ce7e8abb15d",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/shabari-berries",
-      "sourceDigest": "52b06e51e14a669c57fa0d3b032e983c8fbed56dbab637abf64c193cd5f0402d",
-      "editionDigest": "de91259123f88a5c1dafa9bb761b8f7f48118172c7fc74091923650f8fd10313",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
       "key": "hi-IN/shakambhari",
       "sourceDigest": "65e86fcd1964e876987127929ec7b2dd8abc36abdad0399d8b72d5988c10b803",
       "editionDigest": "09d5119dc8da6886090eeefbb3c99f9489b21930c61afe33492edd3e15c3781e",
@@ -1001,26 +941,6 @@
         "rendition keys short must match canonical full,short",
         "nativeReadAloud keys short must match canonical full,short",
         "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "hi-IN/squirrel-setu",
-      "sourceDigest": "175bb7abe67c7a48a3ebbc3ea76a6fe3ff226c0436cfb74ecd0896256e25109b",
-      "editionDigest": "32fb6f449e09c00a51e2696f2af5685ca3139a908b7ef22eb9a55fc8041310c6",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 180s rounds to 3 min; canonical promises 2 min"
-      ]
-    },
-    {
-      "key": "ta-IN/squirrel-setu",
-      "sourceDigest": "175bb7abe67c7a48a3ebbc3ea76a6fe3ff226c0436cfb74ecd0896256e25109b",
-      "editionDigest": "762935f0641f6ec5f11381e33bfdf3eabcc9d5df822a2d11f9dec6d080fc71d8",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 180s rounds to 3 min; canonical promises 2 min"
       ]
     },
     {

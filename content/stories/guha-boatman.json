@@ -2,8 +2,8 @@
   "id": "guha-boatman",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 1,
-  "updated": "2026-09-10",
+  "version": 2,
+  "updated": "2026-12-17",
   "title": "Guha Keeps Watch",
   "tease": "Rāma's friend offers him a kingdom. Rāma asks for only one thing: feed my father's horses.",
   "source": {
@@ -227,8 +227,8 @@
       ]
     },
     "full": {
-      "minutes": 7,
-      "words": 797,
+      "minutes": 6,
+      "words": 653,
       "blocks": [
         {
           "t": "p",
@@ -236,11 +236,7 @@
         },
         {
           "t": "p",
-          "text": "But he had not come alone on foot."
-        },
-        {
-          "t": "p",
-          "text": "«Sītā» and «Lakṣmaṇa» were with him, and so was «Sumantra», the charioteer who had brought them away from Ayodhyā. The horses of King Daśaratha still stood harnessed to the chariot."
+          "text": "«Sītā» and «Lakṣmaṇa» were with him. «Sumantra» had driven them all the way from Ayodhyā, and King Daśaratha’s horses were still harnessed to his chariot."
         },
         {
           "t": "p",
@@ -259,11 +255,7 @@
         },
         {
           "t": "p",
-          "text": "And Guha was not a stranger."
-        },
-        {
-          "t": "p",
-          "text": "Vālmīki calls him Rāma's friend already — a friend dear to him as his own life."
+          "text": "Guha was already a close friend of Rāma, as dear to him as his own life."
         },
         {
           "t": "p",
@@ -283,15 +275,7 @@
         },
         {
           "t": "p",
-          "text": "Then Guha began to offer things."
-        },
-        {
-          "t": "p",
           "text": "Food had been prepared. Drinks. Beds. Fodder for the royal horses."
-        },
-        {
-          "t": "p",
-          "text": "And more than that."
         },
         {
           "t": "p",
@@ -302,11 +286,7 @@
         },
         {
           "t": "p",
-          "text": "Rāma answered him with affection."
-        },
-        {
-          "t": "p",
-          "text": "Guha had come himself, on foot, to welcome him. That alone, Rāma said, had honoured them."
+          "text": "Guha had come on foot to welcome him. That alone, Rāma told his friend, was an honour."
         },
         {
           "t": "p",
@@ -314,27 +294,11 @@
         },
         {
           "t": "p",
-          "text": "But then he looked at everything Guha had prepared."
+          "text": "_I have taken a vow to live in the forest as an ascetic, wearing bark and deerskin and eating roots and fruits._"
         },
         {
           "t": "p",
-          "text": "_I cannot accept these things._"
-        },
-        {
-          "t": "p",
-          "text": "Rāma was beginning his life in the forest. He had taken a vow to live as an ascetic, wearing bark and deerskin and living on roots and fruits."
-        },
-        {
-          "t": "p",
-          "text": "There was only one thing he asked Guha to provide."
-        },
-        {
-          "t": "p",
-          "text": "Food for the horses."
-        },
-        {
-          "t": "p",
-          "text": "_These horses belong to my father,_ Rāma said."
+          "text": "_Just feed these horses for me. They belong to my father._"
         },
         {
           "t": "p",
@@ -369,10 +333,6 @@
         },
         {
           "t": "p",
-          "text": "Then Guha said something that explained why he had come running to the riverbank with so much to give."
-        },
-        {
-          "t": "p",
           "text": "_No one in this world is dearer to me than Rāma._"
         },
         {
@@ -381,7 +341,7 @@
         },
         {
           "t": "p",
-          "text": "Lakṣmaṇa answered that with Guha guarding them, they had nothing to fear."
+          "text": "Lakṣmaṇa said he felt safe with Guha on guard."
         },
         {
           "t": "p",
@@ -393,27 +353,15 @@
         },
         {
           "t": "p",
-          "text": "So Lakṣmaṇa remained awake."
+          "text": "Guha and Lakṣmaṇa stayed awake and talked while Rāma and Sītā slept."
         },
         {
           "t": "p",
-          "text": "Guha remained awake too."
+          "text": "Lakṣmaṇa spoke of the mothers they had left in Ayodhyā. He wondered whether their father Daśaratha would live through the grief of Rāma’s exile."
         },
         {
           "t": "p",
-          "text": "Through the night the two men talked while Rāma and Sītā slept on the ground."
-        },
-        {
-          "t": "p",
-          "text": "Lakṣmaṇa spoke of Ayodhyā. Of his father. Of the mothers they had left behind. He wondered whether Daśaratha would survive the grief of Rāma's exile."
-        },
-        {
-          "t": "p",
-          "text": "Guha listened."
-        },
-        {
-          "t": "p",
-          "text": "And as Lakṣmaṇa spoke, Guha wept."
+          "text": "Guha listened and wept."
         },
         {
           "t": "beat"
@@ -428,19 +376,11 @@
         },
         {
           "t": "p",
-          "text": "Guha immediately gave the order."
+          "text": "At Guha’s order a sturdy boat was brought, with a helmsman ready."
         },
         {
           "t": "p",
-          "text": "A strong boat was brought to the landing place, with a helmsman ready."
-        },
-        {
-          "t": "p",
-          "text": "But before Rāma left, there was something else to do."
-        },
-        {
-          "t": "p",
-          "text": "He had decided that from here he would live fully in the manner of an ascetic. He asked Guha to bring him the milky sap of a banyan tree."
+          "text": "Their clothes were already made of bark. As they went deeper into the forest they would wear their hair like the ascetics too. Rāma asked Guha for the milky sap of a banyan tree."
         },
         {
           "t": "p",
@@ -448,19 +388,11 @@
         },
         {
           "t": "p",
-          "text": "With it, Rāma bound his hair into matted locks, and did the same for Lakṣmaṇa."
+          "text": "With it, Rāma bound his hair into an ascetic’s matted locks, and did the same for Lakṣmaṇa."
         },
         {
           "t": "p",
-          "text": "The two brothers, already dressed in bark, now looked like forest ascetics."
-        },
-        {
-          "t": "p",
-          "text": "Only then did Rāma say goodbye to his friend."
-        },
-        {
-          "t": "p",
-          "text": "He even left Guha with advice: watch your army, your treasury, your fortifications and your people carefully. A kingdom, he said, is difficult to protect."
+          "text": "Rāma said goodbye to Guha and gave him some advice. _Watch over your people, army, treasury and forts. A kingdom is hard to protect._"
         },
         {
           "t": "beat"
@@ -483,7 +415,7 @@
         },
         {
           "t": "p",
-          "text": "Rāma said farewell to Guha and to Sumantra, who would carry messages back toward Ayodhyā."
+          "text": "Rāma also said goodbye to Sumantra, who would take messages back to Ayodhyā."
         },
         {
           "t": "p",
@@ -495,23 +427,15 @@
         },
         {
           "t": "p",
-          "text": "_Let Rāma fulfil his father's command, she prayed. Let the fourteen years pass safely. And let all three of them return to this river again._"
+          "text": "_May Rāma fulfil his father’s command. May the fourteen years pass safely, and may all three of us come back to this river._"
         },
         {
           "t": "p",
           "text": "Then the boat carried them to the other bank."
         },
         {
-          "t": "p",
-          "text": "Guha had offered his friend food, beds, men and even a kingdom."
-        },
-        {
-          "t": "p",
-          "text": "Rāma had accepted almost none of them."
-        },
-        {
           "t": "slow",
-          "text": "But when there was a night to keep watch and a river that had to be crossed, Guha was there."
+          "text": "Guha had offered his friend a kingdom. What Rāma needed that night was someone to keep watch, and in the morning a boat to carry them across. Guha was there for both."
         }
       ]
     }

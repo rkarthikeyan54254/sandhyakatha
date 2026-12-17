@@ -1,0 +1,223 @@
+{
+  "status": "approved-preparing-release",
+  "reviewer": "rama",
+  "reviewedOn": "2026-12-17",
+  "userStatement": "All four reviewed and approved. The Tamil and Hindi Full versions are six minutes.",
+  "reviewPacketSha256": "9c77fb36301a736bca9448547546e3629307827c637018f481b81ec2debc73f9",
+  "reviewedSourceNotesSha256": "e7fcba6dd3eecd41dbb50c53579dbf380d753bd3c51ac17d0dab3c9a7c2586c6",
+  "baselineCommit": "e81efda85ee0daa11538235031575043f49ef41f",
+  "sourceNotes": "studio/locale-parity/evidence/ramayana-four-sources-2026-12-17.md",
+  "fullTimingPrecision": "Reported in whole minutes for Tamil and Hindi. English Guha time is estimated by the catalog’s word-and-pause formula.",
+  "guhaEnglish": {
+    "version": 2,
+    "previousSpokenWords": 797,
+    "spokenWords": 653,
+    "pauses": 5,
+    "minutes": 6
+  },
+  "nativeShorts": "Existing approved text, names and duration records retained. Eight exact Short seals cover the time-label differences.",
+  "canonical": [
+    {
+      "storyId": "squirrel-setu",
+      "version": 1,
+      "oldPin": "ff7fad50cfa3aa8aa1e688812ef9a771ec831139",
+      "newPin": "ff7fad50cfa3aa8aa1e688812ef9a771ec831139",
+      "shortSha256": "7daaa1a2f2fb1767794b983930845a96d3270b8aaa48666743fc9016cc85096a",
+      "fullSha256": "8b27dc721f4501c6b1746d8a531a24df50666d36114fcec6c51ee9b0b7405841",
+      "shortMinutes": 2,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "shabari-berries",
+      "version": 3,
+      "oldPin": "81eeea593c644f4cc29d62f5efce1f303cd61521",
+      "newPin": "5ba79a2b8b4e19b113dd3ddfe990a40d181a133c",
+      "shortSha256": "398b8c0845628d828695ed4217a108c00d554ea2b96dcedcb68b61903f398d8a",
+      "fullSha256": "5c7c7cb243c82feae10d4403e7daf3900e393bbdf55b4bd36c655dd18f78d8e8",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "hanuman-reminded",
+      "version": 1,
+      "oldPin": "7a595502800193fd1a00d9f742928c31eb46d586",
+      "newPin": "7a595502800193fd1a00d9f742928c31eb46d586",
+      "shortSha256": "603d9b9fe90b035921c2ff3487454521ce0fa69cf2131801b9d58d1fde8ced9c",
+      "fullSha256": "27833fe45f58c490fa67d114eea9637bc59245ab9e5d1b6b888b0f5d8caf07ce",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "guha-boatman",
+      "version": 2,
+      "oldPin": "f46856fde4486a8613d6f97d23440a999776b69d",
+      "newPin": "663e675b93dec9876c84a6a7e7dc092780ee3589",
+      "shortSha256": "94fb49b7f19ec2d76ba48850016ef0172dd1f89ee4f0f286c3b29e1f27263edb",
+      "fullSha256": "5a938beda5cad604206072b062063b48764833bea1f5cda2bb7b92b42e0f4583",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    }
+  ],
+  "editions": [
+    {
+      "storyId": "squirrel-setu",
+      "locale": "ta-IN",
+      "sourceVersion": 1,
+      "sourceBlobSha1": "ff7fad50cfa3aa8aa1e688812ef9a771ec831139",
+      "reviewedSha256": "2b0d5ae17111095f21eeeab534ef26ef729669846e5f52d33d7f160cfc4332b2",
+      "lockedEditionHash": "edf1a2c67ceb9dfe",
+      "shortSha256": "3b5960e0c35c8cd32948b86af87b65c52c5a1f822c0469bd1a820298d5abeca1",
+      "fullSha256": "19fa504a4d1bee8c5528290536a2636aca9b261f7166bc0a1fe037d32ead08e2",
+      "shortSeconds": 180,
+      "fullSeconds": 360,
+      "shortMinutes": 3,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-19"
+      },
+      "fullTimingReportedOn": "2026-12-17"
+    },
+    {
+      "storyId": "squirrel-setu",
+      "locale": "hi-IN",
+      "sourceVersion": 1,
+      "sourceBlobSha1": "ff7fad50cfa3aa8aa1e688812ef9a771ec831139",
+      "reviewedSha256": "5cf17adc1a1945833eb86b89deda628d1a9ba77cf96238ebc705332ef8eb04e9",
+      "lockedEditionHash": "fa8effae5e6c537e",
+      "shortSha256": "1306ddfc577fe4f3821f00d760be92388d2428364c8f95d935bd2b3e26b4c4ba",
+      "fullSha256": "4c6e3c26a710cb482b1820eac6b79045ecbb8643f2c5d083917e53474f863191",
+      "shortSeconds": 180,
+      "fullSeconds": 360,
+      "shortMinutes": 3,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-19"
+      },
+      "fullTimingReportedOn": "2026-12-17"
+    },
+    {
+      "storyId": "shabari-berries",
+      "locale": "ta-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "5ba79a2b8b4e19b113dd3ddfe990a40d181a133c",
+      "reviewedSha256": "847bd9f2b3bfb61b271d93c7054e55f1831431e57bc3361641b897a7aeb45036",
+      "lockedEditionHash": "034e701579704ea7",
+      "shortSha256": "2eaf352198b16ce8b10a61dac0a593dad66990b1edc401080343238ae8844279",
+      "fullSha256": "4aa567def94923b963c0dd838354ac596dd11d9ebe44e65f91cc5499d96d5244",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-17"
+    },
+    {
+      "storyId": "shabari-berries",
+      "locale": "hi-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "5ba79a2b8b4e19b113dd3ddfe990a40d181a133c",
+      "reviewedSha256": "522399dd5642f05f992b963f37787e7d9971da6acd20a528089efc22411cc3ec",
+      "lockedEditionHash": "24336c309af137b9",
+      "shortSha256": "9ae3bdb94283d1f59cb6d654bd55462cee4cf6a00c76f27b07a82e1fc3044299",
+      "fullSha256": "acf1cdc48825f44d2386d4984a6851e53e2812ef04e0b9fafcade89d4443e2b8",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-17"
+    },
+    {
+      "storyId": "hanuman-reminded",
+      "locale": "ta-IN",
+      "sourceVersion": 1,
+      "sourceBlobSha1": "7a595502800193fd1a00d9f742928c31eb46d586",
+      "reviewedSha256": "adf462052f17704cbdd4a4b623c829dbc7fc9f9136bc46ff5af4b9e6474b70ed",
+      "lockedEditionHash": "bdd385da6c82c55b",
+      "shortSha256": "b9d92c34842a2b0e78ffec78635406b4f05cc93e757cd192afc522f370224c44",
+      "fullSha256": "69d3328d032aea80aed7df1e89475589e1302757599f51020f9e9457904f89f3",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-15"
+      },
+      "fullTimingReportedOn": "2026-12-17"
+    },
+    {
+      "storyId": "hanuman-reminded",
+      "locale": "hi-IN",
+      "sourceVersion": 1,
+      "sourceBlobSha1": "7a595502800193fd1a00d9f742928c31eb46d586",
+      "reviewedSha256": "2530b2095e6fbae6f10fd933e3f7f61448639517a5bea1330b9587446824e18a",
+      "lockedEditionHash": "05739983091cff5d",
+      "shortSha256": "59a7f938d323289e9ee99170df72fd4717542ac22d5cc7fb9022ccc331055608",
+      "fullSha256": "e2a92ecfbb401c20438bc3468fbbbddd4b839af6a90c7007fecceca9f1f0da21",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-15"
+      },
+      "fullTimingReportedOn": "2026-12-17"
+    },
+    {
+      "storyId": "guha-boatman",
+      "locale": "ta-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "663e675b93dec9876c84a6a7e7dc092780ee3589",
+      "reviewedSha256": "c3d26b3327e49129a16be8f4c76ffd228a20c01fd2f2de7edcb9d19cb101a271",
+      "lockedEditionHash": "cba5c2814324d9b0",
+      "shortSha256": "2f380e06354ccd75f965bb3ef0382fe30b693d49bf61abeb46cb00d710132565",
+      "fullSha256": "55ee692475522e92f08dffc97ff973d9f8ea40e6d9dd35a30ffe4c764898d1f6",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-20"
+      },
+      "fullTimingReportedOn": "2026-12-17"
+    },
+    {
+      "storyId": "guha-boatman",
+      "locale": "hi-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "663e675b93dec9876c84a6a7e7dc092780ee3589",
+      "reviewedSha256": "54ee52acfc838f6dc871a1c0ffee7224662680891eeaa63dce7aa851df117df1",
+      "lockedEditionHash": "f20517723eec7f83",
+      "shortSha256": "eb95cb33d22b5fd6488f63174a1cc557b77551d5a271d9e23abc4666a1ce5703",
+      "fullSha256": "cd465433b0eb73cbecad33b1cccc59e30a0a3a7bca48170221652fd5cb8f5c89",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-20"
+      },
+      "fullTimingReportedOn": "2026-12-17"
+    }
+  ]
+}

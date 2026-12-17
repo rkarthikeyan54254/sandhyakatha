@@ -72,29 +72,6 @@
       ]
     },
     {
-      "id": "guha-boatman",
-      "version": 1,
-      "hash": "f02e078b6f1f668e",
-      "stats": {
-        "short": {
-          "declaredMinutes": 3,
-          "spokenWords": 297,
-          "computedMinutes": 3
-        },
-        "full": {
-          "declaredMinutes": 7,
-          "spokenWords": 797,
-          "computedMinutes": 7
-        }
-      },
-      "violations": [
-        "short: 297 words not 300–360",
-        "full: declares 7m not 6m",
-        "full: 797 words not 650–680",
-        "full: reads 7m not 6m"
-      ]
-    },
-    {
       "id": "rama-returns",
       "version": 1,
       "hash": "426730455bbc0e1f",

@@ -34,6 +34,10 @@ All nine pages open on the six-minute Full telling. Short remains selectable. Th
 
 All twelve pages open on the six-minute Full telling with the three-minute Short selectable. The eight native editions also serve both approved tellings through the in-app reader data. [Production verification](evidence/four-approved-stories-release-2026-12-17.json) · [Source decisions](evidence/four-approved-stories-sources-2026-12-17.md)
 
+## Approved for the next release
+
+The Squirrel Who Carried Sand, Śabarī’s Tasted Berries, Jāmbavān Reminds Hanumān, and Guha Keeps Watch have approved six-minute Tamil and Hindi Full tellings. The release includes Śabarī’s source correction and Guha’s six-minute English Full. The existing Shorts are retained. [Release record](evidence/ramayana-four-release-2026-12-17.json) · [Source notes](evidence/ramayana-four-sources-2026-12-17.md)
+
 ## Checklist for each story
 
 - [ ] Confirm the canonical claims and the English Full. Preserve approved tellings that already meet the requirements.

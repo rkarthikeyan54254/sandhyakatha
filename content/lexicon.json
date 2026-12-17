@@ -4163,5 +4163,35 @@
     "say": "aa-da-noor",
     "kind": "place",
     "gloss": "Nandanār’s village in the Periya Purāṇam."
+  },
+  "Pampā": {
+    "id": "pampa-lake",
+    "native": {
+      "deva": "पम्पा",
+      "taml": "பம்பை"
+    },
+    "say": "PUM-paa",
+    "ipa": "ˈpɐm.paː",
+    "kind": "place",
+    "gloss": "The lake near Śabarī’s hermitage, reached by Rāma and Lakṣmaṇa on their search for Sītā.",
+    "aliases": [
+      "Pampa",
+      "Pampa Lake"
+    ]
+  },
+  "Niṣādas": {
+    "id": "nishada-people",
+    "native": {
+      "deva": "निषाद",
+      "taml": "நிஷாதர்"
+    },
+    "say": "nih-SHAA-duhs",
+    "ipa": "niˈʂaː.dɐs",
+    "kind": "word",
+    "gloss": "The people led by Guha on the Gaṅgā in the Ayodhyā Kāṇḍa.",
+    "aliases": [
+      "Nishadas",
+      "Niṣādas"
+    ]
   }
 }

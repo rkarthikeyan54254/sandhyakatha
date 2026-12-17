@@ -16,7 +16,15 @@ const retainedNativeShorts = new Map([
  ['hi-IN/govardhana/v3','a4cf7cb9b01d124d1294e5a73f0c0d97fd5d35a3b88275298aa92ddf08837ac0'],
  ['ta-IN/govardhana/v3','f775722acfb5875fac53bdf50312504794a53bd63a9934c0867d5170dd6d2554'],
  ['hi-IN/hanuman-tail/v1','524f9fd8aab8ccf6cec8f968902d1d4083434a41f315738e25ff15b1ac060c39'],
- ['ta-IN/hanuman-tail/v1','3bebb01251b8a7e89a76c846699528cb186e21e8bcd5bfb35a3bd56a89282c98']
+ ['ta-IN/hanuman-tail/v1','3bebb01251b8a7e89a76c846699528cb186e21e8bcd5bfb35a3bd56a89282c98'],
+ ['hi-IN/guha-boatman/v2','341c869239f96b2e22aec99f6b236a8bcb31bb62640885f34a8e05540631b190'],
+ ['hi-IN/hanuman-reminded/v1','96a00ca6f3bf851efe9751f913ae7a777789f5f2120a002b8d3811196508f69b'],
+ ['hi-IN/shabari-berries/v3','598d556e0ef12a67544ae129b48f9e12a969ff645275f07ad84368d877d92a78'],
+ ['hi-IN/squirrel-setu/v1','1184a1d4c38861c1e0ca6c2ad292e23d419324c5bb054a8f112f6731aa9c7421'],
+ ['ta-IN/guha-boatman/v2','958e9f05bb8e39df399fed2a2b4032cdc6bf9f57af5a2da216e69a7742893594'],
+ ['ta-IN/hanuman-reminded/v1','e3359557fe7dca1f0029a1a9e93b158fba0c24dfe05d0787b15d8f46ba4f318a'],
+ ['ta-IN/shabari-berries/v3','4df5717852ad483b47be71ed94ed9f3a9351b8afcdb11f4d8594dcfa2934d5b9'],
+ ['ta-IN/squirrel-setu/v1','cb6c1d1eb65c08bc4a4b1efb0fd6fe1abb3320a76ba3fee0dfeda2dc51b3f0fd']
 ]);
 
 export function isRetainedNativeShort(source,doc){
@@ -28,9 +36,14 @@ export function isRetainedNativeShort(source,doc){
  return digest([short,doc.review?.nativeReadAloud?.short,names])===seal;
 }
 
+const retainedEnglishShorts = new Map([
+ ['govardhana/v3','3ec60880d5e275aaa69b0d636b716809332904492019a0e301f93c1136dea6c3'],
+ ['guha-boatman/v2','eb8800629fc99fd850d0ba739cba67af6b216b4cd6fb17ad5263ea330442f651']
+]);
+
 export function isRetainedEnglishShort(story){
- return story.id==='govardhana'&&story.version===3&&!!story.lengths?.short&&
-  digest(story.lengths.short)==='3ec60880d5e275aaa69b0d636b716809332904492019a0e301f93c1136dea6c3';
+ const seal=retainedEnglishShorts.get(`${story.id}/v${story.version}`);
+ return !!seal&&!!story.lengths?.short&&digest(story.lengths.short)===seal;
 }
 
 function baseline(root){

@@ -152,9 +152,9 @@
       "hash": "21d533b19feddd4e"
     },
     "hi-IN/guha-boatman": {
-      "sourceVersion": 1,
+      "sourceVersion": 2,
       "status": "approved",
-      "hash": "9805a98f9fab5be8"
+      "hash": "f20517723eec7f83"
     },
     "hi-IN/hanuman-own-ramayana": {
       "sourceVersion": 2,
@@ -164,7 +164,7 @@
     "hi-IN/hanuman-reminded": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "10539670a8e51dbe"
+      "hash": "05739983091cff5d"
     },
     "hi-IN/hanuman-ring-sita": {
       "sourceVersion": 2,
@@ -367,9 +367,9 @@
       "hash": "bb7d7eb6794283ec"
     },
     "hi-IN/shabari-berries": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "c92f07dacb1acac9"
+      "hash": "24336c309af137b9"
     },
     "hi-IN/shakambhari": {
       "sourceVersion": 2,
@@ -394,7 +394,7 @@
     "hi-IN/squirrel-setu": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "647f53e5a2f20b3a"
+      "hash": "fa8effae5e6c537e"
     },
     "hi-IN/sudama-poha": {
       "sourceVersion": 2,
@@ -632,9 +632,9 @@
       "hash": "3937f01f6b7abfad"
     },
     "ta-IN/guha-boatman": {
-      "sourceVersion": 1,
+      "sourceVersion": 2,
       "status": "approved",
-      "hash": "54e7cbf4d3286f19"
+      "hash": "cba5c2814324d9b0"
     },
     "ta-IN/hanuman-own-ramayana": {
       "sourceVersion": 2,
@@ -644,7 +644,7 @@
     "ta-IN/hanuman-reminded": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "7cb8116c2097df62"
+      "hash": "bdd385da6c82c55b"
     },
     "ta-IN/hanuman-ring-sita": {
       "sourceVersion": 2,
@@ -847,9 +847,9 @@
       "hash": "e20e8c3053ec6bba"
     },
     "ta-IN/shabari-berries": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "f9ecb0b9f7ed76c8"
+      "hash": "034e701579704ea7"
     },
     "ta-IN/shakambhari": {
       "sourceVersion": 2,
@@ -874,7 +874,7 @@
     "ta-IN/squirrel-setu": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "aa873716a7a205a0"
+      "hash": "edf1a2c67ceb9dfe"
     },
     "ta-IN/sudama-poha": {
       "sourceVersion": 2,

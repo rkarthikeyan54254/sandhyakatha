@@ -106,7 +106,7 @@
     },
     "shabari-berries": {
       "canonStatus": "published",
-      "storyVersion": 2,
+      "storyVersion": 3,
       "image": {
         "status": "approved",
         "type": "illustration",
@@ -344,7 +344,7 @@
     },
     "guha-boatman": {
       "canonStatus": "published",
-      "storyVersion": 1,
+      "storyVersion": 2,
       "image": {
         "status": "approved",
         "type": "illustration",
