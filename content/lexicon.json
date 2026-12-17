@@ -3926,15 +3926,23 @@
   },
   "Manikkavasakar": {
     "id": "manikkavasakar",
-    "native": { "taml": "மாணிக்கவாசகர்", "deva": "माणिक्कवाचकर" },
+    "native": {
+      "taml": "மாணிக்கவாசகர்",
+      "deva": "माणिक्कवाचकर"
+    },
     "say": "MAA-nik-kuh-VAA-suh-gur",
     "kind": "person",
     "gloss": "Tamil Śaiva poet-saint of the Naalvar, whose Tiruvācakam forms part of the eighth Tirumurai.",
-    "aliases": ["Manikkavacakar"]
+    "aliases": [
+      "Manikkavacakar"
+    ]
   },
   "Vandi": {
     "id": "vandi",
-    "native": { "taml": "வந்தி", "deva": "वन्दि" },
+    "native": {
+      "taml": "வந்தி",
+      "deva": "वन्दि"
+    },
     "say": "VUN-dee",
     "kind": "person",
     "gloss": "The pittu seller for whom Śiva carried earth to the Vaigai.",
@@ -3942,7 +3950,10 @@
   },
   "Tirupperundurai": {
     "id": "tirupperundurai",
-    "native": { "taml": "திருப்பெருந்துறை", "deva": "तिरुप्पेरुन्दुरै" },
+    "native": {
+      "taml": "திருப்பெருந்துறை",
+      "deva": "तिरुप्पेरुन्दुरै"
+    },
     "say": "tee-roop-peh-roon-THOO-rye",
     "kind": "place",
     "gloss": "The sacred place where Śiva came as Manikkavasakar’s teacher.",
@@ -3950,7 +3961,10 @@
   },
   "Madurai": {
     "id": "madurai",
-    "native": { "taml": "மதுரை", "deva": "मदुरै" },
+    "native": {
+      "taml": "மதுரை",
+      "deva": "मदुरै"
+    },
     "say": "muh-DOO-rye",
     "kind": "place",
     "gloss": "The Pandya capital in the sacred plays of Śiva.",
@@ -3958,7 +3972,10 @@
   },
   "Vaigai": {
     "id": "vaigai",
-    "native": { "taml": "வைகை", "deva": "वैगै" },
+    "native": {
+      "taml": "வைகை",
+      "deva": "वैगै"
+    },
     "say": "VY-guy",
     "kind": "place",
     "gloss": "The river that flows through Madurai.",
@@ -3966,7 +3983,10 @@
   },
   "pittu": {
     "id": "pittu",
-    "native": { "taml": "பிட்டு", "deva": "पिट्टु" },
+    "native": {
+      "taml": "பிட்டு",
+      "deva": "पिट्टु"
+    },
     "say": "PIT-too",
     "kind": "term",
     "gloss": "A steamed rice-flour dish offered by Vandi to Śiva.",
@@ -3982,5 +4002,166 @@
     "kind": "term",
     "gloss": "The rainy-season month named in the account of Śatrughna’s first stay at Vālmīki’s hermitage.",
     "aliases": []
+  },
+  "Dehalīśa": {
+    "id": "dehalisa",
+    "native": {
+      "taml": "தேஹளீசர்",
+      "deva": "देहलीश"
+    },
+    "say": "deh-ha-lee-sha",
+    "kind": "deity",
+    "gloss": "Lord of the threshold; the current ledger names this local epithet.",
+    "aliases": []
+  },
+  "Mathurā": {
+    "id": "mathura",
+    "native": {
+      "taml": "மதுரா",
+      "deva": "मथुरा"
+    },
+    "say": "muh-thu-raa",
+    "ipa": "mətʰuɾaː",
+    "kind": "place",
+    "gloss": "The northern pilgrimage city named in Madhurakavi’s journey.",
+    "aliases": [
+      "Mathura"
+    ]
+  },
+  "Māṟaṉ": {
+    "id": "maran",
+    "native": {
+      "taml": "மாறன்",
+      "deva": "मारन"
+    },
+    "say": "maa-ran",
+    "ipa": "maːɾan",
+    "kind": "person",
+    "gloss": "Nammāḻvār’s birth name in this telling.",
+    "aliases": [
+      "Maran"
+    ]
+  },
+  "Nammāḻvār": {
+    "id": "nammalvar",
+    "native": {
+      "taml": "நம்மாழ்வார்",
+      "deva": "नम्माळ्वार"
+    },
+    "say": "nam-maahl-vaar",
+    "ipa": "nammaːɻʋaːɾ",
+    "kind": "person",
+    "gloss": "The teacher whom Madhurakavi praises; the name means our Āḻvār.",
+    "aliases": [
+      "Nammalvar",
+      "Nammazhwar"
+    ]
+  },
+  "Periyāḻvār": {
+    "id": "periyalvar",
+    "native": {
+      "taml": "பெரியாழ்வார்",
+      "deva": "पेरियाळ्वार"
+    },
+    "say": "peh-ree-yaahl-vaar",
+    "ipa": "peɾijaːɻʋaːɾ",
+    "kind": "person",
+    "gloss": "Āṇḍāḷ's father, whose flower-garland service is part of this telling.",
+    "aliases": [
+      "Periyalvar",
+      "Periyazhwar"
+    ]
+  },
+  "Tirukkaḍalmallai": {
+    "id": "tirukkadalmallai",
+    "native": {
+      "taml": "திருக்கடல்மல்லை",
+      "deva": "तिरुक्कडलमल्लै"
+    },
+    "say": "ti-ruk-ka-dal-mal-lai",
+    "kind": "place",
+    "gloss": "Bhūtam’s place in the current source ledger.",
+    "aliases": []
+  },
+  "Tirumayilai": {
+    "id": "tirumayilai",
+    "native": {
+      "taml": "திருமயிலை",
+      "deva": "तिरुमयिलै"
+    },
+    "say": "ti-ru-ma-yi-lai",
+    "kind": "place",
+    "gloss": "Pēy’s place in the current source ledger.",
+    "aliases": []
+  },
+  "Tirunāḷaippōvār": {
+    "id": "tirunalaippovar",
+    "native": {
+      "taml": "திருநாளைப்போவார்",
+      "deva": "तिरुनाळैप्पोवार"
+    },
+    "say": "ti-ru-naa-lai-poh-vaar",
+    "kind": "person",
+    "gloss": "A name of Nandanār, the devotee who said he would go tomorrow."
+  },
+  "Tiruvekkā": {
+    "id": "tiruvekka",
+    "native": {
+      "taml": "திருவெஃகா",
+      "deva": "तिरुवेक्का"
+    },
+    "say": "ti-ru-vek-kaa",
+    "kind": "place",
+    "gloss": "Poygai’s place in the current source ledger.",
+    "aliases": []
+  },
+  "Tiruvāymoḻi": {
+    "id": "tiruvaymoli",
+    "native": {
+      "taml": "திருவாய்மொழி",
+      "deva": "तिरुवाय्मोळि"
+    },
+    "say": "ti-ru-vaay-mo-zhi",
+    "kind": "term",
+    "gloss": "One of Nammāḻvār’s four works, honored as the Tamil Veda.",
+    "aliases": [
+      "Tiruvaymoli",
+      "Thiruvaimozhi"
+    ]
+  },
+  "Trivikrama": {
+    "id": "trivikrama",
+    "native": {
+      "taml": "திரிவிக்கிரமர்",
+      "deva": "त्रिविक्रम"
+    },
+    "say": "tri-vik-ra-ma",
+    "kind": "deity",
+    "gloss": "The Lord of Tirukkōvalūr in the current source ledger.",
+    "aliases": []
+  },
+  "Tāmiraparaṇi": {
+    "id": "tamiraparani",
+    "native": {
+      "taml": "தாமிரபரணி",
+      "deva": "तामिरपरणी"
+    },
+    "say": "taa-mi-ra-pa-ra-ni",
+    "kind": "place",
+    "gloss": "The river beside Tirukkurukūr in this telling.",
+    "aliases": [
+      "Tamiraparani",
+      "Thamirabarani"
+    ]
+  },
+  "Ādaṉūr": {
+    "id": "adanur",
+    "native": {
+      "taml": "ஆதனூர்",
+      "deva": "आदनूर"
+    },
+    "say": "aa-da-noor",
+    "kind": "place",
+    "gloss": "Nandanār’s village in the Periya Purāṇam."
   }
 }

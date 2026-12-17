@@ -2,21 +2,23 @@
   "id": "nandanar-bull",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 1,
-  "updated": "2026-09-15",
+  "version": 2,
+  "updated": "2026-12-17",
   "title": "Nandanār and the Bull",
   "tease": "He made the drums the temples played on, and was never allowed in to hear them. At Tiruppuṅkūr the stone bull is in the way.",
   "source": {
     "corpus": "nayanmar",
     "tradition": "tamil-shaiva",
     "work": "Periya Purāṇam",
-    "locus": "Tiru Nāḷaippōvār Nāyaṉār Purāṇam",
+    "locus": "Tiru Nāḷaippōvār Nāyaṉār Purāṇam, vv. 1056–1066",
     "stability": "regional",
-    "traditionNote": "Sēkkiḻār set this down in the twelfth century; Nampiyāṇṭār Nampi a century earlier already calls him the servant who was outside the castes. The Tiruppuṅkūr episode is told the same way everywhere. What follows at Chidambaram is not, and this telling does not go there.",
+    "traditionNote": "Sēkkiḻār recounts the service, the visit to Tiruppuṅkūr and the later longing for Tillai. The story stops before the Chidambaram visit. Later tellings of that visit differ.",
     "checkedAgainst": [
       "Sēkkiḻār, Periya Purāṇam — Tiru Nāḷaippōvār Nāyaṉār Purāṇam, Mummaiyāl Ulakāṇṭa Sarukkam; T. N. Ramachandran's English verse translation, st. 11–17",
       "G. Vanmikanathan, Periya Puranam: A Tamil Classic",
-      "Sivalōkanāthar temple, Tiruppuṅkūr — the off-centre Nandi, and the tank he dug"
+      "Sivalōkanāthar temple, Tiruppuṅkūr — the off-centre Nandi, and the tank he dug",
+      "Periya Purāṇam, Tiru Nāḷaippōvār Nāyaṉār Purāṇam, Project Madurai §4.4, vv. 1056–1066",
+      "Devalayam, Sivalokanathar Temple, Tirupunkur (modern site description)"
     ],
     "sourcing": [
       {
@@ -24,36 +26,36 @@
         "locus": "Periya Purāṇam, Tiru Nāḷaippōvār Nāyaṉār Purāṇam"
       },
       {
-        "claim": "He was born into a family kept outside the temple; Sēkkiḻār names the community Pulaiyar",
-        "locus": "ibid. st. 11"
+        "claim": "He was born into the excluded Pulaiyar community, as named in the text",
+        "locus": "Periya Purāṇam, Tiru Nāḷaippōvār Nāyaṉār Purāṇam, Project Madurai §4.4, vv. 1047–1056"
       },
       {
-        "claim": "He supplied temples with hide for drum heads, gut for the strings of the yāḻ, and gōrōcanā pigment",
-        "locus": "ibid. st. 13"
+        "claim": "He gave hides, straps and strings for instruments and gorocana for worship; he sang and danced outside temple entrances",
+        "locus": "Periya Purāṇam, Tiru Nāḷaippōvār Nāyaṉār Purāṇam, Project Madurai §4.4, vv. 1058–1060"
       },
       {
-        "claim": "He longed to go to Chidambaram and put it off daily, saying he would go tomorrow, from which he is called Tirunāḷaippōvār",
-        "locus": "ibid."
+        "claim": "After the Tiruppuṅkūr visit he longed to go to Tillai and kept saying that he would go tomorrow",
+        "locus": "Periya Purāṇam, Tiru Nāḷaippōvār Nāyaṉār Purāṇam, Project Madurai §4.4, vv. 1065–1066"
       },
       {
-        "claim": "At Tiruppuṅkūr he stood outside and the view of the shrine was blocked by the unusually large stone Nandi",
-        "locus": "ibid. st. 17 and the translator's note"
+        "claim": "He went to Tiruppuṅkūr, sang near the entrance and wanted to see the Lord straight ahead of him",
+        "locus": "Periya Purāṇam, Tiru Nāḷaippōvār Nāyaṉār Purāṇam, Project Madurai §4.4, vv. 1061–1062"
       },
       {
-        "claim": "Śiva commanded the bull to step aside, and it did, giving him an unobstructed sight",
-        "locus": "ibid. st. 17"
+        "claim": "Śiva granted him grace by moving the bull aside so that he could see",
+        "locus": "Periya Purāṇam, Tiru Nāḷaippōvār Nāyaṉār Purāṇam, Project Madurai §4.4, v. 1062"
       },
       {
-        "claim": "The Nandi at the Sivalōkanāthar temple stands off-axis to this day and is shown as this",
-        "locus": "Tiruppuṅkūr temple"
+        "claim": "The present Sivalokanathar temple is described with Nandi set off the axis of the shrine",
+        "locus": "Devalayam, Sivalokanathar Temple, Tirupunkur"
       },
       {
-        "claim": "He also dug the temple tank at Tiruppuṅkūr",
-        "locus": "Periya Purāṇam; the Kuḷam Veṭṭiya Vināyakar shrine there"
+        "claim": "He made the tank, went around the outside of the temple and returned home",
+        "locus": "Periya Purāṇam, Tiru Nāḷaippōvār Nāyaṉār Purāṇam, Project Madurai §4.4, vv. 1063–1064"
       },
       {
-        "claim": "Nobody lets him in, and no rule is repealed in the episode",
-        "locus": "ibid. — absence noted deliberately"
+        "claim": "The passage has him worship outside and does not narrate his entry or the removal of the caste barrier",
+        "locus": "Periya Purāṇam, Tiru Nāḷaippōvār Nāyaṉār Purāṇam, Project Madurai §4.4, vv. 1062–1064"
       }
     ],
     "variants": [
@@ -64,7 +66,7 @@
       }
     ],
     "reviewedBy": "rama",
-    "reviewedOn": "2026-09-15"
+    "reviewedOn": "2026-12-17"
   },
   "audience": {
     "minAge": 8,
@@ -103,208 +105,166 @@
   "lengths": {
     "short": {
       "minutes": 3,
-      "words": 320,
+      "words": 308,
       "blocks": [
         {
           "t": "p",
-          "text": "The drums in the temples were made by a man called «Nandanār»."
+          "text": "The temples around Ādaṉūr needed hides for drums and strings for instruments. «Nandanār» brought what he could. He brought yellow pigment for worship too."
         },
         {
           "t": "p",
-          "text": "He cut the hide and stretched it and dried it. He twisted the gut for the strings of the yāḻ. When they wanted the yellow pigment for the marks on the stone, he brought that too."
+          "text": "He loved «Śiva». When he went to a temple, he stood outside the entrance to sing and dance. People of his community were kept outside because of their birth."
+        },
+        {
+          "t": "p",
+          "text": "The temple accepted the things he brought, but there was no place for him inside."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "He made the music. He was never allowed inside to hear it."
+          "text": "He went to «Tiruppuṅkūr» to serve the Lord there and to see the shrine. He stood outside the entrance and looked toward it. Between him and the shrine sat Nandi, the stone bull that faced the Lord."
         },
         {
           "t": "p",
-          "text": "He wanted to go to Chidambaram and see the Lord who dances, and he kept saying he would go tomorrow, until that became the name people called him by."
-        },
-        {
-          "t": "p",
-          "text": "There was a rule, in that time and that place, that people born into his family stood outside. Not near the door. Outside."
+          "text": "«Nandanār» wanted to see straight into the shrine. He sang at the entrance, but he could see only the back of the bull. From where he stood, it filled the space he needed to see through."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "So that is where he stood. At «Tiruppuṅkūr» he came up to the gate and stopped where he was supposed to stop and looked in."
+          "text": "The *Periya Purāṇam* tells that «Śiva» showed him grace and moved Nandi to one side. From his place outside, «Nandanār» could see the Lord."
         },
         {
           "t": "p",
-          "text": "And he could not see anything at all."
+          "text": "After worshipping, he saw a hollow near the temple and made a tank there. He went around the outside of the temple, bowed again and returned to his village. His visit had given him both the sight he had come for and work he could do for the place."
+        },
+        {
+          "t": "p",
+          "text": "Later he wanted to go to Tillai, where the Lord dances. When the day came to go, he found himself saying, _I will go tomorrow._ People remember him as «Tirunāḷaippōvār», the devotee who kept saying he would go tomorrow."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "Because in the middle of the way, between the gate and the shrine, there is a stone bull. There is one in every «Śiva» temple, sitting and facing in, looking at his lord. At «Tiruppuṅkūr» the bull is a big one."
-        },
-        {
-          "t": "p",
-          "text": "So a man stood at the gate on his toes, as far in as he was permitted to be, and what he had a clear view of was the back of a bull."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "The story says «Śiva» looked out at the man standing in the road, and spoke to the bull, and what he said was: move."
-        },
-        {
-          "t": "p",
-          "text": "And the bull got up and stepped to one side."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "Nobody opened the gate. Nobody said the rule had been wrong. Nobody came out and took him by the arm and walked him in, then or for a long time afterwards."
-        },
-        {
-          "t": "p",
-          "text": "The bull moved, and the man in the road could see, and that was all that happened that day."
+          "text": "The story of that other journey comes later. At «Tiruppuṅkūr» the sight he had wanted opened before him while he stood outside. The temple remembers this in the place where Nandi sits."
         },
         {
           "t": "slow",
-          "text": "It is still sitting off to one side. You can go to «Tiruppuṅkūr» and look at it."
+          "text": "Nandi moved far enough for «Nandanār» to see the shrine. The story leaves him at the entrance where he had come to sing."
         }
       ]
     },
     "full": {
       "minutes": 6,
-      "words": 653,
+      "words": 663,
       "blocks": [
         {
           "t": "p",
-          "text": "Somebody has to make the drums."
+          "text": "In the village of «Ādaṉūr» lived a man named «Nandanār». Some of the things he brought to the temples were things people heard without ever seeing him. He supplied hides for drums, straps and strings for instruments such as the yāḻ."
         },
         {
           "t": "p",
-          "text": "Every temple has them, and the skin on the head of a drum wears out and has to be replaced, and before it is a drum it is an animal that has died and a man who knows how to cut a hide and stretch it and dry it flat."
+          "text": "He brought a yellow pigment that was used in worship."
         },
         {
           "t": "p",
-          "text": "In the Chola country there was a man who did that work, in a village called Ādaṉūr by the river, and his name was «Nandanār»."
+          "text": "He loved «Śiva», and what he brought was his way of serving. People inside the temple could stretch the hides over their drums and put strings on their instruments. They could use the pigment he had brought."
+        },
+        {
+          "t": "p",
+          "text": "He had given them things they needed for their worship."
+        },
+        {
+          "t": "p",
+          "text": "When «Nandanār» wanted to worship there himself, he stayed outside. He belonged to a community that was kept from entering the temple. He had done nothing to deserve that."
+        },
+        {
+          "t": "p",
+          "text": "The place where he had been born and the family he belonged to were enough to keep him out."
+        },
+        {
+          "t": "p",
+          "text": "At temple entrances he would sing. He would dance there too. People inside could worship with the instruments he had helped supply."
+        },
+        {
+          "t": "p",
+          "text": "At the door on the other side, his voice was part of the worship he could make for himself."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "He did more than the drums. He twisted gut into strings for the yāḻ, which is the old Tamil harp. When a temple needed the yellow pigment they use for marking the stone, he brought that as well."
+          "text": "He wanted to serve the Lord at «Tiruppuṅkūr», and to see him. From «Ādaṉūr» he made his way to the temple. As at other temples, he came to the entrance and stayed outside."
         },
         {
           "t": "p",
-          "text": "So on any morning, in any of those temples, most of the sound and some of the colour had come out of his hands."
+          "text": "He sang there and wanted to bow to the Lord with the shrine straight before him. From the entrance there ought to have been a way to look toward it. Between the entrance and the shrine, however, there was a stone bull."
         },
         {
           "t": "p",
-          "text": "And he had never been inside any of them."
+          "text": "The bull was Nandi, facing toward «Śiva». Anyone inside could move round him. For the man standing outside the doorway, the stone bull was all there was to see."
+        },
+        {
+          "t": "p",
+          "text": "He could see where Nandi was looking, but he could not see what Nandi could see."
+        },
+        {
+          "t": "p",
+          "text": "«Nandanār» had come to this temple out of love for the Lord inside. He had done his part for temples by bringing the things that were needed there. Now from his place at the entrance he wanted one thing: to see the Lord for whom he was singing."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "There was a rule. In that time and in that place, people born into his family did not go into the temple. They did not stand at the door either. They stood outside, at a distance that was understood by everybody and did not have to be said."
+          "text": "In «Sēkkiḻār»'s account, «Śiva» granted him that sight. Nandi moved to one side. Where a moment before «Nandanār» could see only the bull, there was now a way to look past him to the shrine."
         },
         {
           "t": "p",
-          "text": "It was not invented that morning to be cruel to him. It was old, and it was simply how things were done."
-        },
-        {
-          "t": "p",
-          "text": "That is the part that is hardest to explain and most important to say. He was kept out because of the family he was born into, and it was wrong, and almost nobody around him thought so."
+          "text": "From the entrance, «Nandanār» bowed to the Lord. He could see what he had come to see. The account does not tell us that the people who kept him outside changed their rule that day."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "He wanted, more than he wanted anything, to go to Chidambaram and see the Lord who dances. He would tell himself he would go — tomorrow, he would say, I will go tomorrow — and then not go, and say it again the next day."
+          "text": "After he had worshipped, «Nandanār» saw a hollow near the temple and made a tank there. He had come to see the Lord, and he found another way to serve the place where he had found him."
         },
         {
           "t": "p",
-          "text": "He said it so often that it became his name. In Tamil they call him Tirunāḷaippōvār: the holy man who will go tomorrow."
+          "text": "Then he walked around the outside of the temple and bowed. He took his leave and went home to «Ādaṉūr». On other journeys he continued to visit and serve the places of «Śiva» as he had done before."
+        },
+        {
+          "t": "p",
+          "text": "There was another temple he wanted to visit, at Tillai, where «Śiva» dances. «Nandanār» longed to go there. When a new day came, he would think about the journey, and about being kept outside again."
+        },
+        {
+          "t": "p",
+          "text": "_I will go tomorrow,_ he would say. Then another day would come, and he would say it again. That is how the tradition remembers him as «Tirunāḷaippōvār», the devotee who said he would go tomorrow."
+        },
+        {
+          "t": "p",
+          "text": "This story stops before he makes that other journey. At «Tiruppuṅkūr», the temple remembers the visitor who stood at the entrance and looked in. A visitor today can see Nandi sitting to one side instead of directly in the line to the shrine."
         },
         {
           "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "On the way, he came to a place called «Tiruppuṅkūr»."
-        },
-        {
-          "t": "p",
-          "text": "And he did what he always did. He came up as far as he was permitted to come, and stopped, and stood in the road, and looked in through the gate towards the shrine."
-        },
-        {
-          "t": "p",
-          "text": "And he could not see a thing."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "Here is why, and you can check it yourself, because the building is still standing."
-        },
-        {
-          "t": "p",
-          "text": "In a «Śiva» temple there is always a bull outside the shrine, lying down, facing in, looking at his lord. He has been looking for a very long time and he is not going to stop. At «Tiruppuṅkūr» the bull is unusually large, and he was sitting exactly in the middle of the line between the gate and the god."
-        },
-        {
-          "t": "p",
-          "text": "If you were allowed inside you would simply walk round him. If you were not allowed inside, and the gate was as close as you were ever going to get, then what you had come all that way to see was the back of a stone bull."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "So «Nandanār» stood in the road and looked at the back of the bull."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "And the story says that «Śiva» looked out at the man standing in the road, and did not call him in, and did not argue with anybody about the rule."
-        },
-        {
-          "t": "p",
-          "text": "He spoke to his own bull, in his own house, and told him to move."
-        },
-        {
-          "t": "p",
-          "text": "And the bull stood up and stepped to the side."
         },
         {
           "t": "aside",
-          "text": "«Nandanār»'s last journey was to Chidambaram, and what happened there is told in more than one way — by «Sēkkiḻār» in the twelfth century, very differently in a Tamil opera of 1861, and differently again by writers today who find the ending hard. It is a real argument and worth having. This telling stops at «Tiruppuṅkūr», where nobody disagrees."
-        },
-        {
-          "t": "beat"
+          "text": "The earlier poet Nampiyāṇṭār Nampi names this devotee in his collection. Sēkkiḻār tells what later happens at Chidambaram. The nineteenth-century opera and other later tellings handle that part differently, and it lies outside this reading."
         },
         {
           "t": "p",
-          "text": "Nothing else changed that day. The gate was not opened. No one came out to him. Nobody announced that the rule had been a mistake, and it went on being the rule for a very long time after he was dead."
-        },
-        {
-          "t": "p",
-          "text": "One man in the road got to see, because the furniture was moved for him."
+          "text": "The temple had a place for the things «Nandanār» brought, and the singer himself was left outside. When Nandi moved, there was a clear line from his place at the door to the Lord he had come to see."
         },
         {
           "t": "slow",
-          "text": "The bull at «Tiruppuṅkūr» is still sitting off to one side, out of the way of the door. You can go and stand where he stood and look."
+          "text": "He was still standing outside when the shrine came into view."
         }
       ]
     }
@@ -314,20 +274,20 @@
     "reason": "the same wrong, on the other side of the country, and there the person who kept the rule is the one who changes"
   },
   "close": {
-    "question": "Śiva moved the bull instead of opening the gate. Why do you think the story tells it that way round?",
-    "seed": "Somebody can be completely in the right and still be left standing outside.",
+    "question": "What would you have wanted the people at the temple to do when they saw Nandanār at the entrance?",
+    "seed": "Giving someone a way to see can matter. Making a place for them matters too.",
     "ifTheyAsk": [
       {
         "q": "Why wasn't he allowed in?",
-        "a": "Because of the family he was born into. That was the rule where he lived, and it was wrong, and most people around him did not think so. Saying it plainly is better than explaining it away."
+        "a": "He was kept outside because of the community he was born into. Even the man whose work helped the temple worship was denied a place inside. That exclusion was unjust."
       },
       {
         "q": "Did the rule change after that?",
-        "a": "No. Not then. People are still working on it, and there are people alive now who will tell you it is not finished. That is a truer answer than saying it was fixed."
+        "a": "The passage says that he could see the shrine. It describes his worship from outside, the tank and his return home. It does not tell of the exclusion rule being lifted."
       },
       {
         "q": "Is the bull really still there?",
-        "a": "Yes. At the Sivalōkanāthar temple at Tiruppuṅkūr, sitting off to one side instead of in the middle, so you can see straight in from the gate."
+        "a": "The stone Nandi at the Sivalokanathar temple is described as sitting to one side of the line to the shrine. The temple tradition links its position to his visit."
       }
     ]
   }

@@ -1,0 +1,173 @@
+{
+  "status": "approved-preparing-release",
+  "reviewer": "rama",
+  "reviewedOn": "2026-12-17",
+  "userStatement": "All four reviewed and approved. Āṇḍāḷ and Nandanār are 3 minutes Short and 6 minutes Full in Tamil and Hindi.",
+  "reviewPacketSha256": "df18f1e6007111045b7396d98ac4833a8a4530c01d86c2445a5032393f8d24b9",
+  "scope": "English, Tamil, and Hindi revisions in the four-story source review packet, including the rendered names and parent material.",
+  "sources": "studio/locale-parity/evidence/four-approved-stories-sources-2026-12-17.md",
+  "timing": "The two revised native readings of each newly timed story were given in whole minutes for each language. The retained readings match the exact earlier approved blocks and displayed names.",
+  "lexiconAdded": [
+    "Dehalīśa",
+    "Mathurā",
+    "Māṟaṉ",
+    "Nammāḻvār",
+    "Periyāḻvār",
+    "Tirukkaḍalmallai",
+    "Tirumayilai",
+    "Tirunāḷaippōvār",
+    "Tiruvekkā",
+    "Tiruvāymoḻi",
+    "Trivikrama",
+    "Tāmiraparaṇi",
+    "Ādaṉūr"
+  ],
+  "canonical": [
+    {
+      "storyId": "andal-garland",
+      "version": 2,
+      "reviewedSha256": "e78baa723ad3019b8a7ae4a75bd7467a8c289b6a3dfc184a21f3668748245de9",
+      "oldPin": "2c44ab1a6d0268fc398d61bd3a21df4fdb110e41",
+      "newPin": "1c737378658cf86528047c33b2941c39d959c781",
+      "shortSha256": "e6a285944047e49cb02d715291cdf5485016d287253ada1f6c5637f5c9a2acf3",
+      "fullSha256": "86d70a6782a9a7bfdfa7fc623ca28b357faa6434a038e278b4ad7ce9338f6a4d",
+      "hero": "/media/stories/andal-garland/hero.webp"
+    },
+    {
+      "storyId": "nammalvar-silence",
+      "version": 3,
+      "reviewedSha256": "6d7b3e2eaf5c926059cbe091fe3c8ffb47ff92303d0790ea4c630d70f1cb4558",
+      "oldPin": "01b0c0ba645d068c8609a5c1f0908866e11fc308",
+      "newPin": "a29defaeab3cf4faf56c8950ff40ae6a8c98e6cd",
+      "shortSha256": "0784442040bf679efd556518c66651bbdf8385981c5238cc8260d3769cfcaba2",
+      "fullSha256": "4a160392a2c361e15b753bb2754136695b8e188f34522e6edea8159ceb047832",
+      "hero": "/media/stories/nammalvar-silence/hero.webp"
+    },
+    {
+      "storyId": "nandanar-bull",
+      "version": 2,
+      "reviewedSha256": "c1e8570d0972fa70390af3e4765857c23f1809b9c1946300e0fb91ffdc1172f4",
+      "oldPin": "4c743159f435479a30aaffc9efecbcae6bc9c5e1",
+      "newPin": "bc003bb71734d7e840585410d86e8cb72da9aa11",
+      "shortSha256": "ed9fa2af646f31cf7829f88aa274ed47fa072d4b81d8280877b3b7f425c1d63b",
+      "fullSha256": "9b85ddafaf8ac39b190add3524e944de2e8d50e3fd9553843f2849e603919682",
+      "hero": "/media/stories/nandanar-bull/hero.webp"
+    },
+    {
+      "storyId": "three-in-doorway",
+      "version": 2,
+      "reviewedSha256": "614900de9651ffc02e8757ff376db0c3425502089e7de895757f87cc05050b8c",
+      "oldPin": "55cf4ae2a61a6014a322fe89da7a665ab908fd75",
+      "newPin": "ea5f8fd173b48d32afbb0310eae7e3d429093986",
+      "shortSha256": "e86619c27575d9f7774945a370766b62d9b603a521eb71982fbb24194da2fb53",
+      "fullSha256": "373c8ca7e48cca4af623abb3fd06b185efc2ee12729b3b9c5062a70b8de123dd",
+      "hero": "/media/stories/three-in-doorway/hero.webp"
+    }
+  ],
+  "editions": [
+    {
+      "storyId": "andal-garland",
+      "locale": "ta-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "1c737378658cf86528047c33b2941c39d959c781",
+      "reviewedSha256": "253c34c5154fc033cbfbb642712535eb6c32415b706fe479f81088c7f9983824",
+      "lockedEditionHash": "009490bed321bc14",
+      "shortSha256": "25c8f2d6be65252c43a853ec870b10330085d286836fbd8db847b64bc7a5264b",
+      "fullSha256": "9372f7ba503d301261c7d00f87daf5ac35a7bfb3d0b681d753cc1925340baf2a",
+      "shortSeconds": 180,
+      "fullSeconds": 360,
+      "timingProvenance": "2026-12-17"
+    },
+    {
+      "storyId": "andal-garland",
+      "locale": "hi-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "1c737378658cf86528047c33b2941c39d959c781",
+      "reviewedSha256": "c3ef4dd2dd94b8d8170f1686c1a6b31d099fa813f52d4abae0546393c44b8ec8",
+      "lockedEditionHash": "55bab24f81d3209e",
+      "shortSha256": "42641bcd760337f2e038c688bfb67cc0fda68d0cb81b7ffc5b71236fbb49ae6c",
+      "fullSha256": "49a8c6689cb2a926df0f820eeb606db138395f44e65754148e4ff9e65bf25cce",
+      "shortSeconds": 180,
+      "fullSeconds": 360,
+      "timingProvenance": "2026-12-17"
+    },
+    {
+      "storyId": "nammalvar-silence",
+      "locale": "ta-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "a29defaeab3cf4faf56c8950ff40ae6a8c98e6cd",
+      "reviewedSha256": "9d6651a03fce8f96636d679c1b0885312e5a1caa4fc763bc82ff19f22809d420",
+      "lockedEditionHash": "6df96aa907c1fdb1",
+      "shortSha256": "2284edaebb2b86f840df9f4578b8c5dcece5526ac2d0146377516777ea2391e9",
+      "fullSha256": "31c1096aaf4b8fa695f8f3d0a81b312ea4126eb6aa1bcfed26c0f22672a07c98",
+      "shortSeconds": 180,
+      "fullSeconds": 360,
+      "timingProvenance": "2026-10-14"
+    },
+    {
+      "storyId": "nammalvar-silence",
+      "locale": "hi-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "a29defaeab3cf4faf56c8950ff40ae6a8c98e6cd",
+      "reviewedSha256": "f6e8aae1bc54d637b6815c6b8319db9049d8d3895dca522983ef04f3e797f1cc",
+      "lockedEditionHash": "f209b35296043bbe",
+      "shortSha256": "8640b460299b2941a2a4b54c8cb6ebb4fb2e736d7a3bbd91e540ae3d2aa7ad81",
+      "fullSha256": "9d26441f74bd99a3dbde70a5a6d2f8ca8e009dcbfe09481b4dbe2431cf7ca20e",
+      "shortSeconds": 180,
+      "fullSeconds": 360,
+      "timingProvenance": "2026-10-14"
+    },
+    {
+      "storyId": "nandanar-bull",
+      "locale": "ta-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "bc003bb71734d7e840585410d86e8cb72da9aa11",
+      "reviewedSha256": "8962968c213da823becedab1595766e22699bc520112204e042f9fa19c3351fa",
+      "lockedEditionHash": "773d1120005d55f9",
+      "shortSha256": "549f52899e2dbc1c27bcd721288b62b8a29269cd16e3320b347a97808abdd605",
+      "fullSha256": "11cf87b6351addc71f12b40d3cbb0ddc79aa876503acf97cb9229d22578998a4",
+      "shortSeconds": 180,
+      "fullSeconds": 360,
+      "timingProvenance": "2026-12-17"
+    },
+    {
+      "storyId": "nandanar-bull",
+      "locale": "hi-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "bc003bb71734d7e840585410d86e8cb72da9aa11",
+      "reviewedSha256": "60020da1f8f006fdfe6a5ad194c47a12cd7edc7666a90a609293546a894d3723",
+      "lockedEditionHash": "2d8585e812a88bd0",
+      "shortSha256": "1d0754ed9cc60dafb0ebb903a87872d50c280a44f592089de6e018eef51510a3",
+      "fullSha256": "fc5f6cce60044cb3c56940cec69dc44eae558683e77d8d330adc36ad3c46d2c8",
+      "shortSeconds": 180,
+      "fullSeconds": 360,
+      "timingProvenance": "2026-12-17"
+    },
+    {
+      "storyId": "three-in-doorway",
+      "locale": "ta-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "ea5f8fd173b48d32afbb0310eae7e3d429093986",
+      "reviewedSha256": "7efa86ceb7556a55f9e178caa3318f53db00f6dc0dfa1ecad8cb92f173c64e59",
+      "lockedEditionHash": "7be3e0b10d101dcc",
+      "shortSha256": "91e1c851db61fe00f80fbf6e9f5b32df83aabfbf3c8d1cbdd2f535d1c8f836a5",
+      "fullSha256": "f18818f61cb559e43ec5f2c403e79decd4e8053ce673a589f29033e4cb94a324",
+      "shortSeconds": 180,
+      "fullSeconds": 360,
+      "timingProvenance": "2026-10-14"
+    },
+    {
+      "storyId": "three-in-doorway",
+      "locale": "hi-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "ea5f8fd173b48d32afbb0310eae7e3d429093986",
+      "reviewedSha256": "620311d71fcfb6be19c562ffa5915834d78325552d4c596b30929b3f7eb8c418",
+      "lockedEditionHash": "a3d89a363779df4b",
+      "shortSha256": "b152d62888bffa02475dfeb65cd1d1981ed82f6da88e59e972b16f473df5c493",
+      "fullSha256": "f9fe0a41a6ffb0be79b4371b2f355b5c31b2508a8cdfee9d3619c8142f70d4a8",
+      "shortSeconds": 180,
+      "fullSeconds": 360,
+      "timingProvenance": "2026-10-14"
+    }
+  ]
+}

@@ -2,21 +2,23 @@
   "id": "three-in-doorway",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 1,
-  "updated": "2026-09-15",
+  "version": 2,
+  "updated": "2026-12-17",
   "title": "Three in a Doorway",
   "tease": "A doorway with space for one man to lie down. Then two to sit. Then three to stand. Then somebody else presses in, in the dark.",
   "source": {
     "corpus": "alvar",
     "tradition": "tamil-vaishnava",
     "work": "Mudhal Tiruvantāti, with the commentators' account",
-    "locus": "Tirukkōvalūr; Mudhal Tiruvantāti 1 and 86",
+    "locus": "Tirukkōvalūr; first three Tiruvantātis, opening verses; Mudhal Tiruvantāti 86 and introduction",
     "stability": "variant",
-    "traditionNote": "The doorway is in Poygai's own verse — Mudhal Tiruvantāti 86 names Kōval and the iḍaikaḻi and says 'you and Tirumagaḷ stood there'. The night as a story, with the knocking and the answers, comes from Nampiḷḷai and Periyavāccāṉ Piḷḷai, some five centuries later.",
+    "traditionNote": "Poygai’s verse 86 names the narrow passage at Kōval and both divine presences. The commentary tells of the storm and the three travellers finding room. The opening verses give the two lamps and Pēy’s vision.",
     "checkedAgainst": [
       "Mudhal Tiruvantāti 1 and 86, with the avatārikai of Nampiḷḷai and Periyavāccāṉ Piḷḷai (koyil.org)",
       "Iraṇḍām Tiruvantāti 1; Mūṉṟām Tiruvantāti 1",
-      "Vedānta Deśika, Dehalīśa Stuti, on Trivikrama of Tirukkōvalūr"
+      "Vedānta Deśika, Dehalīśa Stuti, on Trivikrama of Tirukkōvalūr",
+      "Mudhal Tiruvantāti avatārikai and vv. 1, 86 (KOYIL texts and commentary)",
+      "Iraṇḍām Tiruvantāti 1 and Mūṉṟām Tiruvantāti 1 (KOYIL texts and commentary)"
     ],
     "sourcing": [
       {
@@ -36,15 +38,15 @@
         "locus": "ibid.; Mudhal Tiruvantāti 86, 'you and Tirumagaḷ stood there'"
       },
       {
-        "claim": "There is no physical lamp; each composes verses, and the verses are the lamps",
-        "locus": "Śrīvaiṣṇava commentary"
+        "claim": "The first two poets make the lamp images in their opening verses; the third sings the vision",
+        "locus": "Mudhal, Iraṇḍām, Mūṉṟām Tiruvantāti 1; Mudhal Tiruvantāti avatārikai"
       },
       {
-        "claim": "Poygai's first verse makes the earth the lamp-dish, the ocean the oil and the sun the flame",
-        "locus": "Mudhal Tiruvantāti 1"
+        "claim": "Poygai makes the world the lamp bowl, the sea the ghee and the sun the light",
+        "locus": "Mudhal Tiruvantāti 1, ney (ghee)"
       },
       {
-        "claim": "Bhūtam's first verse makes love the dish, longing the oil and a mind melting with joy the wick",
+        "claim": "Bhūtam makes love the lamp bowl, longing the ghee and the mind melting with joy the wick",
         "locus": "Iraṇḍām Tiruvantāti 1"
       },
       {
@@ -52,32 +54,36 @@
         "locus": "Mūṉṟām Tiruvantāti 1"
       },
       {
-        "claim": "Each composed one hundred verses in antāti form, three hundred together, and the tradition holds they were made there",
-        "locus": "Nālāyira Divya Prabandham; temple tradition at Tirukkōvalūr"
+        "claim": "Each work contains a hundred verses in antāti form; the commentary connects the three works to the encounter",
+        "locus": "Nālāyira Divya Prabandham; Mudhal Tiruvantāti avatārikai"
       },
       {
-        "claim": "The lord of Tirukkōvalūr is Trivikrama, and his other name there, Dehalīśa, means lord of the threshold",
-        "locus": "Tirukkōvalūr temple; Vedānta Deśika, Dehalīśa Stuti"
+        "claim": "The Lord of the Threshold is praised by Vedānta Deśika at Tirukkōvalūr",
+        "locus": "Dehalīśa Stuti and its colophon"
       },
       {
         "claim": "Poygai was of Tiruvekkā near Kāñcīpuram, Bhūtam of Tirukkaḍalmallai at Mahābalipuram, and Pēy of Tirumayilai at Mylapore",
         "locus": "Śrīvaiṣṇava guruparamparai"
+      },
+      {
+        "claim": "The traditional account associates Pēy’s name with the unusual intensity of his devotion",
+        "locus": "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Pēyāḻvār Vaibhavam"
       }
     ],
     "variants": [
       {
         "differs": "Whether they saw by lightning",
-        "tellings": "Several popular retellings have them glimpse his face by flashes of lightning. No Śrīvaiṣṇava commentary carries it.",
-        "weTell": "Without it. The verses are the light, and putting a lamp or a lightning flash in the doorway takes the point out of the story."
+        "tellings": "A lightning flash appears in some popular retellings. The commentary introduction and the three opening verses emphasize knowledge, devotion and vision.",
+        "weTell": "The two poetic lamps and the vision. The story supplies no physical source of light in the passage."
       },
       {
         "differs": "Whose doorway it was",
         "tellings": "The commentary makes it the hut of the sage Mṛgaṇḍu. Some temple accounts place it in a maṇḍapam of the Ulagaḷanda Perumāḷ temple instead.",
-        "weTell": "The doorway of a hut, unnamed. The owner is not in the scene in any telling."
+        "weTell": "The narrow passage in front of a house at Tirukkōvalūr."
       }
     ],
     "reviewedBy": "rama",
-    "reviewedOn": "2026-09-15"
+    "reviewedOn": "2026-12-17"
   },
   "audience": {
     "minAge": 7,
@@ -108,236 +114,203 @@
   "lengths": {
     "short": {
       "minutes": 3,
-      "words": 311,
+      "words": 301,
       "blocks": [
         {
           "t": "p",
-          "text": "Three men were walking in three different directions, in the dark, in rain that had set in for the night."
-        },
-        {
-          "t": "p",
-          "text": "They did not know each other. All three were going through a town called «Tirukkōvalūr», and all three were looking for somewhere out of the water."
+          "text": "Rain was falling that night at «Tirukkōvalūr». «Poygai» found shelter in the narrow passage at the front of a house. There was room for him to lie down, so he did."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "The first one, «Poygai», found a doorway. Not a room — the narrow passage between the front door of a hut and the road, just deep enough to lie down in. He lay down in it."
+          "text": "A man knocked and asked for shelter. It was «Bhūtam». When he heard how small the space was, he said, _If one can lie down, two can sit._"
+        },
+        {
+          "t": "p",
+          "text": "«Poygai» sat up. «Bhūtam» came in out of the rain and sat beside him."
+        },
+        {
+          "t": "p",
+          "text": "Another traveller knocked. It was «Pēy». The two inside told him how they had already used the place where one man could lie."
+        },
+        {
+          "t": "p",
+          "text": "_If two can sit, three can stand,_ he said. Up they got, and the three of them stood together in the little passage."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "Then somebody knocked."
+          "text": "Then the space drew tighter around them, though nobody else had knocked. They wanted to see who had come."
         },
         {
           "t": "p",
-          "text": "_There is only room here for one to lie down,_ said «Poygai»."
+          "text": "«Poygai» sang of a lamp the size of the world. The earth was its bowl, the sea was its ghee, and the sun gave it light."
         },
         {
           "t": "p",
-          "text": "_If there is room for one to lie down,_ said «Bhūtam» from out in the rain, _there is room for two to sit._"
+          "text": "«Bhūtam» sang of a different lamp. Love was its bowl. Longing was the ghee, and a mind melting with joy was the wick."
         },
         {
           "t": "p",
-          "text": "«Poygai» thought about it, and sat up, and let him in."
+          "text": "Then «Pēy» sang of what he saw. First he saw Tiru, the goddess «Lakṣmī». Then he saw the Lord, golden and bright as the sun, with a discus and a conch."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "Then somebody knocked again."
+          "text": "«Viṣṇu» and «Lakṣmī» had come together into the narrow passage. The three men who had made room for each other found themselves in the presence of both."
         },
         {
           "t": "p",
-          "text": "_There are two of us sitting,_ they said. _There is no more room._"
-        },
-        {
-          "t": "p",
-          "text": "_Where two can sit,_ said «Pēy» from out in the rain, _three can stand._"
-        },
-        {
-          "t": "p",
-          "text": "And they got up, and let him in, and the three of them stood pressed together in a doorway in the dark."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "And then it got tighter."
-        },
-        {
-          "t": "p",
-          "text": "Somebody was standing in the middle of them who had not knocked."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "It was too dark to see. So the first one made light — not with a lamp. He said a poem. _The earth for the lamp, the wide sea for the oil, the burning sun for the flame._"
-        },
-        {
-          "t": "p",
-          "text": "And the second one said one too. _Love for the lamp, longing for the oil, a mind melting with joy for the wick._"
-        },
-        {
-          "t": "p",
-          "text": "And by that light the third one looked, and saw who it was, and what he said first was: _I have seen Tiru._"
+          "text": "People remember the three travellers as the first three Āḻvārs. Each left a work of a hundred Tamil verses. Their works still open with the two lamps and the sight that «Pēy» sang about."
         },
         {
           "t": "slow",
-          "text": "He had come in out of the rain as well, and he had not come alone, and there had never been room for any of them."
+          "text": "There had been room for one man to lie down. By the end, the whole sea had fitted into a lamp there."
         }
       ]
     },
     "full": {
       "minutes": 6,
-      "words": 669,
+      "words": 668,
       "blocks": [
         {
           "t": "p",
-          "text": "Three men were walking that night, in three directions, in rain that had set in."
+          "text": "The rain was coming down at «Tirukkōvalūr». A traveller named «Poygai» came to a house and found a narrow passage at its front. It gave him shelter from the rain and just enough space to stretch out."
         },
         {
           "t": "p",
-          "text": "They had never met. One had come from a pond near Kāñcīpuram, one from the shore at Mahābalipuram, one from Mylapore by the sea. What they had in common was that none of them could stop thinking about «Viṣṇu», and all three happened to be passing through a town called «Tirukkōvalūr» on the same wet night."
+          "text": "He lay down there."
+        },
+        {
+          "t": "p",
+          "text": "«Poygai» was from «Tiruvekkā». Before the night was over, two other travellers would share the passage with him. «Bhūtam» came from «Tirukkaḍalmallai» and «Pēy» from «Tirumayilai»."
+        },
+        {
+          "t": "p",
+          "text": "The three had come to the same town in the rain."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "The first to give up on walking was «Poygai»."
+          "text": "There was a knock. It was «Bhūtam», looking for a place out of the weather. «Poygai» told him the size of the place he had found."
         },
         {
           "t": "p",
-          "text": "He found a doorway. Not a room and not a porch — the narrow passage between a hut's outer door and the street, roofed, open at one end. There was room in it for a man to lie down, and he did."
+          "text": "There was room for only one man to lie down."
+        },
+        {
+          "t": "p",
+          "text": "_If one can lie down, two can sit,_ said «Bhūtam»."
+        },
+        {
+          "t": "p",
+          "text": "«Poygai» sat up and opened the door. «Bhūtam» came in and sat beside him. There was no more room to stretch out, but there was a place for both of them out of the rain."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "Some time later somebody knocked."
+          "text": "Then «Pēy» knocked. The men inside told him that they had already sat up to make room for two. There was no space left for a third person to sit beside them."
         },
         {
           "t": "p",
-          "text": "_There is only room here for one to lie down,_ «Poygai» said. He was not being unkind. He was describing the doorway."
+          "text": "_If two can sit, three can stand,_ he answered."
         },
         {
           "t": "p",
-          "text": "And out of the rain the second man, «Bhūtam», said: _if there is room for one to lie down, then there is room for two to sit._"
+          "text": "So the two men rose to their feet, and «Pēy» came in. They were all standing now, close together in the little passage. «Poygai» had started the night with a place to lie down."
         },
         {
           "t": "p",
-          "text": "Which was true. «Poygai» thought about it in the dark, and sat up, and let him in, and the two of them sat."
+          "text": "Now every traveller who had knocked had a place to stand."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "Some time after that, somebody knocked again."
+          "text": "Suddenly it felt as though there were more people in the passage. There had been no third knock. Still, the three felt someone pressing into the little space between them."
         },
         {
           "t": "p",
-          "text": "_There are two of us sitting in here,_ they said, _and that is the whole of it._"
+          "text": "It was dark, and they wanted to see who had come."
         },
         {
           "t": "p",
-          "text": "And out of the rain the third man, «Pēy», said: _where two can sit, three can stand._"
+          "text": "«Poygai» sang. In his poem the whole earth became the bowl of a lamp. The sea was the ghee that filled it, and the hot sun was its light."
         },
         {
           "t": "p",
-          "text": "Which was also true. So they stood, and let him in, and there were three men standing shoulder to shoulder in a doorway wide enough for one, in the dark, with the rain going past the open end."
+          "text": "With a lamp as wide as the world, he offered his song at the feet of the Lord."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "That is already a good story, and it is not the story."
+          "text": "«Bhūtam» sang next. His lamp began with what he felt himself. Love was the bowl."
         },
         {
           "t": "p",
-          "text": "Notice what each of them actually did. Nobody argued. Nobody said the man outside should have set off earlier, or that there were other doorways."
+          "text": "His longing for the Lord was the ghee, and the mind that melted with joy was the wick. In the dark passage, he sang of lighting a lamp of understanding."
         },
         {
           "t": "p",
-          "text": "Each one was told the honest size of the space and answered by finding a smaller way to be in it — from lying, to sitting, to standing. And each time, the person already inside got up and made the change himself."
+          "text": "One song drew its bowl and its light from the world outside. The other drew them from within the person who sang. In that narrow passage, the two travellers had found room for two kinds of lamp."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "Because then it got tighter."
+          "text": "Then «Pēy» sang of what he saw. The first thing he spoke of was Tiru. That is «Lakṣmī», who was there with the Lord."
         },
         {
           "t": "p",
-          "text": "Not a squeeze from outside. From the middle. There was somebody standing between them who had not come down the road and had not knocked, and they could all feel him, and not one of them could see a thing."
+          "text": "Then he sang of the golden form that shone like the sun. He saw the discus and the conch in the Lord's hands."
+        },
+        {
+          "t": "p",
+          "text": "The people who had come into the passage without knocking were «Viṣṇu» and «Lakṣmī». The songs remember them together. The three men who had stood up to give each other space were there to see them."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "So the first of them made light."
+          "text": "The travellers are remembered as the first three Āḻvārs. Each of their three works has a hundred verses. The end of one verse leads into the beginning of the next, like links that catch hold of each other."
         },
         {
           "t": "p",
-          "text": "Not with a lamp — this is the part the tradition is careful about, and it matters. There was no lamp in that doorway. What «Poygai» did was say a poem, and the poem was about making a lamp."
+          "text": "That is the Tamil verse form called antāti."
         },
         {
           "t": "p",
-          "text": "_The earth for the lamp-dish,_ he said. _The wide sea poured in for the oil. And the burning sun for the flame._"
+          "text": "The first of the three works begins with the earth, the sea and the sun. The second begins with love and the mind melting with joy. The third begins with the sight of the goddess."
         },
         {
           "t": "p",
-          "text": "And the second one answered him with another one, and made a smaller and much closer lamp. _Love for the dish,_ said «Bhūtam». _Longing poured in for the oil. And for the wick, a mind melting with joy._"
+          "text": "Each first verse lets us hear what one man brought out of that meeting."
+        },
+        {
+          "t": "p",
+          "text": "At «Tirukkōvalūr» the Lord is called «Trivikrama». He has another name there, the Lord of the Threshold. The little space where the three men stood is remembered along with him."
         },
         {
           "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "And by the light of those two the third one looked, and saw, and began to say what he could see."
-        },
-        {
-          "t": "p",
-          "text": "And the first thing out of «Pēy»'s mouth was not the god."
-        },
-        {
-          "t": "p",
-          "text": "Three men who had never met, soaked through, in a doorway meant for one, and the third one opens his mouth and the first word is hers."
-        },
-        {
-          "t": "p",
-          "text": "_I have seen Tiru,_ he said — the goddess, «Lakṣmī», standing there. _And then I saw the golden body. And the colour of the sun on it. And the wheel in one hand, and the conch in the other._"
-        },
-        {
-          "t": "aside",
-          "text": "They kept going. They kept going all night — one hundred verses each, three hundred together, and they are the beginning of the Nālāyira Divya Prabandham — the first Tamil poems of this tradition, made in a doorway. The story of the night is told by the commentators five hundred years later, but the doorway itself is in «Poygai»'s own verse."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "So: two of them had pressed in, not one. He had brought her with him."
-        },
-        {
-          "t": "p",
-          "text": "And the lord of «Tirukkōvalūr» has a second name in that town, which he had before any of this and has kept since. They call him the lord of the threshold."
         },
         {
           "t": "slow",
-          "text": "Nobody in that doorway had ever had room. That was never what the night was about."
+          "text": "All they had found at first was a narrow place out of the rain. Before the night was over, three men had stood there and made room for each other, and their songs held the earth and sea and the two who came among them."
         }
       ]
     }
@@ -347,20 +320,20 @@
     "reason": "the other Tamil one where somebody turns out to have been wanted all along"
   },
   "close": {
-    "question": "Each time, the answer to 'there is no room' was a different way of standing. Can you think of a fourth one?",
-    "seed": "There is usually one more way to make room than the people already inside can see.",
+    "question": "If a fourth traveller had knocked, how would you have made room?",
+    "seed": "Changing how we use a space can make room for another person.",
     "ifTheyAsk": [
       {
         "q": "Who was the fourth person?",
-        "a": "Viṣṇu — and not by himself. Poygai's own verse says 'you and Tirumagaḷ stood there', so it is the two of them. That is why the doorway got tighter and not just fuller."
+        "a": "The poem names the Lord and Tirumakaḷ, or Lakṣmī. The commentary places both of them in the passage with the three Āḻvārs."
       },
       {
         "q": "Did they light a real lamp?",
-        "a": "No, and that is the whole point of the night. There was nothing to light. Each one said a poem about a lamp, and that is what they saw by."
+        "a": "Earth, sea and sun make one poetic lamp. Love, longing and the mind make the other. Pēy’s opening verse sings what he saw."
       },
       {
         "q": "Why is the third one called Pēy?",
-        "a": "It is a Tamil word for somebody taken over by something — someone not in charge of themselves any more. It was meant as a description of how he was about God, and he kept it."
+        "a": "Pēy can mean a spirit in Tamil. In the tradition about this Āḻvār, the name recalls the intensity of his devotion."
       }
     ]
   }

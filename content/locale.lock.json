@@ -17,9 +17,9 @@
       "hash": "c0d3c76ee91bf29e"
     },
     "hi-IN/andal-garland": {
-      "sourceVersion": 1,
+      "sourceVersion": 2,
       "status": "approved",
-      "hash": "2ec06113635ee803"
+      "hash": "55bab24f81d3209e"
     },
     "hi-IN/annapurna-bhiksha": {
       "sourceVersion": 2,
@@ -277,14 +277,14 @@
       "hash": "c0611fe6bcc0eef1"
     },
     "hi-IN/nammalvar-silence": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "dbd92936a075976a"
+      "hash": "f209b35296043bbe"
     },
     "hi-IN/nandanar-bull": {
-      "sourceVersion": 1,
+      "sourceVersion": 2,
       "status": "approved",
-      "hash": "f8ceb4241efc4048"
+      "hash": "2d8585e812a88bd0"
     },
     "hi-IN/narakasura": {
       "sourceVersion": 2,
@@ -432,9 +432,9 @@
       "hash": "31b56151e8cb40b0"
     },
     "hi-IN/three-in-doorway": {
-      "sourceVersion": 1,
+      "sourceVersion": 2,
       "status": "approved",
-      "hash": "c70854137d9aff4b"
+      "hash": "a3d89a363779df4b"
     },
     "hi-IN/tuladhara-scales": {
       "sourceVersion": 1,
@@ -497,9 +497,9 @@
       "hash": "000bc7d3aa198b63"
     },
     "ta-IN/andal-garland": {
-      "sourceVersion": 1,
+      "sourceVersion": 2,
       "status": "approved",
-      "hash": "514a757c6d66f2bd"
+      "hash": "009490bed321bc14"
     },
     "ta-IN/annapurna-bhiksha": {
       "sourceVersion": 2,
@@ -757,14 +757,14 @@
       "hash": "d588d3043b7d54e1"
     },
     "ta-IN/nammalvar-silence": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "9cf1c3e5bf73d3fd"
+      "hash": "6df96aa907c1fdb1"
     },
     "ta-IN/nandanar-bull": {
-      "sourceVersion": 1,
+      "sourceVersion": 2,
       "status": "approved",
-      "hash": "ce799a457dd53cde"
+      "hash": "773d1120005d55f9"
     },
     "ta-IN/narakasura": {
       "sourceVersion": 2,
@@ -912,9 +912,9 @@
       "hash": "99b5d0a9d61a7b02"
     },
     "ta-IN/three-in-doorway": {
-      "sourceVersion": 1,
+      "sourceVersion": 2,
       "status": "approved",
-      "hash": "834eeeaeabd51382"
+      "hash": "7be3e0b10d101dcc"
     },
     "ta-IN/tuladhara-scales": {
       "sourceVersion": 1,

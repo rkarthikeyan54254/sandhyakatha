@@ -2,21 +2,23 @@
   "id": "nammalvar-silence",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-17",
   "title": "Sixteen Years Without a Word",
   "tease": "A baby who never cried and never fed, sitting under a tamarind tree for sixteen years. Then a stranger walks a thousand miles and asks him one question.",
   "source": {
     "corpus": "alvar",
     "tradition": "tamil-vaishnava",
-    "work": "Divya Sūri Caritam and the Guruparamparā Prabhāvam",
-    "locus": "The life of Nammāḻvār and of Madhurakavi Āḻvār",
+    "work": "Guruparamparā Prabhāvam and Kaṇṇinuṇ Ciṟuttāmpu",
+    "locus": "Nammāḻvār and Madhurakavi Vaibhavams; Kaṇṇinuṇ Ciṟuttāmpu",
     "stability": "variant",
-    "traditionNote": "Madhurakavi's own eleven verses name Nammāḻvār, his father and his town, and say that he saw him and took him in. The silence, the tree, the light and the riddle come from the hagiographies, centuries later. The tamarind at Āḻvārtirunagari is still there and still venerated.",
+    "traditionNote": "The Guruparamparā preserves the childhood, the light and the riddle as the story of a saint. Madhurakavi’s own poems attest his devotion to his teacher. The riddle remains open in the telling.",
     "checkedAgainst": [
       "Kaṇṇinuṇ Ciṟuttāmpu, all 11 verses, with commentary (koyil.org)",
       "Divya Sūri Caritam, cited by the Śrīvaiṣṇava ācārya tradition for the riddle exchange",
-      "A. K. Ramanujan, Hymns for the Drowning (Princeton, 1981), for the legend and the riddle in English"
+      "A. K. Ramanujan, Hymns for the Drowning (Princeton, 1981), for the legend and the riddle in English",
+      "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Nammāḻvār and Madhurakavi Vaibhavams",
+      "Kaṇṇinuṇ Ciṟuttāmpu 1, 2, 5 and 7 (KOYIL text and commentary)"
     ],
     "sourcing": [
       {
@@ -29,31 +31,31 @@
       },
       {
         "claim": "As a newborn he did not cry, would not feed, and kept his eyes shut",
-        "locus": "Guruparamparā tradition"
+        "locus": "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Nammāḻvār and Madhurakavi Vaibhavams"
       },
       {
         "claim": "His parents offered him at the Ādinātha temple at Tirukkurukūr and set him at the tamarind tree",
-        "locus": "ibid."
+        "locus": "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Nammāḻvār and Madhurakavi Vaibhavams"
       },
       {
         "claim": "He remained there sixteen years without speaking, eating or sleeping",
-        "locus": "ibid."
+        "locus": "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Nammāḻvār and Madhurakavi Vaibhavams"
       },
       {
-        "claim": "The tamarind is itself venerated as Tiruppuḷi Āḻvār and still stands at Āḻvārtirunagari",
-        "locus": "Āḻvārtirunagari temple"
+        "claim": "The tamarind is remembered and venerated at the temple under the name Tiruppuḷi Āḻvār",
+        "locus": "Āḻvārtirunagari temple tradition"
       },
       {
         "claim": "Madhurakavi, returning from pilgrimage in the north, saw a light in the southern sky and followed it to Tirukkurukūr",
-        "locus": "Guruparamparā tradition"
+        "locus": "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Nammāḻvār and Madhurakavi Vaibhavams"
       },
       {
-        "claim": "He put a riddle to the silent boy, and the boy's answer was his first speech",
-        "locus": "Divya Sūri Caritam, as cited by the ācārya tradition"
+        "claim": "Madhurakavi makes a sound with a stone, the boy opens his eyes, and then Madhurakavi asks his riddle. The boy gives the unelaborated answer",
+        "locus": "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Nammāḻvār and Madhurakavi Vaibhavams"
       },
       {
-        "claim": "Madhurakavi's own eleven verses say that Nammāḻvār saw him and took him in, and nothing of the silence or the tree",
-        "locus": "Kaṇṇinuṇ Ciṟuttāmpu, all 11"
+        "claim": "Madhurakavi sings of the teacher who accepted him, the sweetness of his name and his devotion to the lord of Kurukūr",
+        "locus": "Kaṇṇinuṇ Ciṟuttāmpu 1, 2, 5 and 7"
       },
       {
         "claim": "Nammāḻvār left four works totalling 1,296 verses, of which the Tiruvāymoḻi is called the Tamil Veda, and he lived thirty-two years",
@@ -61,7 +63,7 @@
       },
       {
         "claim": "He had walked to Ayodhyā and Mathurā and the northern places before turning south",
-        "locus": "Guruparamparā tradition"
+        "locus": "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Nammāḻvār and Madhurakavi Vaibhavams"
       },
       {
         "claim": "Tirukkurukūr stands on the Tāmiraparaṇi river",
@@ -81,11 +83,11 @@
       {
         "differs": "What the answer means",
         "tellings": "The commentators read it as the soul that identifies with the body, feeding on and staying in worldly pleasure and pain. The popular reading is the other way up — it feeds on God and rests in God.",
-        "weTell": "Neither, out loud. The six words are given as he gave them."
+        "weTell": "The riddle and answer stand on their own in the spoken telling. The parent notes name the commentary’s interpretation."
       }
     ],
     "reviewedBy": "rama",
-    "reviewedOn": "2026-09-15"
+    "reviewedOn": "2026-12-17"
   },
   "audience": {
     "minAge": 10,
@@ -117,219 +119,172 @@
   "lengths": {
     "short": {
       "minutes": 3,
-      "words": 340,
+      "words": 300,
       "blocks": [
         {
           "t": "p",
-          "text": "The baby did not cry."
+          "text": "«Madhurakavi» was far from home on a pilgrimage. One night he saw a light in the south. He turned south and walked toward it, until he came to the town of «Tirukkurukūr»."
         },
         {
           "t": "p",
-          "text": "Babies cry when they are born. This one did not, and everybody in the room waited for it, and it did not come."
+          "text": "There was a tamarind tree by the temple. A boy sat beneath it. His name was «Māṟaṉ», and the people of the town knew how long he had been there."
         },
         {
           "t": "p",
-          "text": "Then he would not feed. Not weakly, not as though he were ill — he simply was not interested, the way you are not interested in food when you are already thinking about something else."
+          "text": "The tradition tells that when he was born, he made no cry. He kept his eyes closed and did not take milk. His parents carried him to their temple and placed him under the tree."
+        },
+        {
+          "t": "p",
+          "text": "There he remained in silence for sixteen years."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "His parents had asked for him for a long time. They looked at him, and they understood, in the way parents sometimes do understand, that he was not going to be theirs in the ordinary way."
+          "text": "Now the traveller stood before him. «Madhurakavi» had gone a long way to see what the light pointed to. Underneath the tree he found someone who had stayed in the same place for all those years."
         },
         {
           "t": "p",
-          "text": "So they carried him to the temple at «Tirukkurukūr» and gave him back to the one they had asked him from, and they left him at the foot of an old tamarind tree in the temple ground."
+          "text": "«Madhurakavi» asked him a question. _If something small is born inside something dead, what will it eat, and where will it live?_"
+        },
+        {
+          "t": "p",
+          "text": "The boy answered. _That is what it will eat. There it will live._"
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "He sat down under that tree, and he sat there for sixteen years."
+          "text": "The boy answered the traveller in a few words. He left the little thing unnamed. «Madhurakavi» had travelled and studied for years, but he was willing to be taught by the boy who had been sitting under a tree."
         },
         {
           "t": "p",
-          "text": "He did not speak. He did not eat. People came and looked, and went away again, and he stayed where he was, and the tree grew over him."
+          "text": "He stayed with him and became his student. In the verses he later sang, he remembered the teacher who took him in. The teacher's other name was «Nammāḻvār», which is what people came to call him with affection."
+        },
+        {
+          "t": "p",
+          "text": "«Nammāḻvār» went on to compose Tamil poems that people still sing. One of those works was the «Tiruvāymoḻi». «Madhurakavi» gave them songs about the teacher himself."
         },
         {
           "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "A long way north, a man called «Madhurakavi» was on pilgrimage."
-        },
-        {
-          "t": "p",
-          "text": "He was older, and learned, and had walked to «Ayodhyā» and Mathurā and seen everything there was to see."
-        },
-        {
-          "t": "p",
-          "text": "And one night he saw a light standing in the southern sky. It was there the next night too. So he turned round and walked south towards it, town after town, until it stopped over «Tirukkurukūr»."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "He came to the tree and found a sixteen-year-old boy sitting under it with his eyes shut, and he understood that the walking was over."
-        },
-        {
-          "t": "p",
-          "text": "And because he did not know what else to do, he asked him a riddle. _If the small is born inside the great and lifeless,_ he said, _what will it eat, and where will it lie?_"
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "The boy opened his eyes and answered in six words."
-        },
-        {
-          "t": "p",
-          "text": "_That it will eat. There it will lie._"
         },
         {
           "t": "slow",
-          "text": "Sixteen years of silence, and the first thing he ever said was an answer to somebody else's question."
+          "text": "The traveller had come looking for a light. He went on to sing about the person he found beneath the tree."
         }
       ]
     },
     "full": {
       "minutes": 6,
-      "words": 652,
+      "words": 654,
       "blocks": [
         {
           "t": "p",
-          "text": "The first strange thing was that the baby did not cry."
+          "text": "The baby did not cry. His parents waited for the sound a child makes when he first comes into the world, but the room stayed quiet. The tradition tells that he did not take milk and kept his eyes closed."
         },
         {
           "t": "p",
-          "text": "Everybody in the room was waiting for it, the way you wait for it, and it did not come. He was breathing and he was well and he was entirely quiet."
+          "text": "They called their child «Māṟaṉ». They carried him to the temple in their town of «Tirukkurukūr» and placed him in the Lord's care. There was a tamarind tree at the temple."
         },
         {
           "t": "p",
-          "text": "The second strange thing was that he would not feed. Not weakly — he was not a sick child. He simply had no interest in it, the way a person has no interest in dinner when they are in the middle of something."
-        },
-        {
-          "t": "p",
-          "text": "The third was his eyes, which he kept shut."
+          "text": "At the foot of that tree, his long silence began."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "His parents had wanted a child a long time and had gone to a temple and asked for one. Now they had him, and they sat and looked at him, and worked out something very hard to work out: he had not quite arrived here. He was somewhere else already, and full already, and looking at something already."
+          "text": "By the time the child grew into a boy, the people of the town knew where to find him. He sat beneath the tamarind with his eyes closed. The same tradition remembers sixteen years in which he did not speak, eat or sleep."
+        },
+        {
+          "t": "p",
+          "text": "Sixteen years is enough time for a baby to grow to the height of a grown person. While the child under the tamarind grew, nobody heard him say a word. When the silence ended, it was because someone came from far away and asked him a question."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "So they did not leave him somewhere and walk away. They carried him to the temple at «Tirukkurukūr», where they had asked for him, and they gave him back."
+          "text": "The man who came was «Madhurakavi». He had travelled north on pilgrimage and visited holy places such as «Ayodhyā». Far from his own part of the country, he looked toward the south one night and saw a light."
         },
         {
           "t": "p",
-          "text": "And they set him down at the foot of an old tamarind tree in the temple ground, in the town where they went on living."
+          "text": "He changed direction and went toward what he had seen. His journey took him south to the country of the «Tāmiraparaṇi» river. He came to «Tirukkurukūr», where the child had been taken to the temple sixteen years before."
+        },
+        {
+          "t": "p",
+          "text": "At the end of the journey there was a tamarind tree. Beneath it sat someone far younger than «Madhurakavi». The boy who had been silent so long was there before him."
+        },
+        {
+          "t": "p",
+          "text": "«Madhurakavi» had been a pilgrim for a long time and had travelled from shrine to shrine. Now he had stopped. Instead of another road to follow, he had a boy before him whom he wanted to hear."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "He sat down under that tree. And then he sat there for sixteen years."
-        },
-        {
-          "t": "p",
-          "text": "He did not speak in all that time, or eat, or sleep. He sat cross-legged with his eyes closed and the tamarind grew over him. The tree is still there and people still go and see it."
-        },
-        {
-          "t": "p",
-          "text": "Children who were born after he sat down were sixteen by the time anything happened."
+          "text": "He asked the boy a riddle. _If something small is born inside something dead, what will it eat, and where will it live?_"
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "What happened came from about as far away as it could."
+          "text": "The boy answered, _That is what it will eat. There it will live._"
         },
         {
           "t": "p",
-          "text": "Far north, a man named «Madhurakavi» was on pilgrimage — older, learned, a long time travelling, «Ayodhyā» and Mathurā and all the northern places."
-        },
-        {
-          "t": "p",
-          "text": "One night he noticed a light low in the southern sky. Not a star. It was in the same place the next night, and the night after, and on the fourth he stopped arguing with himself, turned round and walked south."
+          "text": "The question had two parts, and he answered both. In neither part did he say what the little thing was. «Madhurakavi» heard the reply and took the young man for his teacher."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "He walked south a long way, town after town, each time the light further on, until he came to a small place on the Tāmiraparaṇi river and it stopped and stayed."
+          "text": "The traveller who had followed the light stayed with the boy he had found. He bowed to him. In time «Madhurakavi» sang his own verses about his teacher, the teacher who had seen him and taken him in."
         },
         {
           "t": "p",
-          "text": "And he looked, and under a tamarind tree in the temple ground there was a boy of sixteen sitting with his eyes shut."
+          "text": "He says in his poem that he knows no other lord than the beloved one of Kurukūr. He sings about saying his teacher's name. The taste of it, he tells us, is like nectar on his tongue."
+        },
+        {
+          "t": "p",
+          "text": "«Māṟaṉ» became known as «Nammāḻvār». People still sing the Tamil verses he gave them. His four works include the «Tiruvāymoḻi», which his tradition honors as the Tamil Veda."
+        },
+        {
+          "t": "p",
+          "text": "The traveller's little collection of eleven verses is sung too, among the works of the Āḻvārs."
+        },
+        {
+          "t": "p",
+          "text": "In both works the poets give thanks in Tamil. A person listening to those poems now can hear two voices. One sings about the Lord."
+        },
+        {
+          "t": "p",
+          "text": "The other sings to the teacher who showed him where to turn. In that second voice we hear the pilgrim who once looked up and saw a light in the south."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "Now here is the thing about «Madhurakavi», who is the older one, and the travelled one, and the one who has read everything."
+          "text": "People still tell the story of how the older man learned to listen to the younger one. They tell it with a tree, a long journey and a question with room for more than one answer."
         },
         {
           "t": "p",
-          "text": "He did not wake him. He did not introduce himself. He did not explain about the light."
-        },
-        {
-          "t": "p",
-          "text": "He asked him a question — a hard one, the kind you would put to a teacher — because he had worked out within about a minute who was the teacher here and who was not."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "_If the small is born inside the great and lifeless,_ he asked, _what will it eat, and where will it lie?_"
-        },
-        {
-          "t": "p",
-          "text": "He meant the soul, which is small, inside a body, which is not alive by itself."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "And the boy who had not made a sound in sixteen years opened his eyes and said six words back to him."
-        },
-        {
-          "t": "p",
-          "text": "_That it will eat. There it will lie._"
+          "text": "At the temple, the tamarind is remembered with the name of the teacher who sat beneath it. «Madhurakavi» remembered him in the words he left behind, and the people of Kurukūr remembered him by giving him a name of their own."
         },
         {
           "t": "aside",
-          "text": "«Madhurakavi» wrote eleven verses, all about his teacher. His own poem does not tell the silence, the tree, the light or the riddle; those details come from the later tradition that remembered Nammāḻvār's life."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "The boy's name was Māṟaṉ, and nobody uses it. He lived to thirty-two — sixteen years silent, sixteen talking — and in the second half he made one thousand two hundred and ninety-six verses, and one of his four books is held to be the Tamil counterpart of the «Vedas»."
-        },
-        {
-          "t": "p",
-          "text": "And the man who had walked from «Ayodhyā» to ask him one question spent the rest of his life saying that he had no god of his own, only a teacher, and that this was enough."
+          "text": "The printed Guruparamparā account has Madhurakavi make a sound with a stone before he asks the riddle. The boy opens his eyes at that sound. The commentary then explains one reading of the answer, which the spoken story leaves open."
         },
         {
           "t": "slow",
-          "text": "They call him Nammāḻvār now — our own one. Not his name either. Something a whole people decided to call him."
+          "text": "The boy under the tamarind already had a name. People also call him «Nammāḻvār» with affection: our own Āḻvār."
         }
       ]
     }
@@ -339,20 +294,20 @@
     "reason": "the other Tamil one where the first words anybody says turn out to be a poem"
   },
   "close": {
-    "question": "Madhurakavi was older, had read more, and had travelled further. Why do you think he decided the boy was the teacher?",
-    "seed": "Knowing more than someone and having more to learn from them are not opposites.",
+    "question": "When has someone younger than you shown you something you had missed?",
+    "seed": "A good question can be the beginning of learning from someone.",
     "ifTheyAsk": [
       {
         "q": "How did he live for sixteen years without eating?",
-        "a": "The tradition says he did, and does not explain it. What it is telling you is not a fact about food — it is that he was somewhere else the whole time, and that being there was enough to live on."
+        "a": "The devotional lives remember sixteen years of silence beneath the tamarind, including years without eating. That belongs to the tradition’s account of this saint."
       },
       {
         "q": "Why did his parents leave him?",
-        "a": "They did not leave him — they gave him back. They had asked for him at that temple, they understood he was not going to be theirs in the usual way, and they went on living in the same town. It is a different thing from walking away."
+        "a": "The Guruparamparā account says his parents took him to the temple in their own town and entrusted him to the Lord. It leaves their day-to-day arrangements undescribed."
       },
       {
         "q": "What does the answer mean?",
-        "a": "People have argued about those six words for a thousand years and they still do. One reading is about what a soul settles for; another is about what it really lives on. The story does not choose, and neither will I."
+        "a": "The printed commentary reads the small thing as the soul, and what is dead as the body, with the answer pointing to what the soul takes in and where it remains. The riddle itself lets you sit with the question before choosing a meaning. In this witness a sound with a stone comes before the riddle."
       }
     ]
   }

@@ -2,21 +2,25 @@
   "id": "andal-garland",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 1,
-  "updated": "2026-09-15",
+  "version": 2,
+  "updated": "2026-12-17",
   "title": "Āṇḍāḷ Wears It First",
   "tease": "Her father makes the garland for the god every morning. She has been trying it on first, and today he sees her do it.",
   "source": {
     "corpus": "alvar",
     "tradition": "tamil-vaishnava",
     "work": "Guruparamparā Prabhāvam (Āṟāyirappaḍi)",
-    "locus": "The life of Āṇḍāḷ",
+    "locus": "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Āṇḍāḷ Vaibhavam, pp. 51–55",
     "stability": "variant",
-    "traditionNote": "Āṇḍāḷ's own two poems never mention the garland. This story reaches us through the Śrīvaiṣṇava Guruparamparā Prabhāvam, four to five centuries after her. The practice it explains is real and still kept at Śrīvilliputtūr every day.",
+    "traditionNote": "This garland episode is told in the Śrīvaiṣṇava lives of the Āḻvārs. Kōtai’s poems preserve her devotion in her own voice. The Srīraṅgam episode belongs to the later part of her life in the same account.",
     "checkedAgainst": [
       "Piṉpaḻakiya Perumāḷ Jīyar, Guruparamparā Prabhāvam Āṟāyirappaḍi (13th–14th c.)",
       "Āṇḍāḷ, Tiruppāvai 30 — her own signature naming herself, her father and her town",
-      "Krishnadevarāya, Āmuktamālyada ('Giver of the Worn Garland'), early 16th c."
+      "Krishnadevarāya, Āmuktamālyada ('Giver of the Worn Garland'), early 16th c.",
+      "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Āṇḍāḷ Vaibhavam, pp. 51–55",
+      "Tiruppāvai prefatory verses and verse 30, Project Madurai",
+      "KOYIL beginner’s account (comparative only)",
+      "Śrīvilliputtūr garland service, JETIR 7.7 (2020), p. 3"
     ],
     "sourcing": [
       {
@@ -28,28 +32,28 @@
         "locus": "Tiruppāvai 30; Śrīvilliputtūr temple tradition"
       },
       {
-        "claim": "Periyāḻvār's daily service was making and offering flower garlands from the temple garden",
-        "locus": "Guruparamparā Prabhāvam"
+        "claim": "Viṣṇucitta tended a flower garden and made garlands for the Lord of Śrīvilliputtūr",
+        "locus": "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Āṇḍāḷ Vaibhavam, pp. 51–55"
       },
       {
-        "claim": "He found her as an infant under a tulasi plant in that garden",
-        "locus": "ibid."
+        "claim": "He found the girl near the tulasi in the temple garden and raised her as Kōtai",
+        "locus": "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Āṇḍāḷ Vaibhavam, pp. 51–55"
       },
       {
-        "claim": "Kōtai wore the garland before it was offered, imagining herself as Viṣṇu's bride, and returned it",
-        "locus": "ibid."
+        "claim": "When Viṣṇucitta was away, Kōtai wore the garland, looked in a mirror, and put it back",
+        "locus": "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Āṇḍāḷ Vaibhavam, pp. 51–55"
       },
       {
-        "claim": "Her father discovered it, was horrified, set that garland aside and made a fresh one",
-        "locus": "ibid."
+        "claim": "Viṣṇucitta saw her wearing the garland, rebuked her and withheld it that day; another retelling has him find a hair and prepare a replacement",
+        "locus": "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Āṇḍāḷ Vaibhavam, pp. 51–55; KOYIL beginner’s account for the comparison"
       },
       {
-        "claim": "That night Viṣṇu appeared to Periyāḻvār in a dream and asked why the worn garland had been withheld, saying that was the one he wanted",
-        "locus": "ibid."
+        "claim": "That night the Lord asked about the omitted garland in a dream and said the garland she wore was fragrant and dear to him",
+        "locus": "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Āṇḍāḷ Vaibhavam, pp. 51–55"
       },
       {
-        "claim": "The practice of offering a worn garland continues at Śrīvilliputtūr",
-        "locus": "temple practice"
+        "claim": "A temple-practice report describes a garland being worn by Āṇḍāḷ’s image and offered to Vaṭapatraśāyī",
+        "locus": "Śrīvilliputtūr temple practice, JETIR 7.7 (2020), p. 3"
       },
       {
         "claim": "From this she is called Cūḍikkoḍutta Nācciyār — she who wore it and gave it",
@@ -62,17 +66,21 @@
       {
         "claim": "Her two works are the Tiruppāvai, of thirty verses, and the Nācciyār Tirumoḻi, of one hundred and forty-three",
         "locus": "Nālāyira Divya Prabandham"
+      },
+      {
+        "claim": "The later part of the account takes Āṇḍāḷ to the Lord at Śrīraṅgam and describes their union",
+        "locus": "Āṟāyirappaṭi Guruparamparā Prabhāvam, C. Kṛṣṇamācāriyār ed. (1927), Āṇḍāḷ Vaibhavam, pp. 51–55"
       }
     ],
     "variants": [
       {
-        "differs": "How her father found out",
-        "tellings": "A strand of her hair caught in the flowers, in one telling. In another he came upon her at the well, using the water as a mirror — the well is still shown at Śrīvilliputtūr.",
-        "weTell": "Both, named as two tellings, because neither can be traced further back than the other."
+        "differs": "Viṣṇucitta learns what happened to the garland",
+        "tellings": "In the selected account he sees her wearing it and withholds it. An account summarized by KOYIL gives the hair and a replacement garland.",
+        "weTell": "The 1927 witness’s discovery, withheld garland and dream."
       }
     ],
     "reviewedBy": "rama",
-    "reviewedOn": "2026-09-15"
+    "reviewedOn": "2026-12-17"
   },
   "audience": {
     "minAge": 6,
@@ -109,192 +117,165 @@
   "lengths": {
     "short": {
       "minutes": 3,
-      "words": 318,
+      "words": 307,
       "blocks": [
         {
           "t": "p",
-          "text": "In the town of «Śrīvilliputtūr» there was a man who grew flowers for one reason only. He grew them for the god in the temple, and every morning he made a garland and carried it in."
+          "text": "In «Śrīvilliputtūr», «Periyāḻvār» tended a flower garden. He gathered flowers there, tied them into garlands, and took them to the temple for «Viṣṇu»."
         },
         {
           "t": "p",
-          "text": "He had a daughter called «Kōtai». She had been found under a tulasi plant in his garden when she was a baby, and he had brought her up, and she had grown up in the smell of flowers being tied."
+          "text": "One day he found a baby in the garden near a tulasi plant. He named her «Kōtai» and brought her up as his daughter. She grew up seeing her father gather the flowers and carry the garlands to the temple."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "The garland was made the night before and left ready."
+          "text": "One of those garlands was ready to go. «Kōtai» picked it up, put it around her neck and looked in a mirror. She wanted to be the Lord's bride."
         },
         {
           "t": "p",
-          "text": "And «Kōtai», before it went anywhere, would put it on."
+          "text": "She looked at herself wearing the flowers her father had gathered for him."
+        },
+        {
+          "t": "p",
+          "text": "Then she took the garland off and put it back. She did this again on other days, and her father took the garlands to the temple without knowing she had worn them."
+        },
+        {
+          "t": "p",
+          "text": "One day he saw her in the garland. He was upset. It was meant to be offered to the Lord and had already been worn."
+        },
+        {
+          "t": "p",
+          "text": "He set it aside and left it at home."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "She would lift it over her own head and let it hang down the front of her, and go and look at herself in the water of the well, and see whether she looked like somebody who was going to marry «Viṣṇu». Because that is what she intended to do."
+          "text": "That night the Lord came to him in a dream. _Why did you not bring me the garland?_ he asked."
         },
         {
           "t": "p",
-          "text": "Then she took it off, and laid it back exactly where it had been, and said nothing."
+          "text": "«Periyāḻvār» told him what had happened. His daughter had worn the garland before he could offer it. He had thought it would be wrong to bring it after that."
+        },
+        {
+          "t": "p",
+          "text": "The Lord told him he liked the garland she wore. The flowers were dear to him after «Kōtai» had worn them."
+        },
+        {
+          "t": "p",
+          "text": "From then on, her father saw her differently. The girl he had brought home from the tulasi garden had found her own way to give the Lord the flowers. She could wear them first, and he could carry them to the temple."
         },
         {
           "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "One morning her father found out."
-        },
-        {
-          "t": "p",
-          "text": "He was not angry in a shouting way. He was horrified. In his understanding of the world he had been carrying the god a garland that had already been worn, which was the one thing it must never be, and he had been doing it for a long time without knowing."
-        },
-        {
-          "t": "p",
-          "text": "He threw that garland away. He made a fresh one, and clean hands carried it in, and the day's worship went as it should."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "That night «Viṣṇu» came to him in a dream and asked him a question."
-        },
-        {
-          "t": "p",
-          "text": "_Where is the other one?_"
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "Not: I forgive her. The god wanted the garland she had worn. He said it had her on it, and that was the one he had been waiting for all those mornings, and the fresh one was only flowers."
         },
         {
           "t": "slow",
-          "text": "So they call her Cūḍikkoḍutta Nācciyār — she who wore it first, and gave it after."
+          "text": "The girl is remembered as «Āṇḍāḷ», and by another name that tells the whole story: she who wore the garland and then gave it."
         }
       ]
     },
     "full": {
       "minutes": 6,
-      "words": 653,
+      "words": 672,
       "blocks": [
         {
           "t": "p",
-          "text": "In «Śrīvilliputtūr» there was a man who had given up everything else to grow flowers. Not to sell. He grew them for the god of that town, who lies on a banyan leaf and is called Vaṭapatraśāyī, and every single morning he tied a garland and carried it into the temple himself."
+          "text": "When «Periyāḻvār» gathered flowers in his temple garden at «Śrīvilliputtūr», he knew where they were going. They would become a garland for «Viṣṇu». His work was to tend the plants, gather what had bloomed and tie the flowers together for the Lord."
         },
         {
           "t": "p",
-          "text": "He had a daughter. He had found her as a baby under a tulasi plant in the flower garden and brought her home, and he had named her «Kōtai», and she had grown up inside the smell of jasmine being knotted onto thread."
+          "text": "One day there was a child in the garden. He found her near the tulasi and brought her home. He named her «Kōtai» and raised her as his daughter."
+        },
+        {
+          "t": "p",
+          "text": "«Kōtai» grew up in the house where the garlands were made. She saw flowers from the garden come home and go out again in her father's hands. At the temple the garlands went around the shoulders of the Lord."
+        },
+        {
+          "t": "p",
+          "text": "She knew that this was what her father had made them for."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "The garland was always made the evening before and left ready in the house overnight."
+          "text": "She wanted to be the Lord's bride. One day, while her father was away, she picked up the garland he had made for the temple. She slipped it over her head and stood before a mirror."
         },
         {
           "t": "p",
-          "text": "And every night, before it went anywhere, «Kōtai» put it on."
+          "text": "There she was in the flowers. She looked at herself and wondered whether she looked as a bride of the Lord ought to look. Then she lifted the garland off her shoulders and put it back where she had found it."
+        },
+        {
+          "t": "p",
+          "text": "She did it again on other days. She could wear the flowers for a little while and see herself in them. Then the garland would go back where her father had left it, ready for him to take to the temple."
+        },
+        {
+          "t": "p",
+          "text": "«Periyāḻvār» knew how every garland had been made. He had gathered the flowers and tied them with his own hands. For a time he carried them to the temple without knowing what his daughter had done before he picked them up."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "She lifted it over her head with both hands, the way you would lift something you were being given, and let it hang down the front of her. Then she went out to the well in the yard and leaned over and looked at herself in the water."
+          "text": "Then one day he saw «Kōtai» wearing a garland himself. _Have you been doing this all along?_ he asked her."
         },
         {
           "t": "p",
-          "text": "She was not playing dress-up. She was checking. She had decided, somewhere quite early and entirely on her own, that she was going to marry «Viṣṇu» — not somebody like him, not somebody he sent, him — and she wanted to see whether she looked like a person that was going to happen to."
+          "text": "He was upset. He had made those garlands to offer to the Lord. Now he could see that the flowers he had meant to take to the temple had already been worn."
         },
         {
           "t": "p",
-          "text": "Then she took it off, and put it back exactly as it had been lying, so that the loops fell the same way, and she went to bed and said nothing about it."
+          "text": "That day he set the garland aside. It was ready as usual, but he left it behind and did not offer it. The flowers that day stayed with «Kōtai» and her father."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "This went on for a long time. Nobody knew."
+          "text": "That night «Periyāḻvār» had a dream. The Lord of the temple came to him and asked about the garland. _Why did you not bring it to me today?_"
         },
         {
           "t": "p",
-          "text": "What she was doing was not vanity, and it is worth being exact about it. A garland is what you put on somebody at a wedding. She was putting on the one thing in the house that was going to touch him, and then going to look at the two of them together in the water."
+          "text": "He told the Lord where the garland had been. Before he could take it to the temple, his daughter had worn it herself. That was the reason he had kept it at home."
         },
         {
           "t": "p",
-          "text": "And every morning her father carried that garland into the temple in both hands, with the care of a man handling the one thing in his life he is completely sure of."
+          "text": "The Lord said that the flowers were dear to him when «Kōtai» had worn them. He liked their fragrance that way. The garland that had stayed behind was the very one he wanted."
         },
         {
           "t": "beat"
         },
         {
           "t": "p",
-          "text": "Then one morning he found out."
+          "text": "After that, her father saw his daughter with new eyes. The child he had lifted from the garden had grown up with a love for the Lord of her own. When she put on the garland, she was doing something that meant as much to her as making it meant to him."
         },
         {
           "t": "p",
-          "text": "The tellings differ about how — a single long hair caught in the flowers, or he came round the corner of the house early and simply saw her at the well with it on."
+          "text": "«Periyāḻvār» still had flowers to gather and garlands to tie. «Kōtai» could wear one first, and then it could go to the Lord. What she did with the flowers could now be part of what the two of them offered."
         },
         {
           "t": "p",
-          "text": "He was not angry in a shouting way. What he felt was much worse than anger. In everything he understood about the world, a garland for a god must be untouched, and he had been carrying up a worn one, morning after morning, for months, without knowing."
+          "text": "The town remembers her as «Āṇḍāḷ». She sang Tamil poems about the Lord she loved. One begins in the cool month of Mārkaḻi, calling to friends to wake and come together."
+        },
+        {
+          "t": "p",
+          "text": "Her poems are still sung, and the memory of the garland belongs beside them."
+        },
+        {
+          "t": "p",
+          "text": "At «Śrīvilliputtūr», the temple tradition remembers the order in which the flowers went. A garland is placed on her image before it is taken to the Lord. The service makes room for the daughter and her father, for the one who made the garland and the one who wore it."
         },
         {
           "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "So he did the only thing he could think of. He took that garland away and threw it out. He tied a fresh one, and nobody wore it, and he carried it in, and the worship that day was correct in every particular."
-        },
-        {
-          "t": "p",
-          "text": "And that night he dreamed."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "«Viṣṇu» came and stood in his dream and asked him one question, and the question was not about rules."
-        },
-        {
-          "t": "p",
-          "text": "_Where is the other one?_"
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "This is the part to go slowly over, because it is easy to hear it as the god being kind about a child's mistake, and that is not what the story says."
-        },
-        {
-          "t": "p",
-          "text": "He wanted the worn one. He said so. The garland his daughter had put over her own head and looked at herself in — that was the one he had been waiting for every morning, and had been getting, and had liked. The fresh one was flowers on a string."
-        },
-        {
-          "t": "aside",
-          "text": "«Āṇḍāḷ» left two poems of her own, the Tiruppāvai and the Nācciyār Tirumoḻi, and neither one tells this story. It comes to us from the Guruparamparā Prabhāvam, written four or five hundred years after she lived. What is hers in her own words is the wanting; the garland is what the tradition remembered about her."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "And in «Śrīvilliputtūr» they never went back to the correct way. To this day the garland is worn by her first, and then it goes to the god, and that is not an indulgence but the order of service."
         },
         {
           "t": "slow",
-          "text": "So nobody calls her «Kōtai» now either. They call her the one who wore it first and gave it after."
+          "text": "When people call her Cūḍikkoḍutta Nācciyār, they remember her gift in the order she gave it: first she wore the flowers, and then she offered them."
         }
       ]
     }
@@ -304,20 +285,20 @@
     "reason": "the other girl in this collection whose real name stopped being used, because of what she was called instead"
   },
   "close": {
-    "question": "Her father thought he had ruined the garland. The god thought it was better. Who was right?",
-    "seed": "Something can be improved by the very thing you thought spoiled it.",
+    "question": "Think of a gift that someone made or chose for you. What made it feel as though it was meant for you?",
+    "seed": "The Lord cared about what Kōtai had put into the gift.",
     "ifTheyAsk": [
       {
         "q": "Was she being naughty?",
-        "a": "Her father certainly thought so for one morning. But the story is not about her being forgiven — the god says plainly that hers was the garland he wanted. That is a different ending from being let off."
+        "a": "Her father had made the garland for the Lord and withheld it after finding that she had worn it. In the dream the Lord tells him the garland she wore was dear to him."
       },
       {
         "q": "Did she really marry Viṣṇu?",
-        "a": "That is what she said she was going to do, in her own poems, from when she was very young. The tradition holds that at Srirangam she went to him and did not come back."
+        "a": "Her poems express her longing for the Lord. The Guruparamparā account tells how she goes to Śrīraṅgam and is united with him. The garland episode comes earlier in that account."
       },
       {
         "q": "Do they still do it?",
-        "a": "Every day at Śrīvilliputtūr. A garland is worn by her image first and then taken to the god — not as a special occasion, just as the way it is done there."
+        "a": "An account of the temple’s practice describes a garland being placed first on Āṇḍāḷ’s image and then offered to the Lord. The temple tradition remembers her gift in that order."
       }
     ]
   }

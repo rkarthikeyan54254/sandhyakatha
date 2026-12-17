@@ -44,26 +44,6 @@
       ]
     },
     {
-      "key": "hi-IN/andal-garland",
-      "sourceDigest": "8aacde3bbacdcd1721b76ab246ee9c499d3cd86bd48a97357b8a2f5927bfc165",
-      "editionDigest": "3755666281092a674f7a116e365e027c738b13527cb534f33890694d5e5a7829",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/andal-garland",
-      "sourceDigest": "8aacde3bbacdcd1721b76ab246ee9c499d3cd86bd48a97357b8a2f5927bfc165",
-      "editionDigest": "741620ee37c020eeb5277254814ff99f1bccd130617de304d8988fbfe22bf4b3",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
       "key": "hi-IN/annapurna-bhiksha",
       "sourceDigest": "7d4855ac4f3ac807020754b304463800b666dbcc2b6db5b255cbeaf23ed77c30",
       "editionDigest": "80200a5bc5406c995b3ff027e85985036bb79822a278c9011dd20ead321c10c6",
@@ -756,46 +736,6 @@
       ]
     },
     {
-      "key": "hi-IN/nammalvar-silence",
-      "sourceDigest": "5cd3239fe0b4d40be41046ca2dbcf12c5c4637a2d32293b1f041fd7267d192f7",
-      "editionDigest": "d7236865f809357b9111a8ca0f14470bc97dd4ff9715cbeab2d33a897a4effc8",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/nammalvar-silence",
-      "sourceDigest": "5cd3239fe0b4d40be41046ca2dbcf12c5c4637a2d32293b1f041fd7267d192f7",
-      "editionDigest": "b582a2e1f6ced47ed05c95b827d74c1906848d5ceeab2fcb2662e08f4f3934e1",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "hi-IN/nandanar-bull",
-      "sourceDigest": "6d190f460649ad3d3fc78c2c5d7cf45ee6d2312b748c2e820946ff03fb56e3de",
-      "editionDigest": "d119e28fdf9454a7cd08f33e6a5418c756cd132adafd20680d97557c1dfcd905",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/nandanar-bull",
-      "sourceDigest": "6d190f460649ad3d3fc78c2c5d7cf45ee6d2312b748c2e820946ff03fb56e3de",
-      "editionDigest": "f34881d064a1597f68f82e2b83b52487dafc7f51e15da61ebb81c3d206df0e91",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
       "key": "hi-IN/narakasura",
       "sourceDigest": "f8ddef4e6b7ec8d5e760bfb5f8cc310ac562a15f615b3a755db4cb29ab87c68f",
       "editionDigest": "41a1ed625bee660c21651f952ac5fc02b9f854ee7007e641d16ab7f4e56463bd",
@@ -1139,26 +1079,6 @@
       "key": "ta-IN/svetaketu-salt",
       "sourceDigest": "5e4532da351b5c47a4c64421762c825fd34e0c83d021c4ce6005a71a7b764728",
       "editionDigest": "e7981035108ba22d5ca7503f007da949bd62e516f4ec96568e7fd8cbc60f5357",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "hi-IN/three-in-doorway",
-      "sourceDigest": "e6e5f9e4ab05c937d23c92eae03a4e0032042224ebabb3cff2d4a6fdef81f92b",
-      "editionDigest": "c329317e8ad8285c588ee56124ff1662c8a74f3cab28b58f71ad4b9721e7404e",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/three-in-doorway",
-      "sourceDigest": "e6e5f9e4ab05c937d23c92eae03a4e0032042224ebabb3cff2d4a6fdef81f92b",
-      "editionDigest": "d244e1da6fc6c78733bff28ef7622f9b360de08ff22142e60ef6768a5823a0bb",
       "errors": [
         "rendition keys short must match canonical full,short",
         "nativeReadAloud keys short must match canonical full,short",

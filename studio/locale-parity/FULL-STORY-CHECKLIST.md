@@ -25,12 +25,14 @@ All nine pages open on the six-minute Full telling. Short remains selectable. Th
 
 ## Stories in progress
 
+The four editions below have human approval in English, Tamil, and Hindi. This release includes the eight native Full tellings and keeps Short selectable. [Release record](evidence/four-approved-stories-release-2026-12-17.json) · [Source decisions](evidence/four-approved-stories-sources-2026-12-17.md)
+
 | Story | English Full | Tamil Full | Hindi Full | Remaining before done |
 | --- | --- | --- | --- | --- |
-| Āṇḍāḷ Wears It First · `andal-garland` | Published | Language and timing recorded | Language and timing recorded | Resolve source corrections and verify against the final story version. |
-| Sixteen Years Without a Word · `nammalvar-silence` | Published | Language and timing recorded | Language and timing recorded | Resolve source corrections and verify against the final story version. |
-| Nandanār and the Bull · `nandanar-bull` | Published | Language and timing recorded | Language and timing recorded | Resolve source corrections and verify against the final story version. |
-| Three in a Doorway · `three-in-doorway` | Published | Language and timing recorded | Language and timing recorded | Resolve source corrections and verify against the final story version. |
+| Āṇḍāḷ Wears It First · `andal-garland` | v2 approved | Approved and newly timed | Approved and newly timed | Included in the release. Verify the live pages. |
+| Sixteen Years Without a Word · `nammalvar-silence` | v3 approved | Approved, prior timing retained | Approved, prior timing retained | Included in the release. Verify the live pages. |
+| Nandanār and the Bull · `nandanar-bull` | v2 approved | Approved and newly timed | Approved and newly timed | Included in the release. Verify the live pages. |
+| Three in a Doorway · `three-in-doorway` | v2 approved | Approved, prior timing retained | Approved, prior timing retained | Included in the release. Verify the live pages. |
 
 [Human approvals and durations](evidence/full-catalog-review-2026-12-17.json) · [Release verification](evidence/approved-full-release-2026-12-17.json)
 
