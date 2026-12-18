@@ -1,5 +1,5 @@
 {
-  "status": "approved-preparing-release",
+  "status": "live-verified",
   "reviewer": "rama",
   "reviewedOn": "2026-12-18",
   "userStatement": "All four reviewed and approved. Tamil and Hindi Full are six minutes.",
@@ -218,5 +218,149 @@
       },
       "fullTimingReportedOn": "2026-12-18"
     }
-  ]
+  ],
+  "verifiedAt": "2026-12-18T00:58:28Z",
+  "releaseCommit": "1793521ee863a9011bd00721136846b81b58be3c",
+  "localChecks": {
+    "build": "passed",
+    "strictContentValidation": "passed",
+    "testsPassed": 227,
+    "designParity": "passed",
+    "generatedPagesVerified": 12,
+    "fullCatalogAudit": {
+      "releaseStoriesWithFindings": 0,
+      "outstandingStories": 43,
+      "missingNativeFullEditions": 86,
+      "followUpCountDifferences": 32
+    }
+  },
+  "production": {
+    "nativeReaderDocumentsVerified": 8,
+    "englishShlokaNoteVerified": true,
+    "completeNativeShlokaVerified": 2,
+    "origin": "https://sandhyakatha.com",
+    "commit": "1793521ee863a9011bd00721136846b81b58be3c",
+    "pages": [
+      {
+        "route": "/s/vibhishana-crosses/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "3a0cb2dd53c161b28f675a8307ef2262c8203b0ed416dda901e7c4afbd070ca2",
+        "shortSha256": "893ab821eb6d21a73e9a3e9822089ed4398efdd7e372ca86517e02cae0ffb59d"
+      },
+      {
+        "route": "/s/vibhishana-crosses/ta/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "6be52ffab46be5c59469e426d52e2625eae5d961657f3ed52b7a9577a2b7905b",
+        "shortSha256": "5ce786ae86938e11d623c2203ad91b6bcda384ec4ea49cccc4d32cfa9e5abadb"
+      },
+      {
+        "route": "/s/vibhishana-crosses/hi/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "74012e1767e2830849a27619014f80168adc665ab4ea6af03e6caff55f22d14e",
+        "shortSha256": "5d1578a7d18ded476526908c9ae035011b281ec7cf9ce5893ef83e82b2c4b772"
+      },
+      {
+        "route": "/s/valmiki-first-shloka/",
+        "version": 3,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "3e31815b6a400dec8de3a74c49d56a04b18ef318812852b2de31e39570446568",
+        "shortSha256": "3485747f0d995ab2d9f3e7fec9d6436e06c2e1fdd40775c03c5015aa3f320208"
+      },
+      {
+        "route": "/s/valmiki-first-shloka/ta/",
+        "version": 3,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "3b20cdfd572f2eb675f6e070f44a4da571323e8cd4d4603452800af41414e41f",
+        "shortSha256": "4255f02c7f1d1957c9c53729ec7e292a0984e4f5abb8f7cdab68173741a1555f"
+      },
+      {
+        "route": "/s/valmiki-first-shloka/hi/",
+        "version": 3,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "3ea895c63a22b2bcb6fcf7ac8d41190e2c262a1db34aa726ed0aa9d3f14b9388",
+        "shortSha256": "da3dff9942c9349dbe739879a4562d16e736b0a4e4d13b009e14412d5ae746de"
+      },
+      {
+        "route": "/s/sampati-words/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "4ac687b8723cef04bf0b4bd23aa4bd7a882eea4bbc2f7ee2008eaaec465bdbaf",
+        "shortSha256": "c34527af7bb3141705fc3c0a5976bcf0ba715e0b4e558d8a0c05dc49b230e3c6"
+      },
+      {
+        "route": "/s/sampati-words/ta/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "2d659097c9c0c14aba5672cda068212998b29e52b87eaa63a2a5edfb1ef746eb",
+        "shortSha256": "8e0bf24e547d8aaf6930b2f699266c75c0521a0bcc8b122d1d5989604099ef83"
+      },
+      {
+        "route": "/s/sampati-words/hi/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "05e3032654b674de090ad5a0da5f03664ae45ec035b47c357bab849ad7f13dcd",
+        "shortSha256": "de1689234f169a57a79a62804f1344133aca251c35a516d42ad60913b62737c1"
+      },
+      {
+        "route": "/s/hanuman-ring-sita/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "3652a0941e4ec93746749435d2376f399d62c80a09410ae556dfef4f8fdbed4e",
+        "shortSha256": "32d8c8d27079b15108583eeccd45e1974018238495dbc2fb4a1ceebcc3b8181d"
+      },
+      {
+        "route": "/s/hanuman-ring-sita/ta/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "b5195faed0ad5c86db19f16a6ed9c0f10dbd7e9d75129b78114f190e975a0e53",
+        "shortSha256": "46157726bf4a9da332d3f7e3cc99cf21d0d88e3bec2a712127a9535f87f70f78"
+      },
+      {
+        "route": "/s/hanuman-ring-sita/hi/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "d7b16a20985e51bcab54eac532d9d7fea2c70cbedf60eb5f28106b08fc5dacba",
+        "shortSha256": "2f135da3424a97db14737d9287456879ef708076765d4d6348ab0ca4356d03b0"
+      }
+    ]
+  }
 }

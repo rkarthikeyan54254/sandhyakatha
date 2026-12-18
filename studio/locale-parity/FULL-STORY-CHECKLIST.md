@@ -7,10 +7,10 @@ Finish the Full tellings in English, Tamil, and Hindi. Keep Short available duri
 | Measure | Count |
 | --- | ---: |
 | Published stories in the catalog | 96 |
-| Stories with both Tamil and Hindi Full available | 49 |
-| Stories still missing both Tamil and Hindi Full | 47 |
-| Missing Tamil Full editions | 47 |
-| Missing Hindi Full editions | 47 |
+| Stories with both Tamil and Hindi Full available | 53 |
+| Stories still missing both Tamil and Hindi Full | 43 |
+| Missing Tamil Full editions | 43 |
+| Missing Hindi Full editions | 43 |
 | Native Full editions published in the latest four-story release | 8 |
 
 The counts reflect the published catalog and the verified releases through 18 December. [Catalog on main](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/canon.json) · [Tracked legacy gaps](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/locale-parity-baseline.json)
@@ -45,6 +45,8 @@ All twelve pages open on the six-minute Full. The existing Shorts remain selecta
 
 ## Published and verified on 18 December
 
+### Jaṭāyu to Bharata
+
 - [x] **Jaṭāyu's Last Flight** — [English](https://sandhyakatha.com/s/jatayu-last-flight/) · [Tamil](https://sandhyakatha.com/s/jatayu-last-flight/ta/) · [Hindi](https://sandhyakatha.com/s/jatayu-last-flight/hi/)
 - [x] **Śravaṇa and the Two Baskets** — [English](https://sandhyakatha.com/s/shravana-baskets/) · [Tamil](https://sandhyakatha.com/s/shravana-baskets/ta/) · [Hindi](https://sandhyakatha.com/s/shravana-baskets/hi/)
 - [x] **The Night They Lit the Whole Road** — [English](https://sandhyakatha.com/s/rama-returns/) · [Tamil](https://sandhyakatha.com/s/rama-returns/ta/) · [Hindi](https://sandhyakatha.com/s/rama-returns/hi/)
@@ -52,9 +54,14 @@ All twelve pages open on the six-minute Full. The existing Shorts remain selecta
 
 All twelve pages open on the six-minute Full. The existing Shorts remain selectable. The native reader files serve both tellings. The source notes distinguish Śravaṇa’s pilgrimage baskets and Ayodhyā’s lamp-lit road from their earlier textual accounts. [Production verification](evidence/ramayana-next-four-release-2026-12-18.json) · [Source notes](evidence/ramayana-next-four-sources-2026-12-18.md)
 
-## Approved for the next release
+### Vibhīṣaṇa to the Aśoka Grove
 
-Vibhīṣaṇa Comes Across the Sky, The First Poem Was an Accident, Sampāti Can Help Only With Words, and The Ring in the Aśoka Grove have approved six-minute Tamil and Hindi Full tellings. This release corrects the English note about Vālmīki’s first śloka and retains the existing Shorts. [Release record](evidence/ramayana-sky-to-grove-release-2026-12-18.json) · [Source notes](evidence/ramayana-sky-to-grove-sources-2026-12-18.md)
+- [x] **Vibhīṣaṇa Comes Across the Sky** — [English](https://sandhyakatha.com/s/vibhishana-crosses/) · [Tamil](https://sandhyakatha.com/s/vibhishana-crosses/ta/) · [Hindi](https://sandhyakatha.com/s/vibhishana-crosses/hi/)
+- [x] **The First Poem Was an Accident** — [English](https://sandhyakatha.com/s/valmiki-first-shloka/) · [Tamil](https://sandhyakatha.com/s/valmiki-first-shloka/ta/) · [Hindi](https://sandhyakatha.com/s/valmiki-first-shloka/hi/)
+- [x] **Sampāti Can Help Only With Words** — [English](https://sandhyakatha.com/s/sampati-words/) · [Tamil](https://sandhyakatha.com/s/sampati-words/ta/) · [Hindi](https://sandhyakatha.com/s/sampati-words/hi/)
+- [x] **The Ring in the Aśoka Grove** — [English](https://sandhyakatha.com/s/hanuman-ring-sita/) · [Tamil](https://sandhyakatha.com/s/hanuman-ring-sita/ta/) · [Hindi](https://sandhyakatha.com/s/hanuman-ring-sita/hi/)
+
+All twelve pages open on the six-minute Full. The existing Shorts remain selectable. The native reader files serve both tellings. The English parent note identifies its quotation as the opening half of Vālmīki’s first śloka. The complete verse appears in the Tamil and Hindi Full tellings. [Production verification](evidence/ramayana-sky-to-grove-release-2026-12-18.json) · [Source notes](evidence/ramayana-sky-to-grove-sources-2026-12-18.md)
 
 ## Checklist for each story
 
@@ -71,10 +78,6 @@ Check off a story when the entire per-story checklist is done.
 
 ### Rāmāyaṇa
 
-- [ ] **Vibhīṣaṇa Comes Across the Sky** — `vibhishana-crosses`
-- [ ] **The First Poem Was an Accident** — `valmiki-first-shloka`
-- [ ] **Sampāti Can Help Only With Words** — `sampati-words`
-- [ ] **The Ring in the Aśoka Grove** — `hanuman-ring-sita`
 
 ### Mahābhārata
 
@@ -153,7 +156,7 @@ Check off a story when the entire per-story checklist is done.
 
 - [x] Record the Full-first rollout order.
 - [x] Save the first six native Full approvals, with durations attached where reported.
-- [ ] Bring all 47 outstanding stories through the per-story checklist.
+- [ ] Bring all 43 outstanding stories through the per-story checklist.
 - [x] Bring Guha’s English Full to six minutes.
 - [ ] Resolve the 32 parent-question count differences flagged by the rollout audit.
 - [ ] Pass `node scripts/locale-parity-gates.mjs --full-catalog` on the release checkout.
