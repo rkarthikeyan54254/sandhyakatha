@@ -408,6 +408,7 @@ const WORK_NATIVE: Record<string, { hi:string; ta:string }> = {
   'Popular Gaṇeśa tradition':{hi:'लोकप्रिय गणेश परंपरा',ta:'பிரபல கணேச மரபு'},
   'Regional retellings':{hi:'क्षेत्रीय पुनर्कथन',ta:'வட்டார மறுகதைகள்'},
   'Rāmāyaṇa':{hi:'रामायण',ta:'இராமாயணம்'},
+  'Tamil Palani temple tradition':{hi:'पलनी मंदिर की तमिल परंपरा',ta:'பழனிக் கோயில் மரபு'},
   'The Śrīvaiṣṇava hagiographies of Tiruppāṇāḻvār':{hi:'तिरुप्पाणाळ्वार की श्रीवैष्णव जीवन-कथाएँ',ta:'திருப்பாணாழ்வாரின் ஸ்ரீவைஷ்ணவ சரிதங்கள்'},
   'Uṣāharaṇa-kāvya; Skanda Purāṇa':{hi:'उषाहरण काव्य; स्कन्द पुराण',ta:'உஷாஹரண காவியம்; ஸ்கந்த புராணம்'},
   'Viṣṇu Purāṇa':{hi:'विष्णु पुराण',ta:'விஷ்ணு புராணம்'},

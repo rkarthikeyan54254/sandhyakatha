@@ -4453,5 +4453,60 @@
     "kind": "being",
     "gloss": "The five-headed guardian who rises from the water when Kṛṣṇa sounds his conch at Naraka’s city.",
     "aliases": []
+  },
+  "Vindhyāvali": {
+    "id": "vindhyavali",
+    "native": {
+      "deva": "विन्ध्यावली",
+      "taml": "விந்தியாவளி"
+    },
+    "say": "vin-DHYAA-vuh-lee",
+    "kind": "person",
+    "gloss": "Bali's wife, who brings the water with which he washes Vāmana's feet.",
+    "aliases": [
+      "Vindhyavali"
+    ]
+  },
+  "Dvādaśī": {
+    "id": "dvadashi",
+    "native": {
+      "deva": "द्वादशी",
+      "taml": "துவாதசி"
+    },
+    "say": "DVAA-duh-shee",
+    "kind": "term",
+    "gloss": "The twelfth lunar day of a fortnight. In Ambarīṣa's story it is the day on which his fast must end.",
+    "aliases": [
+      "Dvadashi",
+      "Dvadasi"
+    ]
+  },
+  "Daṇḍāyudhapāṇi": {
+    "id": "dandayudhapani",
+    "native": {
+      "deva": "दण्डायुधपाणि",
+      "taml": "தண்டாயுதபாணி"
+    },
+    "say": "dun-DAA-yu-dha-PAA-nee",
+    "kind": "being",
+    "gloss": "The form in which Murugan is worshipped at Palani, holding a staff.",
+    "aliases": [
+      "Dandayudhapani",
+      "Dhandayuthapani"
+    ]
+  },
+  "Menā": {
+    "id": "mena",
+    "native": {
+      "deva": "मेना",
+      "taml": "மேனை"
+    },
+    "say": "MAY-naa",
+    "kind": "person",
+    "gloss": "Pārvatī's mother and the wife of Himavat.",
+    "aliases": [
+      "Mena",
+      "Menai"
+    ]
   }
 }

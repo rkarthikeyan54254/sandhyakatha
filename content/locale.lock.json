@@ -14,7 +14,7 @@
     "hi-IN/ambarisha-waits": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "c0d3c76ee91bf29e"
+      "hash": "0774b1053f7e949c"
     },
     "hi-IN/andal-garland": {
       "sourceVersion": 2,
@@ -54,7 +54,7 @@
     "hi-IN/bhrigu-vishnu": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "0563ec0cf686a2e9"
+      "hash": "353e217267c5284b"
     },
     "hi-IN/birds-eye": {
       "sourceVersion": 1,
@@ -129,7 +129,7 @@
     "hi-IN/ganesha-circles": {
       "sourceVersion": 3,
       "status": "approved",
-      "hash": "43fb0afddf43b092"
+      "hash": "e83f3ce66b4f4b09"
     },
     "hi-IN/ganesha-condition": {
       "sourceVersion": 2,
@@ -302,9 +302,9 @@
       "hash": "81f9525af7a87ac8"
     },
     "hi-IN/parvati-decides": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "679ad358f929cdae"
+      "hash": "9b7754546a660d72"
     },
     "hi-IN/prahlada-pillar": {
       "sourceVersion": 3,
@@ -459,7 +459,7 @@
     "hi-IN/vamana-three-steps": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "e12ac152a3cfd6b7"
+      "hash": "3cb18c7a8f8f21d3"
     },
     "hi-IN/vedavati-hair-and-vow": {
       "sourceVersion": 1,
@@ -494,7 +494,7 @@
     "ta-IN/ambarisha-waits": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "000bc7d3aa198b63"
+      "hash": "7766cb15bc10ee87"
     },
     "ta-IN/andal-garland": {
       "sourceVersion": 2,
@@ -534,7 +534,7 @@
     "ta-IN/bhrigu-vishnu": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "c641bc55817e7c46"
+      "hash": "0918371d44f28ae3"
     },
     "ta-IN/birds-eye": {
       "sourceVersion": 1,
@@ -609,7 +609,7 @@
     "ta-IN/ganesha-circles": {
       "sourceVersion": 3,
       "status": "approved",
-      "hash": "82bd9e564fab0242"
+      "hash": "75872aede6b15cfb"
     },
     "ta-IN/ganesha-condition": {
       "sourceVersion": 2,
@@ -782,9 +782,9 @@
       "hash": "e162b5eb193448dc"
     },
     "ta-IN/parvati-decides": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "91e40ae1b7b09d85"
+      "hash": "4f2e70350a584985"
     },
     "ta-IN/prahlada-pillar": {
       "sourceVersion": 3,
@@ -939,7 +939,7 @@
     "ta-IN/vamana-three-steps": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "f10b1c30d4b851cd"
+      "hash": "92f2c95088c25c85"
     },
     "ta-IN/vedavati-hair-and-vow": {
       "sourceVersion": 1,

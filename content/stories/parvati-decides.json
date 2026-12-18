@@ -2,20 +2,20 @@
   "id": "parvati-decides",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-18",
   "title": "Everyone Told Her to Be Sensible",
   "tease": "A mountain's daughter decides who she will marry. Everyone argues her out of it — and then the man himself turns up in disguise to argue, and he is the one who loses.",
   "source": {
     "corpus": "shiva-purana",
     "tradition": "sanskrit",
     "work": "Śiva Purāṇa, Rudra Saṃhitā",
-    "locus": "Pārvatī Khaṇḍa",
+    "locus": "Pārvatī-khaṇḍa, especially chapters 26–28; Kumārasambhava, canto 5",
     "stability": "variant",
-    "traditionNote": "The Purāṇa gives the decision, the years on the mountain and the wedding. The scene everyone quotes — Śiva arriving disguised and running his own name down to see what she does — is Kālidāsa's, from a poem rather than a scripture. We tell both and mark the seam.",
+    "traditionNote": "Śiva's visit in disguise and his criticism of himself appear in both the Śiva Purāṇa and Kālidāsa's Kumārasambhava. This telling follows Kālidāsa for Pārvatī's exchange with the visitor and the moment she turns to leave.",
     "checkedAgainst": [
-      "Śiva Purāṇa, Rudra Saṃhitā — Śāstri trans. (Motilal Banarsidass)",
-      "Kālidāsa, Kumārasambhava, cantos 1 and 5 — Smith trans., Clay Sanskrit Library"
+      "Śiva Purāṇa, Rudra Saṃhitā, Pārvatī-khaṇḍa, especially chapters 26–28, J. L. Shastri translation (Motilal Banarsidass)",
+      "Kālidāsa, Kumārasambhava, cantos 1 and 5, Smith translation (Clay Sanskrit Library); canto 5 Sanskrit text and translation, Viśvāsa archive"
     ],
     "sourcing": [
       {
@@ -39,16 +39,16 @@
         "locus": "Kumārasambhava 5.28"
       },
       {
-        "claim": "Śiva comes disguised as a young ascetic and abuses his own name to test her",
-        "locus": "Kumārasambhava 5.30–5.83"
+        "claim": "Śiva comes disguised as a young ascetic and criticizes himself to test Pārvatī.",
+        "locus": "Śiva Purāṇa, Pārvatī-khaṇḍa 26–28; Kumārasambhava 5.30–5.83"
       },
       {
-        "claim": "She refuses to listen and turns to leave rather than hear him spoken of that way",
-        "locus": "Kumārasambhava 5.83–84"
+        "claim": "Pārvatī refuses to keep listening and turns to leave the visitor.",
+        "locus": "Kumārasambhava 5.83–84, with a parallel in Śiva Purāṇa, Pārvatī-khaṇḍa 28"
       },
       {
-        "claim": "He drops the disguise",
-        "locus": "Kumārasambhava 5.85–86"
+        "claim": "Śiva drops the disguise and reveals himself to Pārvatī.",
+        "locus": "Kumārasambhava 5.85–86; Śiva Purāṇa, Pārvatī-khaṇḍa 28"
       },
       {
         "claim": "She rebuts each charge in turn before refusing to listen further",
@@ -57,13 +57,19 @@
     ],
     "variants": [
       {
-        "differs": "Where the disguise scene comes from",
-        "tellings": "The Śiva Purāṇa has the resolve, the austerity and the wedding. The disguised suitor arguing against himself is Kālidāsa's, and it is so good that it has been absorbed into the telling everywhere.",
-        "weTell": "Both, with the seam pointed at — the poem is not scripture and is not pretending to be."
+        "differs": "The conversation in disguise",
+        "tellings": "Both the Śiva Purāṇa and Kumārasambhava tell of the disguised visitor criticizing Śiva and of Pārvatī replying. Each work gives the exchange its own wording and emphasis.",
+        "weTell": "Kālidāsa's dialogue, including Pārvatī's individual replies and her turn to leave."
       }
     ],
     "reviewedBy": "rama",
-    "reviewedOn": "2026-09-09"
+    "reviewedOn": "2026-09-09",
+    "parallels": [
+      {
+        "work": "Kālidāsa, Kumārasambhava",
+        "locus": "Canto 5, especially verses 28 and 30–86"
+      }
+    ]
   },
   "audience": {
     "minAge": 10,

@@ -102,6 +102,10 @@ All fifteen pages open on the six-minute Full and offer Short. Each story has th
 
 All fifteen pages open on the six-minute Full and offer Short. Parent questions match by topic and order across English, Tamil, and Hindi. Naraka’s source notes distinguish the Bhāgavata account, the additional enthronement verse, and the regional and festival traditions. [Production verification](evidence/bhagavata-bharata-to-naraka-release-2026-12-18.json) · [Source notes](evidence/bhagavata-bharata-to-naraka-sources-2026-12-18.md)
 
+## Approved for the next release
+
+The Full tellings for Vāmana, Ambarīṣa, Bhṛgu, Gaṇeśa, and Pārvatī are approved in Tamil and Hindi at six minutes each. The release keeps every Short and retains the Pārvatī parent gate. The Gaṇeśa and Pārvatī source notes are corrected. Update the published count after the new pages and reader files are verified in production. [Source notes](evidence/vamana-to-parvati-sources-2026-12-18.md) · [Release evidence](evidence/vamana-to-parvati-release-2026-12-18.json)
+
 ## Checklist for each story
 
 - [ ] Confirm the canonical claims and the English Full. Preserve approved tellings that already meet the requirements.

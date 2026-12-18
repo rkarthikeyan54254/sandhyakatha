@@ -3,71 +3,67 @@
   "schemaVersion": "1.0",
   "status": "published",
   "version": 3,
-  "updated": "2026-09-09",
+  "updated": "2026-12-18",
   "title": "Gaṇeśa Goes Around the World",
   "tease": "Two brothers race around the world for a mango. One of them does not leave the room.",
   "source": {
     "corpus": "shiva-purana",
-    "tradition": "sanskrit",
-    "work": "Śiva Purāṇa",
-    "locus": "Rudra Saṃhitā; also Skanda Purāṇa and the Tamil Vināyaka Purāṇam",
+    "tradition": "tamil-shaiva",
+    "work": "Tamil Palani temple tradition",
+    "locus": "The mango contest and Murugan's journey to Palani",
     "stability": "regional",
-    "traditionNote": "Northern tellings make Kārttikeya the elder brother; Tamil tradition makes Gaṇeśa the elder, which is why Vināyaka is worshipped first. We tell the Tamil shape throughout. The differences are listed below rather than smoothed over.",
+    "traditionNote": "In this Tamil Palani telling, the prize is a mango and Murugan goes to Palani. The Śiva Purāṇa tells a parallel contest over which brother marries first. There, Kārttikeya goes to Mount Krauñca.",
     "parallels": [
       {
-        "work": "Skanda Purāṇa",
-        "locus": "Kaumārika Khaṇḍa"
+        "work": "Śiva Purāṇa, Rudra Saṃhitā",
+        "locus": "Kumāra-khaṇḍa 19–20"
       }
     ],
     "checkedAgainst": [
-      "Śiva Purāṇa, Rudra Saṃhitā — Motilal Banarsidass ed.",
-      "Tamil Vināyaka Purāṇam, Ratna Nāyakar ed."
+      "Dindigul district, Arulmigu Dhandayuthapani Swamy Temple, Palani, section 'Legend'",
+      "A. Mu. Paramasivanandam, Ancient Temples of Tamil Nadu, chapter 24 'Pazhani (Palani)', Tamil Virtual Academy",
+      "Śiva Purāṇa, Rudra Saṃhitā, Kumāra-khaṇḍa 19–20, J. L. Shastri translation (Motilal Banarsidass)"
     ],
     "variants": [
       {
-        "differs": "birth order",
-        "tellings": "Śiva Purāṇa and northern tradition make Kārttikeya the elder; Tamil tradition makes Gaṇeśa the elder",
-        "weTell": "Tamil — Gaṇeśa elder"
+        "differs": "What the contest decides",
+        "tellings": "The Tamil Palani story awards a mango. In Śiva Purāṇa, Kumāra-khaṇḍa 19–20, the winner is married first.",
+        "weTell": "The Tamil Palani mango contest."
       },
       {
-        "differs": "the prize",
-        "tellings": "Sanskrit versions usually a jñāna-phala, a fruit of wisdom; Tamil versions a mango",
-        "weTell": "Tamil — a mango"
-      },
-      {
-        "differs": "where Murugan goes",
-        "tellings": "Tamil tradition sends him to Palani, where the mūrti is Daṇḍāyudhapāṇi — standing, with a staff, having given everything else away",
-        "weTell": "Tamil — Palani, standing"
+        "differs": "Where Murugan goes",
+        "tellings": "The Tamil temple tradition sends him to Palani. In Śiva Purāṇa, Kumāra-khaṇḍa 20, he sets out for Mount Krauñca.",
+        "weTell": "Palani, where Murugan is worshipped with a staff."
       }
     ],
     "sourcing": [
       {
-        "claim": "Nārada brings a single fruit that confers knowledge",
-        "locus": "Śiva Purāṇa, Rudra Saṃhitā; Tamil versions make it a mango"
+        "claim": "Nārada brings one fruit of wisdom. The Tamil telling identifies it as a mango.",
+        "locus": "Palani temple tradition, Dindigul district and Ancient Temples of Tamil Nadu, chapter 24"
       },
       {
-        "claim": "Śiva and Pārvatī set a race around the world to decide who receives it",
-        "locus": "ibid."
+        "claim": "Śiva and Pārvatī set a race around the world for the fruit.",
+        "locus": "Palani temple tradition, Dindigul district"
       },
       {
-        "claim": "Kārttikeya departs on his peacock and circles the world",
-        "locus": "ibid."
+        "claim": "Murugan sets off on his peacock and circles the world.",
+        "locus": "Palani temple tradition, Dindigul district"
       },
       {
-        "claim": "Gaṇeśa circumambulates his parents and claims they are his world",
-        "locus": "ibid."
+        "claim": "Gaṇeśa circles his parents and takes them to be his world.",
+        "locus": "Palani temple tradition, Dindigul district; compare Śiva Purāṇa, Kumāra-khaṇḍa 19.25–40"
       },
       {
-        "claim": "Gaṇeśa is given the fruit",
-        "locus": "ibid."
+        "claim": "Gaṇeśa is given the fruit.",
+        "locus": "Palani temple tradition, Dindigul district and Ancient Temples of Tamil Nadu, chapter 24"
       },
       {
-        "claim": "Kārttikeya, angered, withdraws to Palani",
-        "locus": "Tamil tradition; not in the northern recensions"
+        "claim": "Murugan, angry at the outcome, withdraws to Palani. A local retelling has his parents console him with the words pazham nī, 'you are the fruit'.",
+        "locus": "Palani temple tradition, Dindigul district; Ancient Temples of Tamil Nadu, chapter 24"
       },
       {
-        "claim": "At Palani he stands as Daṇḍāyudhapāṇi, having given up all but a staff and a cloth",
-        "locus": "Tamil tradition / the Palani mūrti"
+        "claim": "At Palani he is worshipped as Daṇḍāyudhapāṇi, the standing form with a staff.",
+        "locus": "Palani temple tradition and the temple image of Daṇḍāyudhapāṇi"
       }
     ],
     "reviewedBy": "rama",

@@ -121,12 +121,16 @@ function formatIsoDate(iso, locale) {
   }).format(d);
 }
 
+const WORK_NATIVE = {
+  'Tamil Palani temple tradition': { 'hi-IN': 'पलनी मंदिर की तमिल परंपरा', 'ta-IN': 'பழனிக் கோயில் மரபு' }
+};
+
 function nativeSourceLine(source, locale) {
-  const corpus = CORPUS_NATIVE[locale]?.[source.source.corpus] ?? source.source.work;
+  const work = WORK_NATIVE[source.source.work]?.[locale] ?? CORPUS_NATIVE[locale]?.[source.source.corpus] ?? source.source.work;
   const locus = localizeLocus(source.source.locus, locale);
   // Keep public native chrome script-pure. The exact canonical work/locus is
   // immediately below in the explicit source disclosure.
-  return /[A-Za-z]/.test(locus) ? corpus : `${corpus} · ${locus}`;
+  return /[A-Za-z]/.test(locus) ? work : `${work} · ${locus}`;
 }
 
 if (cfg.schemaVersion !== '1.0')
