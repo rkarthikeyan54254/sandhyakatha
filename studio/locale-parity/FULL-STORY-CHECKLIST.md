@@ -7,10 +7,10 @@ Finish the Full tellings in English, Tamil, and Hindi. Keep Short available duri
 | Measure | Count |
 | --- | ---: |
 | Published stories in the catalog | 96 |
-| Stories with both Tamil and Hindi Full available | 62 |
-| Stories still missing both Tamil and Hindi Full | 34 |
-| Missing Tamil Full editions | 34 |
-| Missing Hindi Full editions | 34 |
+| Stories with both Tamil and Hindi Full available | 67 |
+| Stories still missing both Tamil and Hindi Full | 29 |
+| Missing Tamil Full editions | 29 |
+| Missing Hindi Full editions | 29 |
 | Native Full editions published in the latest five-story release | 10 |
 
 The counts reflect the published catalog and the verified releases through 18 December. [Catalog on main](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/canon.json) · [Tracked legacy gaps](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/locale-parity-baseline.json)
@@ -82,9 +82,15 @@ All twelve pages open on the six-minute Full and offer Short. The Tamil and Hind
 
 All twelve public pages open on the six-minute Full and offer Short. For Kuntī and Karṇa, the 14+ parent note comes first in all three languages. After consent, Full opens and Short is selectable. [Production verification](evidence/mahabharata-embassy-to-svayamvara-release-2026-12-18.json) · [Source notes](evidence/mahabharata-embassy-to-svayamvara-sources-2026-12-18.md)
 
-## Approved for the next release
+### Dhruva to Prahlāda
 
-The Tamil and Hindi Full tellings for Dhruva, Gajendra, Sudāmā, the churning of the ocean, and Prahlāda are approved at six minutes. The parent questions match in all three languages. Short stays available. Counts will advance after live verification. [Release record](evidence/bhagavata-dhruva-to-prahlada-release-2026-12-18.json) · [Source notes](evidence/bhagavata-dhruva-to-prahlada-sources-2026-12-18.md)
+- [x] **Dhruva Stands Still** — [English](https://sandhyakatha.com/s/dhruva-still/) · [Tamil](https://sandhyakatha.com/s/dhruva-still/ta/) · [Hindi](https://sandhyakatha.com/s/dhruva-still/hi/)
+- [x] **Gajendra Lets Go** — [English](https://sandhyakatha.com/s/gajendra-lake/) · [Tamil](https://sandhyakatha.com/s/gajendra-lake/ta/) · [Hindi](https://sandhyakatha.com/s/gajendra-lake/hi/)
+- [x] **Sudāmā's Handful of Rice** — [English](https://sandhyakatha.com/s/sudama-poha/) · [Tamil](https://sandhyakatha.com/s/sudama-poha/ta/) · [Hindi](https://sandhyakatha.com/s/sudama-poha/hi/)
+- [x] **Whoever Drinks the Poison First** — [English](https://sandhyakatha.com/s/churning-ocean/) · [Tamil](https://sandhyakatha.com/s/churning-ocean/ta/) · [Hindi](https://sandhyakatha.com/s/churning-ocean/hi/)
+- [x] **Prahlāda and the Pillar** — [English](https://sandhyakatha.com/s/prahlada-pillar/) · [Tamil](https://sandhyakatha.com/s/prahlada-pillar/ta/) · [Hindi](https://sandhyakatha.com/s/prahlada-pillar/hi/)
+
+All fifteen pages open on the six-minute Full and offer Short. Each story has the same three parent-question topics and order across English, Tamil, and Hindi. The reader files carry the same questions and answers as their public pages. [Production verification](evidence/bhagavata-dhruva-to-prahlada-release-2026-12-18.json) · [Source notes](evidence/bhagavata-dhruva-to-prahlada-sources-2026-12-18.md)
 
 ## Checklist for each story
 
@@ -107,11 +113,6 @@ Check off a story when the entire per-story checklist is done.
 
 ### Bhāgavata Purāṇa
 
-- [ ] **Dhruva Stands Still** — `dhruva-still`
-- [ ] **Gajendra Lets Go** — `gajendra-lake`
-- [ ] **Sudāmā's Handful of Rice** — `sudama-poha`
-- [ ] **Whoever Drinks the Poison First** — `churning-ocean`
-- [ ] **Prahlāda and the Pillar** — `prahlada-pillar`
 - [ ] **Bharata and the Fawn** — `bharata-fawn`
 - [ ] **Rantideva Gives Away the Water** — `rantideva-water`
 - [ ] **The Child on the Banyan Leaf** — `markandeya-leaf`
@@ -170,9 +171,9 @@ Check off a story when the entire per-story checklist is done.
 
 - [x] Record the Full-first rollout order.
 - [x] Save the first six native Full approvals, with durations attached where reported.
-- [ ] Bring all 34 outstanding stories through the per-story checklist.
+- [ ] Bring all 29 outstanding stories through the per-story checklist.
 - [x] Bring Guha’s English Full to six minutes.
-- [ ] Resolve the 30 parent-question count differences flagged by the rollout audit.
+- [ ] Resolve the 20 parent-question count differences flagged by the rollout audit.
 - [ ] Pass `node scripts/locale-parity-gates.mjs --full-catalog` on the release checkout.
 - [ ] Verify all public story links and the parent-gated reader paths in English, Tamil, and Hindi.
 - [ ] Remove Short from the website and its reading controls after the catalog passes.

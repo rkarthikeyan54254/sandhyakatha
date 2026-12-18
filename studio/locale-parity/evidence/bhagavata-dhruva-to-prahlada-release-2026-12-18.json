@@ -1,5 +1,5 @@
 {
-  "status": "approved-preparing-release",
+  "status": "live-verified",
   "reviewer": "rama",
   "reviewedOn": "2026-12-18",
   "userStatement": "All five reviewed and approved. Tamil and Hindi Full are six minutes. Align the parent questions with the English editions.",
@@ -316,5 +316,211 @@
       },
       "fullTimingReportedOn": "2026-12-18"
     }
-  ]
+  ],
+  "verifiedAt": "2026-12-18T12:55:04+05:30",
+  "releaseCommit": "4798ec130450893ecac57a28fbe2e5f11c3587b3",
+  "localChecks": {
+    "build": "passed",
+    "strictContentValidation": "passed",
+    "strictLocaleValidation": "passed without warnings",
+    "testsPassed": 227,
+    "designParity": "passed",
+    "generatedPagesVerified": 15,
+    "fullCatalogAudit": {
+      "newFindings": 0,
+      "releaseStoriesWithFindings": 0,
+      "outstandingStories": 29,
+      "missingNativeFullEditions": 58,
+      "followUpCountDifferences": 20
+    }
+  },
+  "production": {
+    "publicStoryPagesVerified": 15,
+    "readerDocumentsVerified": 15,
+    "parentQuestionsAndAnswersVerified": 45,
+    "origin": "https://sandhyakatha.com",
+    "commit": "4798ec130450893ecac57a28fbe2e5f11c3587b3",
+    "pages": [
+      {
+        "route": "/s/dhruva-still/",
+        "version": 3,
+        "parentQuestionCount": 3,
+        "parentQuestionsSha256": "eb68300e7d57e38e2e27b13e3fec4e14a04c239191690e5bf49920ad9ca31c6f",
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "cb5db7601cdeec032fdfafd0419351ffc1aa3b0fdcb3e392e6ff1d4b6dbfe374",
+        "shortSha256": "4b73ff0daad246d0c728def96f1a3f17d90c24fe46ed17368bd5a250628edca3"
+      },
+      {
+        "route": "/s/dhruva-still/ta/",
+        "version": 3,
+        "parentQuestionCount": 3,
+        "parentQuestionsSha256": "134b51635b0a6deb2699f2b11d32b4714d0fcd01b972725a514fcc9b82a56664",
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "ec96c6434694ec680467bac98a001281ced91223908e38da9f43f50d22f0a7cc",
+        "shortSha256": "8bc51c44a272a0f5768070787b8e43750fb2245e8fae89633af0398cab778b96"
+      },
+      {
+        "route": "/s/dhruva-still/hi/",
+        "version": 3,
+        "parentQuestionCount": 3,
+        "parentQuestionsSha256": "17eb922db1881dcabc1c8ae59dc3977539cf9fc70b69c503937a76b295df7c45",
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "6875b692b3a4a7a46586d3e5e1170294dcd6b64b9c44950e621bc0bb020cdf17",
+        "shortSha256": "abef9069f53985917484af1f8ae2d42b84fe64ba26c0f2b2683cd5e42e71865d"
+      },
+      {
+        "route": "/s/gajendra-lake/",
+        "version": 3,
+        "parentQuestionCount": 3,
+        "parentQuestionsSha256": "6c9edc858c146e98199fa779993a454d8d9706a76c5f1880ce6436b4178ac35c",
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "791bdf679334127976121dc7386a79bbb60ea599b51c3b367aed18d55f31a166",
+        "shortSha256": "c48b705a2968723205b5ba933f7727fcc4ee7c03fcb3c5309cf14d446fff5a6a"
+      },
+      {
+        "route": "/s/gajendra-lake/ta/",
+        "version": 3,
+        "parentQuestionCount": 3,
+        "parentQuestionsSha256": "49ad2c1f0e19ab3b1d433694899c60edb6aaf8dd4b2ef83836f01ee83f4cffcf",
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "51bbe9a185325d07c76fc3adab0e12941f79aace04beefd85222fd4f90acd4be",
+        "shortSha256": "8e6b6b4feda1f3fa0ab13429979da0a5986713cb5233e312a02c302e41f56fdf"
+      },
+      {
+        "route": "/s/gajendra-lake/hi/",
+        "version": 3,
+        "parentQuestionCount": 3,
+        "parentQuestionsSha256": "85922c66b5f81a7376300c2f8491ade27367c3d5e00f86ce998ca4817071f60b",
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "edd5560f8c9dd4b5765d31ee6f62ec22881c463eb7e5f0360457905dbaaa092a",
+        "shortSha256": "20c863f037fd4d664db0849cedd4acf98a3f0a14956d6dba6799c734fe264994"
+      },
+      {
+        "route": "/s/sudama-poha/",
+        "version": 3,
+        "parentQuestionCount": 3,
+        "parentQuestionsSha256": "9b838adde2acf0d28c5f46554129e5498dbc4e9b191f9bb9ad93a60740bb988b",
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "6bd39ed6ddbb6df47c9e7d3fa0b33f2c875b549f9a73375f1205c55dcd7060a2",
+        "shortSha256": "ffcbcbd3806695230d6546b6e278ca0047c5e0c8396afb97fd73972535f0fdd3"
+      },
+      {
+        "route": "/s/sudama-poha/ta/",
+        "version": 3,
+        "parentQuestionCount": 3,
+        "parentQuestionsSha256": "eea99e2c7b108e62e3ae5bea0b19978bebc6f9ddf00f1ffc3c9a56e68cb135bf",
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "1ab474114fcb769a233a5fd6b272ea7559f09db30068ba9e86574f4865915997",
+        "shortSha256": "5974c0a700e0c77952a2b448fef1b952aec2446190835025dcaf5a46c5e5d358"
+      },
+      {
+        "route": "/s/sudama-poha/hi/",
+        "version": 3,
+        "parentQuestionCount": 3,
+        "parentQuestionsSha256": "290adcc129338111d9a53c700ae4438a4e7040b46df685be479e16a55afdc91a",
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "e3c78c8a920f92be45911584fd3ac857c1556bd5eb8e6e5c5548c9a4418ff1a6",
+        "shortSha256": "0d5278dc5b8a0c8f3848f86cd078bdf53d36e3ec7311bc7c00ef9a4aef370e2d"
+      },
+      {
+        "route": "/s/churning-ocean/",
+        "version": 3,
+        "parentQuestionCount": 3,
+        "parentQuestionsSha256": "967bde01fdf4e744e4efb364da6ecbfa13b231ab9d3b2563e65c18e7c24e9db1",
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "467c10f4e97a4d3b74ce3e98c8e605cef59972d8323d58ae56f1efe8f5ddfd12",
+        "shortSha256": "9066b23c6086bf65125129c53a739032068ca24486d6eeca167ce3b41e56e877"
+      },
+      {
+        "route": "/s/churning-ocean/ta/",
+        "version": 3,
+        "parentQuestionCount": 3,
+        "parentQuestionsSha256": "27207abe7c731537a3d84474bbe74cd6738360dca81114b6e8022ea5da0c088c",
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "12cb2888fdc8f7c009e92723720f53de1aad85af5f8278acdc8c1a37f330b385",
+        "shortSha256": "b8c4c4a121c6b61538bf2554b59efce0cb96b7ba45df6cd0d2f26d680d4e68cb"
+      },
+      {
+        "route": "/s/churning-ocean/hi/",
+        "version": 3,
+        "parentQuestionCount": 3,
+        "parentQuestionsSha256": "f742ba11d978aaee077321675c90b5ec5eeb6416741280be3b1bc4cedd869355",
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "0760ef6da92e8968a819152e650acdd9c6b2086fbbe1fbfc42c8340e38510a6f",
+        "shortSha256": "b14dfac4e04a9cebb97aab6547b6567043ecd455d52b5a9318c8d408598301b3"
+      },
+      {
+        "route": "/s/prahlada-pillar/",
+        "version": 3,
+        "parentQuestionCount": 3,
+        "parentQuestionsSha256": "b18f4e2031b2a052d52e16ddc8ae51144c019535acf4ad3ed962af6c2dd99453",
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "5efa4c79e184e253dcea69305af4e8ea942d01bf463b598d1fad3eb0843390dc",
+        "shortSha256": "bf34168be29807ece04367f18924e1401a0e21ec6ca1dd21030b8b790e4e65fc"
+      },
+      {
+        "route": "/s/prahlada-pillar/ta/",
+        "version": 3,
+        "parentQuestionCount": 3,
+        "parentQuestionsSha256": "3d0bd2f84a5f8c7b91952c33621c8dae9b5629b5e45f750b4428cee273e94af4",
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "5fd07795a9a26f27128e8ca995c1e8d24d0f7624adaf125b211023125e5e0757",
+        "shortSha256": "aae64aea44770e0fd8ccb40017ec4d57e0aa67e0d19ec23389cffa97d36d4cfc"
+      },
+      {
+        "route": "/s/prahlada-pillar/hi/",
+        "version": 3,
+        "parentQuestionCount": 3,
+        "parentQuestionsSha256": "82bbd65774a062bdcbd0bdc31dfcafec63e97a469b657776d240ad94ebf75f05",
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "69c634a964465aa8c091f135183000fdc05dda6d9ae11b9af50d5ed232ab1fe3",
+        "shortSha256": "6752328788644ac3b9073a2a16b18283d58b32919a8068edb4ce62f60e8b591d"
+      }
+    ]
+  }
 }
