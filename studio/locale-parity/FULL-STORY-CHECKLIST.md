@@ -7,10 +7,10 @@ Finish the Full tellings in English, Tamil, and Hindi. Keep Short available duri
 | Measure | Count |
 | --- | ---: |
 | Published stories in the catalog | 96 |
-| Stories with both Tamil and Hindi Full available | 72 |
-| Stories still missing both Tamil and Hindi Full | 24 |
-| Missing Tamil Full editions | 24 |
-| Missing Hindi Full editions | 24 |
+| Stories with both Tamil and Hindi Full available | 77 |
+| Stories still missing both Tamil and Hindi Full | 19 |
+| Missing Tamil Full editions | 19 |
+| Missing Hindi Full editions | 19 |
 | Native Full editions published in the latest five-story release | 10 |
 
 The counts reflect the published catalog and the verified releases through 18 December. [Catalog on main](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/canon.json) · [Tracked legacy gaps](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/locale-parity-baseline.json)
@@ -102,9 +102,15 @@ All fifteen pages open on the six-minute Full and offer Short. Each story has th
 
 All fifteen pages open on the six-minute Full and offer Short. Parent questions match by topic and order across English, Tamil, and Hindi. Naraka’s source notes distinguish the Bhāgavata account, the additional enthronement verse, and the regional and festival traditions. [Production verification](evidence/bhagavata-bharata-to-naraka-release-2026-12-18.json) · [Source notes](evidence/bhagavata-bharata-to-naraka-sources-2026-12-18.md)
 
-## Approved for the next release
+### Vāmana to Pārvatī
 
-The Full tellings for Vāmana, Ambarīṣa, Bhṛgu, Gaṇeśa, and Pārvatī are approved in Tamil and Hindi at six minutes each. The release keeps every Short and retains the Pārvatī parent gate. The Gaṇeśa and Pārvatī source notes are corrected. Update the published count after the new pages and reader files are verified in production. [Source notes](evidence/vamana-to-parvati-sources-2026-12-18.md) · [Release evidence](evidence/vamana-to-parvati-release-2026-12-18.json)
+- [x] **Three Steps of Land** — [English](https://sandhyakatha.com/s/vamana-three-steps/) · [Tamil](https://sandhyakatha.com/s/vamana-three-steps/ta/) · [Hindi](https://sandhyakatha.com/s/vamana-three-steps/hi/)
+- [x] **Ambarīṣa Waits for His Guest** — [English](https://sandhyakatha.com/s/ambarisha-waits/) · [Tamil](https://sandhyakatha.com/s/ambarisha-waits/ta/) · [Hindi](https://sandhyakatha.com/s/ambarisha-waits/hi/)
+- [x] **The Test at Vaikuṇṭha** — [English](https://sandhyakatha.com/s/bhrigu-vishnu/) · [Tamil](https://sandhyakatha.com/s/bhrigu-vishnu/ta/) · [Hindi](https://sandhyakatha.com/s/bhrigu-vishnu/hi/)
+- [x] **Gaṇeśa Goes Around the World** — [English](https://sandhyakatha.com/s/ganesha-circles/) · [Tamil](https://sandhyakatha.com/s/ganesha-circles/ta/) · [Hindi](https://sandhyakatha.com/s/ganesha-circles/hi/)
+- [x] **Everyone Told Her to Be Sensible** · Parent-gated — [English](https://sandhyakatha.com/read/parvati-decides/) · [Tamil](https://sandhyakatha.com/read/parvati-decides/ta/) · [Hindi](https://sandhyakatha.com/read/parvati-decides/hi/)
+
+All fifteen editions open on the six-minute Full and offer Short. For Pārvatī, the 10+ parent note comes first in all three languages. The source notes distinguish the Palani mango contest from the Śiva Purāṇa’s marriage contest and credit both the Śiva Purāṇa and Kālidāsa for Pārvatī’s test. [Production verification](evidence/vamana-to-parvati-release-2026-12-18.json) · [Source notes](evidence/vamana-to-parvati-sources-2026-12-18.md)
 
 ## Checklist for each story
 
@@ -127,14 +133,9 @@ Check off a story when the entire per-story checklist is done.
 
 ### Bhāgavata Purāṇa
 
-- [ ] **Three Steps of Land** — `vamana-three-steps`
-- [ ] **Ambarīṣa Waits for His Guest** — `ambarisha-waits`
-- [ ] **The Test at Vaikuṇṭha** — `bhrigu-vishnu`
 
 ### Śiva Purāṇa
 
-- [ ] **Gaṇeśa Goes Around the World** — `ganesha-circles`
-- [ ] **Everyone Told Her to Be Sensible** — `parvati-decides` · Parent-gated
 
 ### Upaniṣads
 
@@ -180,7 +181,7 @@ Check off a story when the entire per-story checklist is done.
 
 - [x] Record the Full-first rollout order.
 - [x] Save the first six native Full approvals, with durations attached where reported.
-- [ ] Bring all 24 outstanding stories through the per-story checklist.
+- [ ] Bring all 19 outstanding stories through the per-story checklist.
 - [x] Bring Guha’s English Full to six minutes.
 - [ ] Resolve the 14 parent-question count differences flagged by the rollout audit.
 - [ ] Pass `node scripts/locale-parity-gates.mjs --full-catalog` on the release checkout.
