@@ -2,18 +2,18 @@
 
 Finish the Full tellings in English, Tamil, and Hindi. Keep Short available during the rollout. Remove Short from the website after every published story has an approved Full telling in all three languages and the live reading paths are verified.
 
-## Progress on 17 December 2026
+## Progress on 18 December 2026
 
 | Measure | Count |
 | --- | ---: |
 | Published stories in the catalog | 96 |
-| Stories with both Tamil and Hindi Full available | 45 |
-| Stories still missing both Tamil and Hindi Full | 51 |
-| Missing Tamil Full editions | 51 |
-| Missing Hindi Full editions | 51 |
+| Stories with both Tamil and Hindi Full available | 49 |
+| Stories still missing both Tamil and Hindi Full | 47 |
+| Missing Tamil Full editions | 47 |
+| Missing Hindi Full editions | 47 |
 | Native Full editions published in the latest four-story release | 8 |
 
-The counts reflect the published catalog and the verified release on 17 December. [Catalog on main](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/canon.json) · [Tracked legacy gaps](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/locale-parity-baseline.json)
+The counts reflect the published catalog and the verified releases through 18 December. [Catalog on main](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/canon.json) · [Tracked legacy gaps](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/locale-parity-baseline.json)
 
 ## Published and verified on 17 December
 
@@ -43,9 +43,14 @@ All twelve pages open on the six-minute Full telling with the three-minute Short
 
 All twelve pages open on the six-minute Full. The existing Shorts remain selectable. The native reader files serve both tellings. Śabarī’s parent notes distinguish the later tasted-berries tradition, and Guha’s English Full now displays six minutes. [Production verification](evidence/ramayana-four-release-2026-12-17.json) · [Source notes](evidence/ramayana-four-sources-2026-12-17.md)
 
-## Approved for the next release
+## Published and verified on 18 December
 
-Jaṭāyu’s Last Flight, Śravaṇa and the Two Baskets, The Night They Lit the Whole Road, and The Empty Chair have approved six-minute Tamil and Hindi Full tellings. This release corrects the source notes for Śravaṇa’s baskets and Ayodhyā’s lamps and retains the existing Shorts. [Release record](evidence/ramayana-next-four-release-2026-12-18.json) · [Source notes](evidence/ramayana-next-four-sources-2026-12-18.md)
+- [x] **Jaṭāyu's Last Flight** — [English](https://sandhyakatha.com/s/jatayu-last-flight/) · [Tamil](https://sandhyakatha.com/s/jatayu-last-flight/ta/) · [Hindi](https://sandhyakatha.com/s/jatayu-last-flight/hi/)
+- [x] **Śravaṇa and the Two Baskets** — [English](https://sandhyakatha.com/s/shravana-baskets/) · [Tamil](https://sandhyakatha.com/s/shravana-baskets/ta/) · [Hindi](https://sandhyakatha.com/s/shravana-baskets/hi/)
+- [x] **The Night They Lit the Whole Road** — [English](https://sandhyakatha.com/s/rama-returns/) · [Tamil](https://sandhyakatha.com/s/rama-returns/ta/) · [Hindi](https://sandhyakatha.com/s/rama-returns/hi/)
+- [x] **The Empty Chair** — [English](https://sandhyakatha.com/s/bharata-sandals/) · [Tamil](https://sandhyakatha.com/s/bharata-sandals/ta/) · [Hindi](https://sandhyakatha.com/s/bharata-sandals/hi/)
+
+All twelve pages open on the six-minute Full. The existing Shorts remain selectable. The native reader files serve both tellings. The source notes distinguish Śravaṇa’s pilgrimage baskets and Ayodhyā’s lamp-lit road from their earlier textual accounts. [Production verification](evidence/ramayana-next-four-release-2026-12-18.json) · [Source notes](evidence/ramayana-next-four-sources-2026-12-18.md)
 
 ## Checklist for each story
 
@@ -62,10 +67,6 @@ Check off a story when the entire per-story checklist is done.
 
 ### Rāmāyaṇa
 
-- [ ] **Jaṭāyu's Last Flight** — `jatayu-last-flight`
-- [ ] **Śravaṇa and the Two Baskets** — `shravana-baskets`
-- [ ] **The Night They Lit the Whole Road** — `rama-returns`
-- [ ] **The Empty Chair** — `bharata-sandals`
 - [ ] **Vibhīṣaṇa Comes Across the Sky** — `vibhishana-crosses`
 - [ ] **The First Poem Was an Accident** — `valmiki-first-shloka`
 - [ ] **Sampāti Can Help Only With Words** — `sampati-words`
@@ -148,7 +149,7 @@ Check off a story when the entire per-story checklist is done.
 
 - [x] Record the Full-first rollout order.
 - [x] Save the first six native Full approvals, with durations attached where reported.
-- [ ] Bring all 51 outstanding stories through the per-story checklist.
+- [ ] Bring all 47 outstanding stories through the per-story checklist.
 - [x] Bring Guha’s English Full to six minutes.
 - [ ] Resolve the 32 parent-question count differences flagged by the rollout audit.
 - [ ] Pass `node scripts/locale-parity-gates.mjs --full-catalog` on the release checkout.

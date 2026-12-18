@@ -1,5 +1,5 @@
 {
-  "status": "approved-preparing-release",
+  "status": "live-verified",
   "reviewer": "rama",
   "reviewedOn": "2026-12-18",
   "userStatement": "All four reviewed and approved. Tamil and Hindi Full are six minutes.",
@@ -213,5 +213,151 @@
       },
       "fullTimingReportedOn": "2026-12-18"
     }
-  ]
+  ],
+  "verifiedAt": "2026-12-18T00:20:11Z",
+  "releaseCommit": "67d7ddacee170c80291ef0411ae74377aeeef447",
+  "localChecks": {
+    "build": "passed",
+    "strictContentValidation": "passed",
+    "testsPassed": 227,
+    "designParity": "passed",
+    "generatedPagesVerified": 12,
+    "fullCatalogAudit": {
+      "releaseStoriesWithFindings": 0,
+      "outstandingStories": 47,
+      "missingNativeFullEditions": 94,
+      "followUpCountDifferences": 32
+    }
+  },
+  "production": {
+    "nativeReaderDocumentsVerified": 8,
+    "sourceNotesVerifiedInAllThreeLanguages": [
+      "shravana-baskets",
+      "rama-returns"
+    ],
+    "origin": "https://sandhyakatha.com",
+    "commit": "67d7ddacee170c80291ef0411ae74377aeeef447",
+    "pages": [
+      {
+        "route": "/s/jatayu-last-flight/",
+        "version": 1,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "89159b6bed3ba5015b8795d72cfe99d7730172e118830d769a3ac767dfaa8c7f",
+        "shortSha256": "a5a61b541368978f2f29f8f2632227c4dc59e0d99750bc78588fcc7e21fb44b3"
+      },
+      {
+        "route": "/s/jatayu-last-flight/ta/",
+        "version": 1,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "6e912ad8d75cf192f8284dd5c97d64fc32771647ee812b2d2161b894f30ba5b7",
+        "shortSha256": "541228d754b73a1d103cba9e429da31eb8d05d5b10fcc20de39fa6eb1696655b"
+      },
+      {
+        "route": "/s/jatayu-last-flight/hi/",
+        "version": 1,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "cfe4e6264e5793007db7cf71459689c5f7608deadeb6db3e1019aa5a294c0351",
+        "shortSha256": "65d8e43692aad2856fcff26489c7c17978974c1d35782977c7867ae3a27bf2ac"
+      },
+      {
+        "route": "/s/shravana-baskets/",
+        "version": 3,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "36468202ffeca199b683c332565ea10984c736ec4057af4ed11105457955a4c9",
+        "shortSha256": "729e047d0c0ebbe9a799bd3ffbda133b1a856661a0700e827acd56adc7239e27"
+      },
+      {
+        "route": "/s/shravana-baskets/ta/",
+        "version": 3,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "76ed05503a0d2a3165031d301a47fe46b6511f1ec3e19e0e8b916e2730765861",
+        "shortSha256": "1c6f948dc45ebccf448cd15aabb68baa45baa14c19c9e271b7a9096f16c720b5"
+      },
+      {
+        "route": "/s/shravana-baskets/hi/",
+        "version": 3,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "1e8f0740694a22a95a2cafa9216da0086c19723db77d2425a4b93ff5c9ddaf74",
+        "shortSha256": "f241461f98ec2f25e08a891b922fa08a2f839a21ac9cb71214f75db6b94f9189"
+      },
+      {
+        "route": "/s/rama-returns/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "87cd8599b9f4820c642c3a660c7fba7573b56314a9534584405a652337282496",
+        "shortSha256": "a9704ff985460d919639daef5d209f7a532d280ad2825b46c27dcf4f1a4c0ecc"
+      },
+      {
+        "route": "/s/rama-returns/ta/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 4,
+        "fullSha256": "6c1109a61c778e73cfb9ca94e3e79ea8a1c815ac7074a89b3dd7fde8985e8d05",
+        "shortSha256": "6959353a18dcca6a24583d03fc1690a568aca2c3900284ddbedb09ef333068d4"
+      },
+      {
+        "route": "/s/rama-returns/hi/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "e42e428e7f6f57b72b3b5763b113d4123f6b63d6afeaa7ef03177cc639061313",
+        "shortSha256": "32b65a8ff7cbb35fbea6275f595fa030fbf18940793bb29731be2b25fef20911"
+      },
+      {
+        "route": "/s/bharata-sandals/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "bf1664e9b3e88d8df80197a42445b55185402fa1252f0b209f1dd66420173f5a",
+        "shortSha256": "5090ecbb25bd2acb2d889d3dd3a8511ffef392144ef5679ede832986b6e63da6"
+      },
+      {
+        "route": "/s/bharata-sandals/ta/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "70410abc3a96e221850e003d4ada6c95d66169c4134ffc060cce5ee0977c8e8f",
+        "shortSha256": "2720a052c6605c4d6f18ebb0322469cd7fdcab585eed4483301ef741ca6cf4c4"
+      },
+      {
+        "route": "/s/bharata-sandals/hi/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "0f2e7a105afaa350aa8bf8b35c91dedfef98ae8628597aa97661b36609ba5a60",
+        "shortSha256": "b0756ccd61188feb7a79214327e5ac2c96ddf1b281a2ffadcc5fde48915de9e3"
+      }
+    ]
+  }
 }
