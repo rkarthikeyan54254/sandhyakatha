@@ -7,10 +7,10 @@ Finish the Full tellings in English, Tamil, and Hindi. Keep Short available duri
 | Measure | Count |
 | --- | ---: |
 | Published stories in the catalog | 96 |
-| Stories with both Tamil and Hindi Full available | 67 |
-| Stories still missing both Tamil and Hindi Full | 29 |
-| Missing Tamil Full editions | 29 |
-| Missing Hindi Full editions | 29 |
+| Stories with both Tamil and Hindi Full available | 72 |
+| Stories still missing both Tamil and Hindi Full | 24 |
+| Missing Tamil Full editions | 24 |
+| Missing Hindi Full editions | 24 |
 | Native Full editions published in the latest five-story release | 10 |
 
 The counts reflect the published catalog and the verified releases through 18 December. [Catalog on main](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/canon.json) · [Tracked legacy gaps](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/locale-parity-baseline.json)
@@ -92,9 +92,15 @@ All twelve public pages open on the six-minute Full and offer Short. For Kuntī 
 
 All fifteen pages open on the six-minute Full and offer Short. Each story has the same three parent-question topics and order across English, Tamil, and Hindi. The reader files carry the same questions and answers as their public pages. [Production verification](evidence/bhagavata-dhruva-to-prahlada-release-2026-12-18.json) · [Source notes](evidence/bhagavata-dhruva-to-prahlada-sources-2026-12-18.md)
 
-## Approved for the next release
+### Bharata to Naraka
 
-The Tamil and Hindi Full tellings for Bharata, Rantideva, Mārkaṇḍeya, Pṛthu, and Naraka are approved at six minutes. The parent questions are aligned and Naraka’s source variants are documented. Counts will advance after live verification. [Release record](evidence/bhagavata-bharata-to-naraka-release-2026-12-18.json) · [Source notes](evidence/bhagavata-bharata-to-naraka-sources-2026-12-18.md)
+- [x] **Bharata and the Fawn** — [English](https://sandhyakatha.com/s/bharata-fawn/) · [Tamil](https://sandhyakatha.com/s/bharata-fawn/ta/) · [Hindi](https://sandhyakatha.com/s/bharata-fawn/hi/)
+- [x] **Rantideva Gives Away the Water** — [English](https://sandhyakatha.com/s/rantideva-water/) · [Tamil](https://sandhyakatha.com/s/rantideva-water/ta/) · [Hindi](https://sandhyakatha.com/s/rantideva-water/hi/)
+- [x] **The Child on the Banyan Leaf** — [English](https://sandhyakatha.com/s/markandeya-leaf/) · [Tamil](https://sandhyakatha.com/s/markandeya-leaf/ta/) · [Hindi](https://sandhyakatha.com/s/markandeya-leaf/hi/)
+- [x] **What the Earth Agreed To** — [English](https://sandhyakatha.com/s/prithu-earth-cow/) · [Tamil](https://sandhyakatha.com/s/prithu-earth-cow/ta/) · [Hindi](https://sandhyakatha.com/s/prithu-earth-cow/hi/)
+- [x] **The Morning After Naraka** — [English](https://sandhyakatha.com/s/narakasura/) · [Tamil](https://sandhyakatha.com/s/narakasura/ta/) · [Hindi](https://sandhyakatha.com/s/narakasura/hi/)
+
+All fifteen pages open on the six-minute Full and offer Short. Parent questions match by topic and order across English, Tamil, and Hindi. Naraka’s source notes distinguish the Bhāgavata account, the additional enthronement verse, and the regional and festival traditions. [Production verification](evidence/bhagavata-bharata-to-naraka-release-2026-12-18.json) · [Source notes](evidence/bhagavata-bharata-to-naraka-sources-2026-12-18.md)
 
 ## Checklist for each story
 
@@ -117,11 +123,6 @@ Check off a story when the entire per-story checklist is done.
 
 ### Bhāgavata Purāṇa
 
-- [ ] **Bharata and the Fawn** — `bharata-fawn`
-- [ ] **Rantideva Gives Away the Water** — `rantideva-water`
-- [ ] **The Child on the Banyan Leaf** — `markandeya-leaf`
-- [ ] **What the Earth Agreed To** — `prithu-earth-cow`
-- [ ] **The Morning After Naraka** — `narakasura`
 - [ ] **Three Steps of Land** — `vamana-three-steps`
 - [ ] **Ambarīṣa Waits for His Guest** — `ambarisha-waits`
 - [ ] **The Test at Vaikuṇṭha** — `bhrigu-vishnu`
@@ -175,9 +176,9 @@ Check off a story when the entire per-story checklist is done.
 
 - [x] Record the Full-first rollout order.
 - [x] Save the first six native Full approvals, with durations attached where reported.
-- [ ] Bring all 29 outstanding stories through the per-story checklist.
+- [ ] Bring all 24 outstanding stories through the per-story checklist.
 - [x] Bring Guha’s English Full to six minutes.
-- [ ] Resolve the 20 parent-question count differences flagged by the rollout audit.
+- [ ] Resolve the 14 parent-question count differences flagged by the rollout audit.
 - [ ] Pass `node scripts/locale-parity-gates.mjs --full-catalog` on the release checkout.
 - [ ] Verify all public story links and the parent-gated reader paths in English, Tamil, and Hindi.
 - [ ] Remove Short from the website and its reading controls after the catalog passes.
