@@ -4326,5 +4326,32 @@
     "kind": "person",
     "gloss": "Abhimanyu’s charioteer, who warns him before driving into Droṇa’s formation.",
     "aliases": []
+  },
+  "svayaṃvara": {
+    "id": "svayamvara",
+    "native": {
+      "deva": "स्वयंवर",
+      "taml": "சுயம்வரம்"
+    },
+    "say": "svuh-yum-VUH-ruh",
+    "kind": "term",
+    "gloss": "An assembly at which a woman chooses her spouse. Damayantī marks her choice by garlanding Nala.",
+    "aliases": [
+      "svayamvara",
+      "swayamvara"
+    ]
+  },
+  "Varuṇa": {
+    "id": "varuna",
+    "native": {
+      "deva": "वरुण",
+      "taml": "வருணன்"
+    },
+    "say": "VUH-roo-nuh",
+    "kind": "deity",
+    "gloss": "The deity of the waters, one of the four gods who come to Damayantī’s svayaṃvara.",
+    "aliases": [
+      "Varuna"
+    ]
   }
 }

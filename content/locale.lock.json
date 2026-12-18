@@ -89,7 +89,7 @@
     "hi-IN/damayanti-choice": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "b321a07e6d623214"
+      "hash": "b0533cb6259bbe32"
     },
     "hi-IN/devi-messenger": {
       "sourceVersion": 1,
@@ -209,7 +209,7 @@
     "hi-IN/krishna-embassy": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "a6076030b9c0fabd"
+      "hash": "baf54fc891d31343"
     },
     "hi-IN/kubera-feast": {
       "sourceVersion": 2,
@@ -224,7 +224,7 @@
     "hi-IN/kunti-and-karna": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "e2d893f94760e93e"
+      "hash": "771061812c044a89"
     },
     "hi-IN/lakshmi-leaves-indra": {
       "sourceVersion": 2,
@@ -364,7 +364,7 @@
     "hi-IN/savitri-yama": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "bb7d7eb6794283ec"
+      "hash": "d276e7d27584d85e"
     },
     "hi-IN/shabari-berries": {
       "sourceVersion": 3,
@@ -479,7 +479,7 @@
     "hi-IN/yudhishthira-dog": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "d80da39bc07ca07b"
+      "hash": "692bc735f6913d7f"
     },
     "ta-IN/abhimanyu-spiral": {
       "sourceVersion": 2,
@@ -569,7 +569,7 @@
     "ta-IN/damayanti-choice": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "805e7b4f5c01bb34"
+      "hash": "423432773e85fc5c"
     },
     "ta-IN/devi-messenger": {
       "sourceVersion": 1,
@@ -689,7 +689,7 @@
     "ta-IN/krishna-embassy": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "415f3534232427c0"
+      "hash": "6ead286f4f22b53d"
     },
     "ta-IN/kubera-feast": {
       "sourceVersion": 2,
@@ -704,7 +704,7 @@
     "ta-IN/kunti-and-karna": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "1ebaa2f542e042f4"
+      "hash": "cccd63e16c7b4994"
     },
     "ta-IN/lakshmi-leaves-indra": {
       "sourceVersion": 2,
@@ -844,7 +844,7 @@
     "ta-IN/savitri-yama": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "e20e8c3053ec6bba"
+      "hash": "48629b2282b96285"
     },
     "ta-IN/shabari-berries": {
       "sourceVersion": 3,
@@ -959,7 +959,7 @@
     "ta-IN/yudhishthira-dog": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "7c85d9ec0d3e5873"
+      "hash": "99cf332ecc1708b4"
     }
   }
 }

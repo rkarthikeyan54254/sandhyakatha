@@ -72,6 +72,10 @@ All twelve pages open on the six-minute Full. The existing Shorts remain selecta
 
 All twelve pages open on the six-minute Full and offer Short. The Tamil and Hindi reader data serve both tellings. Nakula goes first, followed by Sahadeva, in Full and Short in all three languages. [Production verification](evidence/mahabharata-lake-to-spiral-release-2026-12-18.json) · [Source notes](evidence/mahabharata-lake-to-spiral-sources-2026-12-18.md)
 
+## Approved for the next release
+
+The Tamil and Hindi Full tellings for Kṛṣṇa’s peace mission, Yudhiṣṭhira and the dog, Kuntī and Karṇa, Sāvitrī, and Damayantī are approved at six minutes. Short is retained. The counts above will advance after live verification. [Release record](evidence/mahabharata-embassy-to-svayamvara-release-2026-12-18.json) · [Source notes](evidence/mahabharata-embassy-to-svayamvara-sources-2026-12-18.md)
+
 ## Checklist for each story
 
 - [ ] Confirm the canonical claims and the English Full. Preserve approved tellings that already meet the requirements.

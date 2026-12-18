@@ -49,7 +49,17 @@ const retainedNativeShorts = new Map([
  ['ta-IN/karna-armour/v1','e30e42ab6658b2e0d76fde312c0d234c7da327133c441700b15a5fd6627ce15f'],
  // The lake Shorts carry the prior timings after the Nakula/Sahadeva name correction.
  ['hi-IN/yaksha-lake/v3','4c65f1713dae5520ddf102289555e4356e02b26bc26d96b2b9c8c7bdefaceff6'],
- ['ta-IN/yaksha-lake/v3','e136b8ee928159ca4246d3f53b429c36dd31cdde783008533251e22fbaf58e3f']
+ ['ta-IN/yaksha-lake/v3','e136b8ee928159ca4246d3f53b429c36dd31cdde783008533251e22fbaf58e3f'],
+ ['hi-IN/damayanti-choice/v2','19ba3b3b8c210d4a3d7a22ebc4b2fdc37dfc66d09be62fd4272a53562dd5f16b'],
+ ['hi-IN/krishna-embassy/v2','3821713235e38a19930fc8f0a8e2597f4040311f73ca7b59ff5bab8cdff3e602'],
+ ['hi-IN/kunti-and-karna/v1','6aaf145d31786a9263ba6220379472eb3e146d2d464b446bc7e5b46d4ac68d18'],
+ ['hi-IN/savitri-yama/v2','9b9ed68de7c7879d046f20e2752e5dcce46c80e28ada3a21f0e4cb60e0b6c41a'],
+ ['hi-IN/yudhishthira-dog/v1','67062f5823a071b002ac14e7b61a7d530c8edb5475a0541241d9b64c773c6feb'],
+ ['ta-IN/damayanti-choice/v2','e340a365ae9be56278309a8862bb6c429d57f1cbafad2ec9e239b862be657e1f'],
+ ['ta-IN/krishna-embassy/v2','619ecdc9481dfda975dbd182dd79029d24a72a5762125abfcaac468b1bf402d0'],
+ ['ta-IN/kunti-and-karna/v1','42eda51a230acdbe3ffd3169f9d8774c49ada4163b928f5ac141b9e55cdf4789'],
+ ['ta-IN/savitri-yama/v2','f31704c091e9035ffda4c76239ee90589c293d540ef4769216a74013845eaac1'],
+ ['ta-IN/yudhishthira-dog/v1','5afa19ea3563e51147e4a4252e94f7cf92c19c6620922f53bd6f62f25968864e']
 ]);
 
 export function isRetainedNativeShort(source,doc){

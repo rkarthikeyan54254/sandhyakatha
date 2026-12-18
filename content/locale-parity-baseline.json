@@ -144,26 +144,6 @@
       ]
     },
     {
-      "key": "hi-IN/damayanti-choice",
-      "sourceDigest": "f5a53270c7f92d79ae376b4cb1591d8fdee37b9ab1646d89f4192610a5721e86",
-      "editionDigest": "d1b50cb5eba0e627839106828057b7348edea53dc738186dac31fba3c0ff261b",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/damayanti-choice",
-      "sourceDigest": "f5a53270c7f92d79ae376b4cb1591d8fdee37b9ab1646d89f4192610a5721e86",
-      "editionDigest": "9698e4554e3b01b41544dd060918f9122623c9577e5767dcc0fe77ab16048952",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
       "key": "ta-IN/devi-messenger",
       "sourceDigest": "591e5044650b872d6800a4e81b30da0e9a8bf1148f6a9b3c57f2e4ee22025552",
       "editionDigest": "71a6fe15694ed990b3d0075ef7dd343e1752bf27132f68197d5e4ca9296fa9bc",
@@ -394,26 +374,6 @@
       ]
     },
     {
-      "key": "hi-IN/krishna-embassy",
-      "sourceDigest": "4a177711dbffb9f8e90ba5cf29e39cbd128f01391ca5342bde90630e98cbe32d",
-      "editionDigest": "5c5bc3dec3a268c1f663047cdb5de0c03a30c6e10c08401f9dd107bcf92bf0bb",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/krishna-embassy",
-      "sourceDigest": "4a177711dbffb9f8e90ba5cf29e39cbd128f01391ca5342bde90630e98cbe32d",
-      "editionDigest": "9c73e984b83f58c117f94cc3efe1247187c447eab080c596575b988932767da9",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
       "key": "hi-IN/kubera-feast",
       "sourceDigest": "5298eda4f288e492a8ac7bb0a0280a88ea9a02fdd8ebd969faa41214e5b00273",
       "editionDigest": "62450bb3e9653c6e400246d4d9d07372dfe710ce0d0c4787429f8cb6487bb982",
@@ -427,26 +387,6 @@
       "key": "ta-IN/kubera-feast",
       "sourceDigest": "5298eda4f288e492a8ac7bb0a0280a88ea9a02fdd8ebd969faa41214e5b00273",
       "editionDigest": "b93b7a3fcd3115296d5c369d866a94292ee95e4ad96714b9c4ba941f13e6c240",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "hi-IN/kunti-and-karna",
-      "sourceDigest": "becd6c8ad886d007cd7d768eaeab0612e424c663a48d096987811ef7943d09ec",
-      "editionDigest": "853fad81f3c1fd83bff88d7304f58d29019cc1c2b567495b586f3a860fde4498",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/kunti-and-karna",
-      "sourceDigest": "becd6c8ad886d007cd7d768eaeab0612e424c663a48d096987811ef7943d09ec",
-      "editionDigest": "ffc25143ef44fe80cd15410e9d766ea829b39152345c74956aca42942c2ca541",
       "errors": [
         "rendition keys short must match canonical full,short",
         "nativeReadAloud keys short must match canonical full,short",
@@ -722,28 +662,6 @@
       ]
     },
     {
-      "key": "hi-IN/savitri-yama",
-      "sourceDigest": "1328be87a2984210d978011f7ad59d3679e006817cb69372fafd54687e5f4c15",
-      "editionDigest": "b648f7f9b67fc15029bebe0fda5270700a1f5ade073f1b9411c8e77fd8c98cc6",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
-      "key": "ta-IN/savitri-yama",
-      "sourceDigest": "1328be87a2984210d978011f7ad59d3679e006817cb69372fafd54687e5f4c15",
-      "editionDigest": "adb5cff226a9ae328ecc08a78d5129e737ed0a6f20de6a0a318ea3a0b4f6d47a",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
       "key": "hi-IN/shakambhari",
       "sourceDigest": "65e86fcd1964e876987127929ec7b2dd8abc36abdad0399d8b72d5988c10b803",
       "editionDigest": "09d5119dc8da6886090eeefbb3c99f9489b21930c61afe33492edd3e15c3781e",
@@ -859,26 +777,6 @@
       "key": "ta-IN/vamana-three-steps",
       "sourceDigest": "8a03587b4a8ecd4947fbe575c9ddb2f30787d219c66161a46092730ea9e8e736",
       "editionDigest": "d2647be3be11e584991baf82938d5755a537b8224b043bd37e1fdaede02d6129",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "hi-IN/yudhishthira-dog",
-      "sourceDigest": "4e69e0794d229d8dd6ab0e521e8daceac329cadd115f726651ede494728e7e13",
-      "editionDigest": "ca666739d96cbad55264245db2430a8ede8e3cf8db86284bb984e9182aee263f",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/yudhishthira-dog",
-      "sourceDigest": "4e69e0794d229d8dd6ab0e521e8daceac329cadd115f726651ede494728e7e13",
-      "editionDigest": "87cda7922cafa3e2f8641cbdd8939545be9fc7d9e7e4311c555ca8a8c477a818",
       "errors": [
         "rendition keys short must match canonical full,short",
         "nativeReadAloud keys short must match canonical full,short",

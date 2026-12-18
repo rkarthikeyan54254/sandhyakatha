@@ -1,0 +1,281 @@
+{
+  "status": "approved-preparing-release",
+  "reviewer": "rama",
+  "reviewedOn": "2026-12-18",
+  "userStatement": "All five reviewed and approved. Tamil and Hindi Full are six minutes.",
+  "reviewPacketSha256": "3a76b1be8d02fb5493614dc62ba92f5035281eaf4f8b2256f275812b8d37560a",
+  "reviewedSourceNotesSha256": "ebd8a9aca938690f20fe6263b5d27e56088e4331952013ace75e00636ce7605c",
+  "baselineCommit": "9da85f3ba649b19f4a78607297becb4c3c896a0f",
+  "sourceNotes": "studio/locale-parity/evidence/mahabharata-embassy-to-svayamvara-sources-2026-12-18.md",
+  "fullTimingPrecision": "Reported in whole minutes for Tamil and Hindi.",
+  "englishNarrationPreserved": true,
+  "parentQuestionUpdate": {
+    "storyId": "savitri-yama",
+    "description": "Moved the explanation of her decision to the parent note in the approved native drafts."
+  },
+  "nativeShorts": "The existing Short text, timing, and review records are retained. The ten exact Short seals cover the existing time-label differences.",
+  "canonical": [
+    {
+      "storyId": "krishna-embassy",
+      "version": 2,
+      "sourcePin": "ac89c1f4be6af94abded213928db2597bf6d410c",
+      "parentGated": false,
+      "shortSha256": "d925657cd9ee59a648aa651b6e0ff68bbc13ac49e1da7f6b21a71474a09f5f77",
+      "fullSha256": "9ab14c60f993faf6c759f16c3cecdf90abf6e6ea5d459b17bd7a02415330b9a3",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "yudhishthira-dog",
+      "version": 1,
+      "sourcePin": "213bf103605699656804cf6d256c6860940e67d0",
+      "parentGated": false,
+      "shortSha256": "6d85106283925d1a29bb490dd96b699dd945f006d864ec7126d8f346ad623ffe",
+      "fullSha256": "23160185892145a2d64e49c4da96fe20dd5ed77734ed63f65d988f8b5afefe2e",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "kunti-and-karna",
+      "version": 1,
+      "sourcePin": "3168ded76e0c1bc50f2d662c6d64a156137563cf",
+      "parentGated": true,
+      "shortSha256": "b0cc2f5154124b988fd2d5e0142dd0b8fb1c81b81edad441b6f822d83334e98e",
+      "fullSha256": "392db5249e626bc7ed67a9593475e42296f11c0e67a9372833990cbe90be5ac7",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "savitri-yama",
+      "version": 2,
+      "sourcePin": "cef415debdceb242205c446a00602c78d1a4e414",
+      "parentGated": false,
+      "shortSha256": "aac6c558762cbb22186991f5d95906b2f19bae05aa50d63811b0959a786f4ba3",
+      "fullSha256": "f7dfcaa2101f013011c21f50ebb4f3e3b63203c31960ece024078ceac7ca806e",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "damayanti-choice",
+      "version": 2,
+      "sourcePin": "c33757efe51ff16da19292b271c26df67c9ce221",
+      "parentGated": false,
+      "shortSha256": "86d65c4b7aaed176424d779b6856cb5c9a5041d3062e53854a2da1f50ea79745",
+      "fullSha256": "731b8f77bfdbc0d93b202a5af5d2fa6fb7328265149dc09bd0455c7358565030",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    }
+  ],
+  "editions": [
+    {
+      "storyId": "krishna-embassy",
+      "locale": "ta-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "ac89c1f4be6af94abded213928db2597bf6d410c",
+      "parentGated": false,
+      "reviewedSha256": "a643c9a9739fc1c762f21690629b79b298c81147045eb4ef06f9b341df51a5af",
+      "lockedEditionHash": "6ead286f4f22b53d",
+      "shortSha256": "6e6f5817abe519727d40a80ac1bb7cb70c718579ca6a6806497c7480e8ea26a8",
+      "fullSha256": "9e1c9cd93d3bc829fdd7c139baeafdb548a617b7f0bd40adda76cee1d6323529",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "krishna-embassy",
+      "locale": "hi-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "ac89c1f4be6af94abded213928db2597bf6d410c",
+      "parentGated": false,
+      "reviewedSha256": "bf007cf8e3c5e274e79ae68a60bc00b7d9e82221ce45f3fbb19d2fdeb896b073",
+      "lockedEditionHash": "baf54fc891d31343",
+      "shortSha256": "eb9036a767e8322e8810cc5953696dcaf590cad543c19f3ce405f5b9c7cfc47a",
+      "fullSha256": "bbcde55c040bce301bf11d920d5760bc7acbe84e3820fb588f1c99ecc9e5f374",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "yudhishthira-dog",
+      "locale": "ta-IN",
+      "sourceVersion": 1,
+      "sourceBlobSha1": "213bf103605699656804cf6d256c6860940e67d0",
+      "parentGated": false,
+      "reviewedSha256": "7347604b851c37153b5100ece9154e37a2f8ca194512146e9c5cd0a5550c3a86",
+      "lockedEditionHash": "99cf332ecc1708b4",
+      "shortSha256": "43639803b5997bf87add64cbfda66c9577a9c186956857dbbafd7ffff0125b9f",
+      "fullSha256": "326356f0d5c74134f7e2b7b9041e4852c4f978a11a220bb0c012744ca8ddc5f7",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "yudhishthira-dog",
+      "locale": "hi-IN",
+      "sourceVersion": 1,
+      "sourceBlobSha1": "213bf103605699656804cf6d256c6860940e67d0",
+      "parentGated": false,
+      "reviewedSha256": "062933c7366d7ff5efacd6997d570dfbf8ab0b4edd5f0436588034e679812957",
+      "lockedEditionHash": "692bc735f6913d7f",
+      "shortSha256": "b081412d56c1207fa86f17b21d01dd10ff4f8855c6f89ded202cdfc8c431766b",
+      "fullSha256": "12c7c0b1ab7e4ec8cd095af29221327802160d7ff48cfda9fc45415b4d2d924f",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "kunti-and-karna",
+      "locale": "ta-IN",
+      "sourceVersion": 1,
+      "sourceBlobSha1": "3168ded76e0c1bc50f2d662c6d64a156137563cf",
+      "parentGated": true,
+      "reviewedSha256": "7cf0ef100a252e50195857a763877c3b84d1185588507ea28097f01f7121d2ec",
+      "lockedEditionHash": "cccd63e16c7b4994",
+      "shortSha256": "be5f5869e1c38835aea765fc948e21379e16daf25bc4d9f22010b46ae46bc2bc",
+      "fullSha256": "17fe0727d11f66fd7ac0ea6f57d9da5f0f9e4e6ce9f1a8835f768926be97878f",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "kunti-and-karna",
+      "locale": "hi-IN",
+      "sourceVersion": 1,
+      "sourceBlobSha1": "3168ded76e0c1bc50f2d662c6d64a156137563cf",
+      "parentGated": true,
+      "reviewedSha256": "932df63cdd4b012e17332905a8ff92d9dc1a6483f1d050721aca5ac641bb159a",
+      "lockedEditionHash": "771061812c044a89",
+      "shortSha256": "ab86a71880f3d854169f7c2a2e63535e30ade36bfe0bbd68f0f4a22065b9df29",
+      "fullSha256": "4b63af295985a3011c524639680170375dbfc962ec1e6e0d2295f5ef293792e0",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "savitri-yama",
+      "locale": "ta-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "cef415debdceb242205c446a00602c78d1a4e414",
+      "parentGated": false,
+      "reviewedSha256": "7701b8fbc39585a8e6cce41f870c10cc6f05e8ede246cf5c25a4833141e3ea9e",
+      "lockedEditionHash": "48629b2282b96285",
+      "shortSha256": "0ebc18a9a42bbb0bb2f58347b21cbbe95e76011f46b7fe8074757d0d81fa53e3",
+      "fullSha256": "c5888335e6b6131179c37ae12084d8b97d88344bf1301d9e69cd87f9738afba7",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "savitri-yama",
+      "locale": "hi-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "cef415debdceb242205c446a00602c78d1a4e414",
+      "parentGated": false,
+      "reviewedSha256": "37e8af9204373db174fe21d16ffa2ccb1c458f1b344e0292ebe63f659301fd81",
+      "lockedEditionHash": "d276e7d27584d85e",
+      "shortSha256": "cebb6e2f97f0b5946b07527cc4fd34515c8aa8ba631a5c49806842716dc5adb8",
+      "fullSha256": "daeb56a330cb1b7f96636da71e9f208c68aed3ccfd332d5b74af0d423fdc00b1",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "damayanti-choice",
+      "locale": "ta-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "c33757efe51ff16da19292b271c26df67c9ce221",
+      "parentGated": false,
+      "reviewedSha256": "5dabb8226ac0ea6b7b71b633739a475f120a51f457e4a12350e24cf671c8bc25",
+      "lockedEditionHash": "423432773e85fc5c",
+      "shortSha256": "bec7ef61beb2ac21de4e9f5272d2c447bb7a8c91145f7e0fc81b032acf66bb87",
+      "fullSha256": "208e07a4f35ec22afcdd576911871992f6ce3418dbfbe9b2832c4f5247a5c10e",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "damayanti-choice",
+      "locale": "hi-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "c33757efe51ff16da19292b271c26df67c9ce221",
+      "parentGated": false,
+      "reviewedSha256": "2c16c4d470276abece806bcad93dbfd99abef77907fbf1803dce8e58344cdec0",
+      "lockedEditionHash": "b0533cb6259bbe32",
+      "shortSha256": "5a8f36f71050bf22d7a1ba1b7260b279a73d4e252fdcbd90a8fa95cb79c70cf7",
+      "fullSha256": "3e30c43547fbab0bc89f2a108a1544ef8819ce1ce340e071a01091e680fa85c6",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    }
+  ]
+}
