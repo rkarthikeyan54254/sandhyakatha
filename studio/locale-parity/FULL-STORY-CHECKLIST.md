@@ -7,11 +7,11 @@ Finish the Full tellings in English, Tamil, and Hindi. Keep Short available duri
 | Measure | Count |
 | --- | ---: |
 | Published stories in the catalog | 96 |
-| Stories with both Tamil and Hindi Full available | 57 |
-| Stories still missing both Tamil and Hindi Full | 39 |
-| Missing Tamil Full editions | 39 |
-| Missing Hindi Full editions | 39 |
-| Native Full editions published in the latest four-story release | 8 |
+| Stories with both Tamil and Hindi Full available | 62 |
+| Stories still missing both Tamil and Hindi Full | 34 |
+| Missing Tamil Full editions | 34 |
+| Missing Hindi Full editions | 34 |
+| Native Full editions published in the latest five-story release | 10 |
 
 The counts reflect the published catalog and the verified releases through 18 December. [Catalog on main](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/canon.json) · [Tracked legacy gaps](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/locale-parity-baseline.json)
 
@@ -72,9 +72,15 @@ All twelve pages open on the six-minute Full. The existing Shorts remain selecta
 
 All twelve pages open on the six-minute Full and offer Short. The Tamil and Hindi reader data serve both tellings. Nakula goes first, followed by Sahadeva, in Full and Short in all three languages. [Production verification](evidence/mahabharata-lake-to-spiral-release-2026-12-18.json) · [Source notes](evidence/mahabharata-lake-to-spiral-sources-2026-12-18.md)
 
-## Approved for the next release
+### Kṛṣṇa’s peace mission to Damayantī’s choice
 
-The Tamil and Hindi Full tellings for Kṛṣṇa’s peace mission, Yudhiṣṭhira and the dog, Kuntī and Karṇa, Sāvitrī, and Damayantī are approved at six minutes. Short is retained. The counts above will advance after live verification. [Release record](evidence/mahabharata-embassy-to-svayamvara-release-2026-12-18.json) · [Source notes](evidence/mahabharata-embassy-to-svayamvara-sources-2026-12-18.md)
+- [x] **The Last Errand Before the War** — [English](https://sandhyakatha.com/s/krishna-embassy/) · [Tamil](https://sandhyakatha.com/s/krishna-embassy/ta/) · [Hindi](https://sandhyakatha.com/s/krishna-embassy/hi/)
+- [x] **He Would Not Go In Without the Dog** — [English](https://sandhyakatha.com/s/yudhishthira-dog/) · [Tamil](https://sandhyakatha.com/s/yudhishthira-dog/ta/) · [Hindi](https://sandhyakatha.com/s/yudhishthira-dog/hi/)
+- [x] **What Kuntī Came to the River to Say** · Parent-gated — [English](https://sandhyakatha.com/read/kunti-and-karna/) · [Tamil](https://sandhyakatha.com/read/kunti-and-karna/ta/) · [Hindi](https://sandhyakatha.com/read/kunti-and-karna/hi/)
+- [x] **Sāvitrī Follows Yama** — [English](https://sandhyakatha.com/s/savitri-yama/) · [Tamil](https://sandhyakatha.com/s/savitri-yama/ta/) · [Hindi](https://sandhyakatha.com/s/savitri-yama/hi/)
+- [x] **Damayantī Chooses Nala** — [English](https://sandhyakatha.com/s/damayanti-choice/) · [Tamil](https://sandhyakatha.com/s/damayanti-choice/ta/) · [Hindi](https://sandhyakatha.com/s/damayanti-choice/hi/)
+
+All twelve public pages open on the six-minute Full and offer Short. For Kuntī and Karṇa, the 14+ parent note comes first in all three languages. After consent, Full opens and Short is selectable. [Production verification](evidence/mahabharata-embassy-to-svayamvara-release-2026-12-18.json) · [Source notes](evidence/mahabharata-embassy-to-svayamvara-sources-2026-12-18.md)
 
 ## Checklist for each story
 
@@ -94,11 +100,6 @@ Check off a story when the entire per-story checklist is done.
 
 ### Mahābhārata
 
-- [ ] **The Last Errand Before the War** — `krishna-embassy`
-- [ ] **He Would Not Go In Without the Dog** — `yudhishthira-dog`
-- [ ] **What Kuntī Came to the River to Say** — `kunti-and-karna` · Parent-gated
-- [ ] **Sāvitrī Follows Yama** — `savitri-yama`
-- [ ] **Damayantī Chooses Nala** — `damayanti-choice`
 
 ### Bhāgavata Purāṇa
 
@@ -165,9 +166,9 @@ Check off a story when the entire per-story checklist is done.
 
 - [x] Record the Full-first rollout order.
 - [x] Save the first six native Full approvals, with durations attached where reported.
-- [ ] Bring all 39 outstanding stories through the per-story checklist.
+- [ ] Bring all 34 outstanding stories through the per-story checklist.
 - [x] Bring Guha’s English Full to six minutes.
-- [ ] Resolve the 32 parent-question count differences flagged by the rollout audit.
+- [ ] Resolve the 30 parent-question count differences flagged by the rollout audit.
 - [ ] Pass `node scripts/locale-parity-gates.mjs --full-catalog` on the release checkout.
 - [ ] Verify all public story links and the parent-gated reader paths in English, Tamil, and Hindi.
 - [ ] Remove Short from the website and its reading controls after the catalog passes.

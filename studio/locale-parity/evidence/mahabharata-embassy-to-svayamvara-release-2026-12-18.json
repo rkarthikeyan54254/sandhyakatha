@@ -1,5 +1,5 @@
 {
-  "status": "approved-preparing-release",
+  "status": "live-verified",
   "reviewer": "rama",
   "reviewedOn": "2026-12-18",
   "userStatement": "All five reviewed and approved. Tamil and Hindi Full are six minutes.",
@@ -277,5 +277,201 @@
       },
       "fullTimingReportedOn": "2026-12-18"
     }
-  ]
+  ],
+  "verifiedAt": "2026-12-18T08:43:05+05:30",
+  "releaseCommit": "97243ca483fbe1533c5c12c2e84444ffe686142a",
+  "localChecks": {
+    "build": "passed",
+    "strictContentValidation": "passed",
+    "strictLocaleValidation": "passed without warnings",
+    "testsPassed": 227,
+    "designParity": "passed",
+    "generatedPagesVerified": 15,
+    "gatedReaderConsentAndRenditionChecks": 3,
+    "fullCatalogAudit": {
+      "newFindings": 0,
+      "releaseStoriesWithFindings": 0,
+      "outstandingStories": 34,
+      "missingNativeFullEditions": 68,
+      "followUpCountDifferences": 30
+    }
+  },
+  "production": {
+    "publicStoryPagesVerified": 12,
+    "gatedReaderLinksVerified": 3,
+    "gatedConsentAndRenditionsVerifiedAgainstProductionData": 3,
+    "nativeReaderDocumentsVerified": 10,
+    "origin": "https://sandhyakatha.com",
+    "commit": "97243ca483fbe1533c5c12c2e84444ffe686142a",
+    "pages": [
+      {
+        "route": "/s/krishna-embassy/",
+        "version": 2,
+        "fullMinutes": 6,
+        "shortMinutes": 3,
+        "fullSha256": "9ab14c60f993faf6c759f16c3cecdf90abf6e6ea5d459b17bd7a02415330b9a3",
+        "shortSha256": "d925657cd9ee59a648aa651b6e0ff68bbc13ac49e1da7f6b21a71474a09f5f77",
+        "parentGated": false,
+        "fullOpen": true,
+        "shortSelectable": true
+      },
+      {
+        "route": "/s/krishna-embassy/ta/",
+        "version": 2,
+        "fullMinutes": 6,
+        "shortMinutes": 6,
+        "fullSha256": "9e1c9cd93d3bc829fdd7c139baeafdb548a617b7f0bd40adda76cee1d6323529",
+        "shortSha256": "6e6f5817abe519727d40a80ac1bb7cb70c718579ca6a6806497c7480e8ea26a8",
+        "parentGated": false,
+        "fullOpen": true,
+        "shortSelectable": true
+      },
+      {
+        "route": "/s/krishna-embassy/hi/",
+        "version": 2,
+        "fullMinutes": 6,
+        "shortMinutes": 6,
+        "fullSha256": "bbcde55c040bce301bf11d920d5760bc7acbe84e3820fb588f1c99ecc9e5f374",
+        "shortSha256": "eb9036a767e8322e8810cc5953696dcaf590cad543c19f3ce405f5b9c7cfc47a",
+        "parentGated": false,
+        "fullOpen": true,
+        "shortSelectable": true
+      },
+      {
+        "route": "/s/yudhishthira-dog/",
+        "version": 1,
+        "fullMinutes": 6,
+        "shortMinutes": 3,
+        "fullSha256": "23160185892145a2d64e49c4da96fe20dd5ed77734ed63f65d988f8b5afefe2e",
+        "shortSha256": "6d85106283925d1a29bb490dd96b699dd945f006d864ec7126d8f346ad623ffe",
+        "parentGated": false,
+        "fullOpen": true,
+        "shortSelectable": true
+      },
+      {
+        "route": "/s/yudhishthira-dog/ta/",
+        "version": 1,
+        "fullMinutes": 6,
+        "shortMinutes": 6,
+        "fullSha256": "326356f0d5c74134f7e2b7b9041e4852c4f978a11a220bb0c012744ca8ddc5f7",
+        "shortSha256": "43639803b5997bf87add64cbfda66c9577a9c186956857dbbafd7ffff0125b9f",
+        "parentGated": false,
+        "fullOpen": true,
+        "shortSelectable": true
+      },
+      {
+        "route": "/s/yudhishthira-dog/hi/",
+        "version": 1,
+        "fullMinutes": 6,
+        "shortMinutes": 6,
+        "fullSha256": "12c7c0b1ab7e4ec8cd095af29221327802160d7ff48cfda9fc45415b4d2d924f",
+        "shortSha256": "b081412d56c1207fa86f17b21d01dd10ff4f8855c6f89ded202cdfc8c431766b",
+        "parentGated": false,
+        "fullOpen": true,
+        "shortSelectable": true
+      },
+      {
+        "route": "/read/kunti-and-karna/",
+        "version": 1,
+        "fullMinutes": 6,
+        "shortMinutes": 3,
+        "fullSha256": "392db5249e626bc7ed67a9593475e42296f11c0e67a9372833990cbe90be5ac7",
+        "shortSha256": "b0cc2f5154124b988fd2d5e0142dd0b8fb1c81b81edad441b6f822d83334e98e",
+        "parentGated": true,
+        "careNoteOnlyBeforeConsent": true,
+        "bothReaderTellingsVerified": true,
+        "clientBundleSha256": "566ecef88122238850aca83fc49af7d50eda7a57a9fb1b4a17a7d52e0dacd834"
+      },
+      {
+        "route": "/read/kunti-and-karna/ta/",
+        "version": 1,
+        "fullMinutes": 6,
+        "shortMinutes": 6,
+        "fullSha256": "17fe0727d11f66fd7ac0ea6f57d9da5f0f9e4e6ce9f1a8835f768926be97878f",
+        "shortSha256": "be5f5869e1c38835aea765fc948e21379e16daf25bc4d9f22010b46ae46bc2bc",
+        "parentGated": true,
+        "careNoteOnlyBeforeConsent": true,
+        "bothReaderTellingsVerified": true,
+        "clientBundleSha256": "566ecef88122238850aca83fc49af7d50eda7a57a9fb1b4a17a7d52e0dacd834"
+      },
+      {
+        "route": "/read/kunti-and-karna/hi/",
+        "version": 1,
+        "fullMinutes": 6,
+        "shortMinutes": 6,
+        "fullSha256": "4b63af295985a3011c524639680170375dbfc962ec1e6e0d2295f5ef293792e0",
+        "shortSha256": "ab86a71880f3d854169f7c2a2e63535e30ade36bfe0bbd68f0f4a22065b9df29",
+        "parentGated": true,
+        "careNoteOnlyBeforeConsent": true,
+        "bothReaderTellingsVerified": true,
+        "clientBundleSha256": "566ecef88122238850aca83fc49af7d50eda7a57a9fb1b4a17a7d52e0dacd834"
+      },
+      {
+        "route": "/s/savitri-yama/",
+        "version": 2,
+        "fullMinutes": 6,
+        "shortMinutes": 3,
+        "fullSha256": "f7dfcaa2101f013011c21f50ebb4f3e3b63203c31960ece024078ceac7ca806e",
+        "shortSha256": "aac6c558762cbb22186991f5d95906b2f19bae05aa50d63811b0959a786f4ba3",
+        "parentGated": false,
+        "fullOpen": true,
+        "shortSelectable": true
+      },
+      {
+        "route": "/s/savitri-yama/ta/",
+        "version": 2,
+        "fullMinutes": 6,
+        "shortMinutes": 6,
+        "fullSha256": "c5888335e6b6131179c37ae12084d8b97d88344bf1301d9e69cd87f9738afba7",
+        "shortSha256": "0ebc18a9a42bbb0bb2f58347b21cbbe95e76011f46b7fe8074757d0d81fa53e3",
+        "parentGated": false,
+        "fullOpen": true,
+        "shortSelectable": true
+      },
+      {
+        "route": "/s/savitri-yama/hi/",
+        "version": 2,
+        "fullMinutes": 6,
+        "shortMinutes": 6,
+        "fullSha256": "daeb56a330cb1b7f96636da71e9f208c68aed3ccfd332d5b74af0d423fdc00b1",
+        "shortSha256": "cebb6e2f97f0b5946b07527cc4fd34515c8aa8ba631a5c49806842716dc5adb8",
+        "parentGated": false,
+        "fullOpen": true,
+        "shortSelectable": true
+      },
+      {
+        "route": "/s/damayanti-choice/",
+        "version": 2,
+        "fullMinutes": 6,
+        "shortMinutes": 3,
+        "fullSha256": "731b8f77bfdbc0d93b202a5af5d2fa6fb7328265149dc09bd0455c7358565030",
+        "shortSha256": "86d65c4b7aaed176424d779b6856cb5c9a5041d3062e53854a2da1f50ea79745",
+        "parentGated": false,
+        "fullOpen": true,
+        "shortSelectable": true
+      },
+      {
+        "route": "/s/damayanti-choice/ta/",
+        "version": 2,
+        "fullMinutes": 6,
+        "shortMinutes": 6,
+        "fullSha256": "208e07a4f35ec22afcdd576911871992f6ce3418dbfbe9b2832c4f5247a5c10e",
+        "shortSha256": "bec7ef61beb2ac21de4e9f5272d2c447bb7a8c91145f7e0fc81b032acf66bb87",
+        "parentGated": false,
+        "fullOpen": true,
+        "shortSelectable": true
+      },
+      {
+        "route": "/s/damayanti-choice/hi/",
+        "version": 2,
+        "fullMinutes": 6,
+        "shortMinutes": 6,
+        "fullSha256": "3e30c43547fbab0bc89f2a108a1544ef8819ce1ce340e071a01091e680fa85c6",
+        "shortSha256": "5a8f36f71050bf22d7a1ba1b7260b279a73d4e252fdcbd90a8fa95cb79c70cf7",
+        "parentGated": false,
+        "fullOpen": true,
+        "shortSelectable": true
+      }
+    ]
+  }
 }
