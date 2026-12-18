@@ -43,6 +43,10 @@ All twelve pages open on the six-minute Full telling with the three-minute Short
 
 All twelve pages open on the six-minute Full. The existing Shorts remain selectable. The native reader files serve both tellings. Śabarī’s parent notes distinguish the later tasted-berries tradition, and Guha’s English Full now displays six minutes. [Production verification](evidence/ramayana-four-release-2026-12-17.json) · [Source notes](evidence/ramayana-four-sources-2026-12-17.md)
 
+## Approved for the next release
+
+Jaṭāyu’s Last Flight, Śravaṇa and the Two Baskets, The Night They Lit the Whole Road, and The Empty Chair have approved six-minute Tamil and Hindi Full tellings. This release corrects the source notes for Śravaṇa’s baskets and Ayodhyā’s lamps and retains the existing Shorts. [Release record](evidence/ramayana-next-four-release-2026-12-18.json) · [Source notes](evidence/ramayana-next-four-sources-2026-12-18.md)
+
 ## Checklist for each story
 
 - [ ] Confirm the canonical claims and the English Full. Preserve approved tellings that already meet the requirements.

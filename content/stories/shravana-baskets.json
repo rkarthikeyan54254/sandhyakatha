@@ -2,20 +2,22 @@
   "id": "shravana-baskets",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-18",
   "title": "Śravaṇa and the Two Baskets",
   "tease": "A boy carries both his parents across the country on a pole. Then, at the river, an arrow finds him in the dark.",
   "source": {
     "corpus": "ramayana",
     "tradition": "sanskrit",
     "work": "Rāmāyaṇa",
-    "locus": "Ayodhyā Kāṇḍa, sargas 63–64 — Daśaratha's confession",
-    "stability": "stable",
-    "traditionNote": "Told by Daśaratha himself, near the end, as an explanation of why he is dying. That framing is in Vālmīki and we have kept it: the story is a confession, not an anecdote.",
+    "locus": "Ayodhyā Kāṇḍa, sargas 63–64 (common numbering), and the later Śravaṇa tradition",
+    "stability": "variant",
+    "traditionNote": "In Vālmīki, Daśaratha tells Kauśalyā how he mistakenly shot a young ascetic who was drawing water for his blind parents. The name Śravaṇa and the pilgrimage with two baskets come from later retellings. This story keeps the confession and includes the baskets from the later tradition.",
     "checkedAgainst": [
       "Vālmīki Rāmāyaṇa, Ayodhyā Kāṇḍa — Critical Edition, Baroda",
-      "Goldman trans., Princeton"
+      "Goldman trans., Princeton",
+      "Vālmīki Rāmāyaṇa, Ayodhyā Kāṇḍa 63–64, Southern recension, with the translation of K. M. K. Murthy and D. N. Rao",
+      "Later Śravaṇa Kumāra pilgrimage tradition, as documented in The Hindu Mythology, Daśaratha confesses the killing of Śravaṇa"
     ],
     "sourcing": [
       {
@@ -23,24 +25,24 @@
         "locus": "Vālmīki, Ayodhyā Kāṇḍa 63"
       },
       {
-        "claim": "Śravaṇa carries his blind parents in baskets slung from a pole",
-        "locus": "ibid."
+        "claim": "In the later retelling, the boy is called Śravaṇa and carries his blind parents on pilgrimage in two baskets slung from a pole",
+        "locus": "Later Śravaṇa Kumāra pilgrimage tradition"
       },
       {
         "claim": "At the river he fills a water pot; Daśaratha mistakes the sound for an elephant and shoots",
-        "locus": "ibid."
+        "locus": "Vālmīki, Ayodhyā Kāṇḍa 63"
       },
       {
         "claim": "The dying boy asks that water be taken to his parents and that they be told",
-        "locus": "ibid."
+        "locus": "Vālmīki, Ayodhyā Kāṇḍa 63"
       },
       {
         "claim": "Daśaratha carries the water and confesses to them",
         "locus": "Vālmīki, Ayodhyā Kāṇḍa 64"
       },
       {
-        "claim": "The father foretells that Daśaratha will die grieving for a son",
-        "locus": "ibid."
+        "claim": "The grieving father acknowledges that Daśaratha acted unknowingly and says he too will die in grief over separation from his son",
+        "locus": "Vālmīki, Ayodhyā Kāṇḍa 64"
       },
       {
         "claim": "Daśaratha tells this story himself, as he is dying after Rāma's exile",
@@ -48,7 +50,14 @@
       }
     ],
     "reviewedBy": "rama",
-    "reviewedOn": "2026-09-08"
+    "reviewedOn": "2026-12-18",
+    "variants": [
+      {
+        "differs": "The name of the boy and the pilgrimage with the baskets",
+        "tellings": "Vālmīki calls him the son of an ascetic and places his parents at the hermitage. Later tellings name him Śravaṇa and describe him carrying them on pilgrimage.",
+        "weTell": "Daśaratha’s confession with the name and baskets of the later pilgrimage tradition."
+      }
+    ]
   },
   "audience": {
     "minAge": 8,
@@ -291,7 +300,7 @@
       },
       {
         "q": "Why didn't they forgive him?",
-        "a": "In a way they did. Listen again to what the father actually says — _I am not inventing that to punish you._ He is describing what grief does, not casting a spell. Some retellings make him much angrier. Vālmīki's version reads more like a man too tired to be cruel."
+        "a": "The father understands that Daśaratha acted unknowingly. He is grieving, and he says that Daśaratha will someday die of that same grief over his own son. Vālmīki calls this a curse. The retelling gives the father’s words the weight of his loss."
       },
       {
         "q": "Is this why Rāma had to go to the forest?",

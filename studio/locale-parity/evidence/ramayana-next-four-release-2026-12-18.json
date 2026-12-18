@@ -1,0 +1,217 @@
+{
+  "status": "approved-preparing-release",
+  "reviewer": "rama",
+  "reviewedOn": "2026-12-18",
+  "userStatement": "All four reviewed and approved. Tamil and Hindi Full are six minutes.",
+  "reviewPacketSha256": "670be048899e5f742542327cb4c657324fef55d4ad6278c5e5730fa9c6a3f64d",
+  "reviewedSourceNotesSha256": "47459e2416569a9fea4d1e98eef79b8f738e0a389a514d0bd8d5f4a6aa78e0d9",
+  "baselineCommit": "60a58f3096a74d5f18d30a90dd6a70ce22897b3d",
+  "sourceNotes": "studio/locale-parity/evidence/ramayana-next-four-sources-2026-12-18.md",
+  "fullTimingPrecision": "Reported in whole minutes for Tamil and Hindi.",
+  "englishNarrationPreserved": true,
+  "nativeShorts": "Existing approved text, names and duration records retained. Eight exact Short seals cover the time-label differences.",
+  "canonical": [
+    {
+      "storyId": "jatayu-last-flight",
+      "version": 1,
+      "oldPin": "2e1d0136b8743a2585e2dccf9b9d69951181e287",
+      "newPin": "2e1d0136b8743a2585e2dccf9b9d69951181e287",
+      "shortSha256": "a5a61b541368978f2f29f8f2632227c4dc59e0d99750bc78588fcc7e21fb44b3",
+      "fullSha256": "89159b6bed3ba5015b8795d72cfe99d7730172e118830d769a3ac767dfaa8c7f",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "shravana-baskets",
+      "version": 3,
+      "oldPin": "ff7d726c4aad1b11c363ba78cf561006d1b793ae",
+      "newPin": "a5d0afa3d0a25f578092d17f7a9e02e297d42cbe",
+      "shortSha256": "729e047d0c0ebbe9a799bd3ffbda133b1a856661a0700e827acd56adc7239e27",
+      "fullSha256": "36468202ffeca199b683c332565ea10984c736ec4057af4ed11105457955a4c9",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "rama-returns",
+      "version": 2,
+      "oldPin": "b480379944c585cb5a2799970b8f779938ee639c",
+      "newPin": "748a730e143fc6350384ab9d673d99c88c8eed33",
+      "shortSha256": "a9704ff985460d919639daef5d209f7a532d280ad2825b46c27dcf4f1a4c0ecc",
+      "fullSha256": "87cd8599b9f4820c642c3a660c7fba7573b56314a9534584405a652337282496",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "bharata-sandals",
+      "version": 2,
+      "oldPin": "25aef1c6efa7dddf9f1328f8b3540eef9f47cdf9",
+      "newPin": "25aef1c6efa7dddf9f1328f8b3540eef9f47cdf9",
+      "shortSha256": "5090ecbb25bd2acb2d889d3dd3a8511ffef392144ef5679ede832986b6e63da6",
+      "fullSha256": "bf1664e9b3e88d8df80197a42445b55185402fa1252f0b209f1dd66420173f5a",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    }
+  ],
+  "editions": [
+    {
+      "storyId": "jatayu-last-flight",
+      "locale": "ta-IN",
+      "sourceVersion": 1,
+      "sourceBlobSha1": "2e1d0136b8743a2585e2dccf9b9d69951181e287",
+      "reviewedSha256": "fff28898bc97543e7d8c778ccf153d4d5c7e9cdedf2b5c61b092eefaa49bbf67",
+      "lockedEditionHash": "08b611db67429f5d",
+      "shortSha256": "541228d754b73a1d103cba9e429da31eb8d05d5b10fcc20de39fa6eb1696655b",
+      "fullSha256": "6e912ad8d75cf192f8284dd5c97d64fc32771647ee812b2d2161b894f30ba5b7",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-20"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "jatayu-last-flight",
+      "locale": "hi-IN",
+      "sourceVersion": 1,
+      "sourceBlobSha1": "2e1d0136b8743a2585e2dccf9b9d69951181e287",
+      "reviewedSha256": "a62f310c5630dd48e2b9687d7cd83b8bac9a4f72768863e86b4e8ad707bf226e",
+      "lockedEditionHash": "7454f754da733918",
+      "shortSha256": "65d8e43692aad2856fcff26489c7c17978974c1d35782977c7867ae3a27bf2ac",
+      "fullSha256": "cfe4e6264e5793007db7cf71459689c5f7608deadeb6db3e1019aa5a294c0351",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-20"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "shravana-baskets",
+      "locale": "ta-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "a5d0afa3d0a25f578092d17f7a9e02e297d42cbe",
+      "reviewedSha256": "7ffcc47d9c7c0150cbd287d8497af9a82b54e524069e6b885168a84a65d9e53a",
+      "lockedEditionHash": "c6be3ea1c0c83165",
+      "shortSha256": "1c6f948dc45ebccf448cd15aabb68baa45baa14c19c9e271b7a9096f16c720b5",
+      "fullSha256": "76ed05503a0d2a3165031d301a47fe46b6511f1ec3e19e0e8b916e2730765861",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "shravana-baskets",
+      "locale": "hi-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "a5d0afa3d0a25f578092d17f7a9e02e297d42cbe",
+      "reviewedSha256": "7285df3d1e30c810ebf7eebdc2deb08693a50aa643495db51030afed3fe78cc7",
+      "lockedEditionHash": "d5345bb41370eaa3",
+      "shortSha256": "f241461f98ec2f25e08a891b922fa08a2f839a21ac9cb71214f75db6b94f9189",
+      "fullSha256": "1e8f0740694a22a95a2cafa9216da0086c19723db77d2425a4b93ff5c9ddaf74",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "rama-returns",
+      "locale": "ta-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "748a730e143fc6350384ab9d673d99c88c8eed33",
+      "reviewedSha256": "4b5304e6ca5917b02d83208a5834f96d77c88d7115b4a5d097208a7c10ae5a57",
+      "lockedEditionHash": "262a99876d4a9cfb",
+      "shortSha256": "6959353a18dcca6a24583d03fc1690a568aca2c3900284ddbedb09ef333068d4",
+      "fullSha256": "6c1109a61c778e73cfb9ca94e3e79ea8a1c815ac7074a89b3dd7fde8985e8d05",
+      "shortSeconds": 260,
+      "fullSeconds": 360,
+      "shortMinutes": 4,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-18"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "rama-returns",
+      "locale": "hi-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "748a730e143fc6350384ab9d673d99c88c8eed33",
+      "reviewedSha256": "3a2df2ee2a4cce04e012cda29281c5ad94322d7affd8a8aed5113f3af8e547d2",
+      "lockedEditionHash": "a6b350d1aa2efeb0",
+      "shortSha256": "32b65a8ff7cbb35fbea6275f595fa030fbf18940793bb29731be2b25fef20911",
+      "fullSha256": "e42e428e7f6f57b72b3b5763b113d4123f6b63d6afeaa7ef03177cc639061313",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-17"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "bharata-sandals",
+      "locale": "ta-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "25aef1c6efa7dddf9f1328f8b3540eef9f47cdf9",
+      "reviewedSha256": "ebf3d443a128a47e47e4b914b865e59eb79c10b6eef136229936598199861f09",
+      "lockedEditionHash": "3825400a3c280483",
+      "shortSha256": "2720a052c6605c4d6f18ebb0322469cd7fdcab585eed4483301ef741ca6cf4c4",
+      "fullSha256": "70410abc3a96e221850e003d4ada6c95d66169c4134ffc060cce5ee0977c8e8f",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "bharata-sandals",
+      "locale": "hi-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "25aef1c6efa7dddf9f1328f8b3540eef9f47cdf9",
+      "reviewedSha256": "f876671c4ddec2bb70325ea9dc083b9042de80e7ae006a24a3ffc5538a8842a0",
+      "lockedEditionHash": "79cc4980a28c1593",
+      "shortSha256": "b0756ccd61188feb7a79214327e5ac2c96ddf1b281a2ffadcc5fde48915de9e3",
+      "fullSha256": "0f2e7a105afaa350aa8bf8b35c91dedfef98ae8628597aa97661b36609ba5a60",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    }
+  ]
+}

@@ -17,6 +17,14 @@ const retainedNativeShorts = new Map([
  ['ta-IN/govardhana/v3','f775722acfb5875fac53bdf50312504794a53bd63a9934c0867d5170dd6d2554'],
  ['hi-IN/hanuman-tail/v1','524f9fd8aab8ccf6cec8f968902d1d4083434a41f315738e25ff15b1ac060c39'],
  ['ta-IN/hanuman-tail/v1','3bebb01251b8a7e89a76c846699528cb186e21e8bcd5bfb35a3bd56a89282c98'],
+ ['hi-IN/bharata-sandals/v2','85ed011cbe3cef46e1acff29922e30027d0779ab4d581c76ab587a3136ed949a'],
+ ['hi-IN/jatayu-last-flight/v1','d4d4ffe61a2af8339929aaf7f1487026522f59e1e49451a73cf81ea152406646'],
+ ['hi-IN/rama-returns/v2','09dec7003ce8328de76d5d1f5a5b7a3d758936c118d1425cc2f007fa4a64bb79'],
+ ['hi-IN/shravana-baskets/v3','a741cf7fd556140fb5000d041295308b593a2202ac372ff96fe4e491d07ed72b'],
+ ['ta-IN/bharata-sandals/v2','e0633d422e09f47559591a171fd93ce8a92d7010b42a96a46005bcf9062f3eca'],
+ ['ta-IN/jatayu-last-flight/v1','66350d6b3d38503a5905b41412f9f6bd3099b29e9c52dac005be22c0e48757c2'],
+ ['ta-IN/rama-returns/v2','96737f7150d5816c9906af3cc71b79080cfe4495e2a8ff4fd9236931705a1a2c'],
+ ['ta-IN/shravana-baskets/v3','6508fb50a59bb287d936fedb67355f4eeda2bb9b0bbfe3b7d41053d6073aa7da'],
  ['hi-IN/guha-boatman/v2','341c869239f96b2e22aec99f6b236a8bcb31bb62640885f34a8e05540631b190'],
  ['hi-IN/hanuman-reminded/v1','96a00ca6f3bf851efe9751f913ae7a777789f5f2120a002b8d3811196508f69b'],
  ['hi-IN/shabari-berries/v3','598d556e0ef12a67544ae129b48f9e12a969ff645275f07ad84368d877d92a78'],
@@ -38,7 +46,8 @@ export function isRetainedNativeShort(source,doc){
 
 const retainedEnglishShorts = new Map([
  ['govardhana/v3','3ec60880d5e275aaa69b0d636b716809332904492019a0e301f93c1136dea6c3'],
- ['guha-boatman/v2','eb8800629fc99fd850d0ba739cba67af6b216b4cd6fb17ad5263ea330442f651']
+ ['guha-boatman/v2','eb8800629fc99fd850d0ba739cba67af6b216b4cd6fb17ad5263ea330442f651'],
+ ['rama-returns/v2','91e644df89d5c4281b70651e0ab6a7911033c2386a16ebeeaf7169103b78f9fc']
 ]);
 
 export function isRetainedEnglishShort(story){

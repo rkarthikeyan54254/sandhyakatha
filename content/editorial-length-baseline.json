@@ -72,26 +72,6 @@
       ]
     },
     {
-      "id": "rama-returns",
-      "version": 1,
-      "hash": "426730455bbc0e1f",
-      "stats": {
-        "short": {
-          "declaredMinutes": 3,
-          "spokenWords": 287,
-          "computedMinutes": 3
-        },
-        "full": {
-          "declaredMinutes": 6,
-          "spokenWords": 663,
-          "computedMinutes": 6
-        }
-      },
-      "violations": [
-        "short: 287 words not 300–360"
-      ]
-    },
-    {
       "id": "satyakama-truth",
       "version": 2,
       "hash": "38d9ece4cf1fc37c",

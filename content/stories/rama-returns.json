@@ -2,21 +2,22 @@
   "id": "rama-returns",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 1,
-  "updated": "2026-09-09",
+  "version": 2,
+  "updated": "2026-12-18",
   "title": "The Night They Lit the Whole Road",
   "tease": "Fourteen years, to the day. Nobody knows what hour he will arrive, so the whole city puts out lamps and leaves them burning all night, in case.",
   "source": {
     "corpus": "ramayana",
     "tradition": "sanskrit",
     "work": "Vālmīki Rāmāyaṇa",
-    "locus": "Yuddha Kāṇḍa, sargas 125–128",
+    "locus": "Yuddha Kāṇḍa, sargas 125–128 (common numbering), and the Dīpāvalī homecoming tradition",
     "stability": "variant",
-    "traditionNote": "Vālmīki has the city washed, hung with flags and rejoicing all night. The lamps, and the idea that this is where Diwali comes from, are later telling — above all Tulsīdās. In the north this is the story of the new-moon night; in the south that night belongs to Naraka, a day earlier.",
+    "traditionNote": "In Vālmīki, the roads are sprinkled with water and decorated with flags and garlands, and the people go out to welcome Rāma. Tulsīdās describes āratī trays. The lamp-lit road comes from the living Dīpāvalī tradition that celebrates Rāma’s return to Ayodhyā.",
     "checkedAgainst": [
-      "Vālmīki Rāmāyaṇa — Baroda critical edition, Yuddha Kāṇḍa",
-      "Goldman & Goldman trans., Princeton, vol. 6",
-      "Tulsīdās, Rāmcaritmānas — Laṅkākāṇḍ / Uttarkāṇḍ"
+      "Vālmīki Rāmāyaṇa, Yuddha Kāṇḍa, Baroda Critical Edition, and sargas 125–128 in the Southern numbering",
+      "Robert P. Goldman, Sally J. Sutherland Goldman and Barend A. van Nooten, Princeton translation, vol. 6",
+      "Tulsīdās, Rāmcaritmānas, Uttarakāṇḍ, around dohās 8–9 (the āratī welcome)",
+      "The Story of Diwali, Museum of Art & Photography (the living lamp-lit homecoming tradition)"
     ],
     "sourcing": [
       {
@@ -36,27 +37,31 @@
         "locus": "Yuddha Kāṇḍa 121–123"
       },
       {
-        "claim": "Ayodhyā is washed, hung with flags and garlands, and rejoices through the night",
-        "locus": "Yuddha Kāṇḍa 127–128"
+        "claim": "Ayodhyā’s roads are to be sprinkled and decorated with flags and garlands, and the people go out to welcome Rāma",
+        "locus": "Vālmīki, Yuddha Kāṇḍa 127"
       },
       {
-        "claim": "Bharata puts the sandals on Rāma's feet himself",
+        "claim": "Bharata places the sandals at Rāma’s feet and gives the kingdom back",
         "locus": "Yuddha Kāṇḍa 127"
       },
       {
-        "claim": "The rows of lamps, and this night as the origin of Dīpāvalī, come from later telling",
-        "locus": "Rāmcaritmānas and living tradition; not in Vālmīki"
+        "claim": "Rows of lamps welcome Rāma home to Ayodhyā, a homecoming remembered at Dīpāvalī",
+        "locus": "Living Dīpāvalī homecoming tradition"
+      },
+      {
+        "claim": "Ayodhyā welcomes Rāma with āratī on golden trays",
+        "locus": "Tulsīdās, Rāmcaritmānas, Uttarakāṇḍ, around dohās 8–9"
       }
     ],
     "variants": [
       {
-        "differs": "Whether there are lamps at all",
-        "tellings": "Vālmīki decorates the city and has it awake all night, but does not light the rows of lamps everyone pictures. Tulsīdās and the tradition that follows him do, and that is where Dīpāvalī attaches to this night.",
-        "weTell": "The lamps, because they are what the festival is — and we say they arrive later than the story does."
+        "differs": "How Ayodhyā welcomes Rāma",
+        "tellings": "Vālmīki has the roads decorated and the people go out to meet Rāma. Tulsīdās describes gold āratī trays. In the living Dīpāvalī telling, lamps line the road.",
+        "weTell": "The homecoming with the lamp-lit road from the festival tradition."
       }
     ],
     "reviewedBy": "rama",
-    "reviewedOn": "2026-09-09"
+    "reviewedOn": "2026-12-18"
   },
   "audience": {
     "minAge": 5,
@@ -307,7 +312,7 @@
     "ifTheyAsk": [
       {
         "q": "Are the lamps really in the Rāmāyaṇa?",
-        "a": "The city being washed, hung with flags and awake all night — yes, that is Vālmīki. The rows of lamps everyone pictures, and the idea that this night is where Dīpāvalī comes from, arrive later, above all with Tulsīdās a very long time afterwards. So when you light lamps this week you are doing something people have done for centuries, which is not quite the same as something the oldest book describes. Both of those are worth knowing."
+        "a": "Vālmīki tells how the roads were sprinkled and decorated for Rāma’s welcome. Tulsīdās describes people doing āratī with golden trays. The long rows of lamps in this story come from the Dīpāvalī telling that families still share today."
       },
       {
         "q": "Why did Bharata not just rule?",

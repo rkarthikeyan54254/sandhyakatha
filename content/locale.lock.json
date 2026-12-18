@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "locales": {
     "hi-IN/abhimanyu-spiral": {
       "sourceVersion": 2,
@@ -49,7 +49,7 @@
     "hi-IN/bharata-sandals": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "ef8d3c0e412e73bb"
+      "hash": "79cc4980a28c1593"
     },
     "hi-IN/bhrigu-vishnu": {
       "sourceVersion": 2,
@@ -184,7 +184,7 @@
     "hi-IN/jatayu-last-flight": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "9fd28961c114ef40"
+      "hash": "7454f754da733918"
     },
     "hi-IN/kali-stops": {
       "sourceVersion": 2,
@@ -322,9 +322,9 @@
       "hash": "e753804e28654cb6"
     },
     "hi-IN/rama-returns": {
-      "sourceVersion": 1,
+      "sourceVersion": 2,
       "status": "approved",
-      "hash": "94885f6717db9e7c"
+      "hash": "a6b350d1aa2efeb0"
     },
     "hi-IN/rambha-sevenfold-curse": {
       "sourceVersion": 1,
@@ -387,9 +387,9 @@
       "hash": "98fce09a8316224b"
     },
     "hi-IN/shravana-baskets": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "0544e640d42ff3e5"
+      "hash": "d5345bb41370eaa3"
     },
     "hi-IN/squirrel-setu": {
       "sourceVersion": 1,
@@ -529,7 +529,7 @@
     "ta-IN/bharata-sandals": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "56f906055a093081"
+      "hash": "3825400a3c280483"
     },
     "ta-IN/bhrigu-vishnu": {
       "sourceVersion": 2,
@@ -664,7 +664,7 @@
     "ta-IN/jatayu-last-flight": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "09cca7d17f5bca2f"
+      "hash": "08b611db67429f5d"
     },
     "ta-IN/kali-stops": {
       "sourceVersion": 2,
@@ -802,9 +802,9 @@
       "hash": "89d2240dc75441ec"
     },
     "ta-IN/rama-returns": {
-      "sourceVersion": 1,
+      "sourceVersion": 2,
       "status": "approved",
-      "hash": "bdc2b30d8264dd67"
+      "hash": "262a99876d4a9cfb"
     },
     "ta-IN/rambha-sevenfold-curse": {
       "sourceVersion": 1,
@@ -867,9 +867,9 @@
       "hash": "1f0eb19f8725247f"
     },
     "ta-IN/shravana-baskets": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "ac391e55c78f4998"
+      "hash": "c6be3ea1c0c83165"
     },
     "ta-IN/squirrel-setu": {
       "sourceVersion": 1,

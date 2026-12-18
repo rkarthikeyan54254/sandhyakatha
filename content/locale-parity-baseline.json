@@ -86,26 +86,6 @@
       ]
     },
     {
-      "key": "hi-IN/bharata-sandals",
-      "sourceDigest": "6fee74a1cde732cb3a466414ca66697ea923560df6344c8acac8cfe0f55be6ae",
-      "editionDigest": "9c3d6d49a16e1066ee0cae5b257e6ef628e7c32b34e76f9df68fcbc507cd522a",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/bharata-sandals",
-      "sourceDigest": "6fee74a1cde732cb3a466414ca66697ea923560df6344c8acac8cfe0f55be6ae",
-      "editionDigest": "f6bc82855b272d5d79f455d3ae5449a8adec0e1cdaee6f370b9d90c172eaa16c",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
       "key": "hi-IN/bhrigu-vishnu",
       "sourceDigest": "916d5308c30633c923edc5dc79b8a7a8848e0b13edf3d4f9b6f9dad78294603e",
       "editionDigest": "c355d55fcbfa8b88c8a980059a2e12cb49def31c37499361a88529a37696e445",
@@ -425,26 +405,6 @@
       "key": "ta-IN/hanuman-ring-sita",
       "sourceDigest": "58ce9089283d36d6ae651ecfd7b695bb2cceaac8442eff49ed48b7dea2690caa",
       "editionDigest": "bf5650fb1dae907e3e3da16dd0952a77510ace511caf32ebebd38a2b7c093d61",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "hi-IN/jatayu-last-flight",
-      "sourceDigest": "aa989056097af9fd324cab5dbbf47b259d05c866f5aeecdca70c7bd44cf74d52",
-      "editionDigest": "63e02deb8d41dc3e9c0f89634f16897e24d2491b50fde241802eb1b2acd5125e",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/jatayu-last-flight",
-      "sourceDigest": "aa989056097af9fd324cab5dbbf47b259d05c866f5aeecdca70c7bd44cf74d52",
-      "editionDigest": "12ad51ce26eaf74cb219300a04166065a68ceec84138cedc136a8657bce5dae4",
       "errors": [
         "rendition keys short must match canonical full,short",
         "nativeReadAloud keys short must match canonical full,short",
@@ -800,26 +760,6 @@
       ]
     },
     {
-      "key": "hi-IN/rama-returns",
-      "sourceDigest": "224fc92eb7841df093083541da96a4386b3a5550eb2321c61147ab0bfb92ff16",
-      "editionDigest": "41e9b93b6668b3f4b01f5b309c3a0fae6e58a6a0673b504ed1bc2c61ab1337cc",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/rama-returns",
-      "sourceDigest": "224fc92eb7841df093083541da96a4386b3a5550eb2321c61147ab0bfb92ff16",
-      "editionDigest": "3d4b30e7088ed3acb70b1de77b38a64df88b9b676ab0679c74d765f569f185e7",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 260s rounds to 4 min; canonical promises 3 min"
-      ]
-    },
-    {
       "key": "hi-IN/rantideva-water",
       "sourceDigest": "755b8904a851966bebf7df96d9bf28321f548915304890e171cb5a0a8aef3767",
       "editionDigest": "d88c592fc9ecf53f4e5fdbca3f67bce1ae6d1805fda817d1b6f6a1f3194644c5",
@@ -917,26 +857,6 @@
       "key": "ta-IN/shakambhari",
       "sourceDigest": "65e86fcd1964e876987127929ec7b2dd8abc36abdad0399d8b72d5988c10b803",
       "editionDigest": "af16694ba7c194887f17f4b38286ef4931fd82ce574a86c0e12566e3574a63e3",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "hi-IN/shravana-baskets",
-      "sourceDigest": "108c62ada3ce72e9d492b0e0a3f1d2ac4aa45fb2ba2f180a4add8d0a2a3240ca",
-      "editionDigest": "ee7e4dfb855abc4fe7399ac5e2ae8dcdc7f4422227b06a77705662b578d8c502",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/shravana-baskets",
-      "sourceDigest": "108c62ada3ce72e9d492b0e0a3f1d2ac4aa45fb2ba2f180a4add8d0a2a3240ca",
-      "editionDigest": "152c7a6ff519e27f8f096681d445e1f4dfe6495dfa2f8b4ff3df0c52622a306c",
       "errors": [
         "rendition keys short must match canonical full,short",
         "nativeReadAloud keys short must match canonical full,short",

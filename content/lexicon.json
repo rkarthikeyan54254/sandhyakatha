@@ -4193,5 +4193,35 @@
       "Nishadas",
       "Niṣādas"
     ]
+  },
+  "Kauśalyā": {
+    "id": "kaushalya",
+    "native": {
+      "deva": "कौसल्या",
+      "taml": "கோசலை"
+    },
+    "say": "kow-SHUL-yaa",
+    "ipa": "kɐu.ɕɐl.jaː",
+    "kind": "person",
+    "gloss": "Rāma’s mother. Daśaratha tells her how he accidentally shot the son of a blind hermit.",
+    "aliases": [
+      "Kausalya",
+      "Kaushalya"
+    ]
+  },
+  "Sarayū": {
+    "id": "sarayu",
+    "native": {
+      "deva": "सरयू",
+      "taml": "சரயு"
+    },
+    "say": "suh-ruh-YOO",
+    "ipa": "sɐ.rɐ.juː",
+    "kind": "place",
+    "gloss": "The river beside Ayodhyā. Daśaratha recalls hunting on its bank when he was young.",
+    "aliases": [
+      "Sarayu",
+      "Sarju"
+    ]
   }
 }
