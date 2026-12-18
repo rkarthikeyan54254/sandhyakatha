@@ -9,7 +9,7 @@ const cache=new Map();
 
 // Keep the published Shorts available while their approved Full editions go live.
 // These seals cover the old Short text, timing, review and names used in its text.
-// A changed Short must meet the ordinary duration rules.
+// A rewritten Short must meet the ordinary duration rules.
 const retainedNativeShorts = new Map([
  ['hi-IN/birds-eye/v1','dfea1e3d3a6fa091fa90c4d6bc19d00c7c50b9b82140419fe0666de904d3bd4f'],
  ['ta-IN/birds-eye/v1','6734e639dc1beac954b15dc8d5fa3383c66b6bc79c2544cc8df94b34d3f4f229'],
@@ -40,7 +40,16 @@ const retainedNativeShorts = new Map([
  ['ta-IN/guha-boatman/v2','958e9f05bb8e39df399fed2a2b4032cdc6bf9f57af5a2da216e69a7742893594'],
  ['ta-IN/hanuman-reminded/v1','e3359557fe7dca1f0029a1a9e93b158fba0c24dfe05d0787b15d8f46ba4f318a'],
  ['ta-IN/shabari-berries/v3','4df5717852ad483b47be71ed94ed9f3a9351b8afcdb11f4d8594dcfa2934d5b9'],
- ['ta-IN/squirrel-setu/v1','cb6c1d1eb65c08bc4a4b1efb0fd6fe1abb3320a76ba3fee0dfeda2dc51b3f0fd']
+ ['ta-IN/squirrel-setu/v1','cb6c1d1eb65c08bc4a4b1efb0fd6fe1abb3320a76ba3fee0dfeda2dc51b3f0fd'],
+ ['hi-IN/abhimanyu-spiral/v2','f82cb9b88f0d6f7cb0481560ef2f10d6c566bf340396666f41adbff42649ed6d'],
+ ['hi-IN/ekalavya-thumb/v1','4131bb88aa09683efe67d61471a186aaf1d91e12d9bc3d6cfe84515793f67770'],
+ ['hi-IN/karna-armour/v1','e1ea45b49c0195456306b8f4c6ee42dbc247bfcf1cf9a45b6ae47cd39fd12f95'],
+ ['ta-IN/abhimanyu-spiral/v2','e7e8bf9ad9b616bb51bde2dc32db6f92fed0d826c748ee9658cbe84755c71dd5'],
+ ['ta-IN/ekalavya-thumb/v1','e1c20c92f54ce3cb8f23fb599bdaec7ae8e944a39cfad39e32c0c730e90b6040'],
+ ['ta-IN/karna-armour/v1','e30e42ab6658b2e0d76fde312c0d234c7da327133c441700b15a5fd6627ce15f'],
+ // The lake Shorts carry the prior timings after the Nakula/Sahadeva name correction.
+ ['hi-IN/yaksha-lake/v3','4c65f1713dae5520ddf102289555e4356e02b26bc26d96b2b9c8c7bdefaceff6'],
+ ['ta-IN/yaksha-lake/v3','e136b8ee928159ca4246d3f53b429c36dd31cdde783008533251e22fbaf58e3f']
 ]);
 
 export function isRetainedNativeShort(source,doc){

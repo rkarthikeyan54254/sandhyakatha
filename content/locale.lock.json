@@ -4,7 +4,7 @@
     "hi-IN/abhimanyu-spiral": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "021d34e16b65c95b"
+      "hash": "48b397e1361dc973"
     },
     "hi-IN/amarniti-scales": {
       "sourceVersion": 1,
@@ -119,7 +119,7 @@
     "hi-IN/ekalavya-thumb": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "748bc3c6140c3ee5"
+      "hash": "79da44fffe5bc4bd"
     },
     "hi-IN/gajendra-lake": {
       "sourceVersion": 2,
@@ -199,7 +199,7 @@
     "hi-IN/karna-armour": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "209a8c450a620dbb"
+      "hash": "685109495e462965"
     },
     "hi-IN/kena-blade-grass": {
       "sourceVersion": 2,
@@ -472,9 +472,9 @@
       "hash": "d764f6b51d6a0cb8"
     },
     "hi-IN/yaksha-lake": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "73076bdae1a5eb52"
+      "hash": "b5748daf3226d191"
     },
     "hi-IN/yudhishthira-dog": {
       "sourceVersion": 1,
@@ -484,7 +484,7 @@
     "ta-IN/abhimanyu-spiral": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "400eecc2c5dc1826"
+      "hash": "8da750386156010d"
     },
     "ta-IN/amarniti-scales": {
       "sourceVersion": 1,
@@ -599,7 +599,7 @@
     "ta-IN/ekalavya-thumb": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "72a313f2af3fffec"
+      "hash": "78826d4263fb74ad"
     },
     "ta-IN/gajendra-lake": {
       "sourceVersion": 2,
@@ -679,7 +679,7 @@
     "ta-IN/karna-armour": {
       "sourceVersion": 1,
       "status": "approved",
-      "hash": "160c5fb524f6ec5f"
+      "hash": "500e99e42d7c6bdf"
     },
     "ta-IN/kena-blade-grass": {
       "sourceVersion": 2,
@@ -952,9 +952,9 @@
       "hash": "bb08e7593e6d249b"
     },
     "ta-IN/yaksha-lake": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "210bde093a17ecb4"
+      "hash": "59df159557225cfe"
     },
     "ta-IN/yudhishthira-dog": {
       "sourceVersion": 1,

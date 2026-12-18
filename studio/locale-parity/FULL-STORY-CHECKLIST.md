@@ -63,6 +63,10 @@ All twelve pages open on the six-minute Full. The existing Shorts remain selecta
 
 All twelve pages open on the six-minute Full. The existing Shorts remain selectable. The native reader files serve both tellings. The English parent note identifies its quotation as the opening half of Vālmīki’s first śloka. The complete verse appears in the Tamil and Hindi Full tellings. [Production verification](evidence/ramayana-sky-to-grove-release-2026-12-18.json) · [Source notes](evidence/ramayana-sky-to-grove-sources-2026-12-18.md)
 
+## Approved for the next release
+
+The Tamil and Hindi Full tellings for The Crane at the Lake, Karṇa Gives Away His Armour, Ekalavya’s Thumb, and Abhimanyu and the Spiral are approved at six minutes. The lake order is corrected across English, Tamil and Hindi. The counts above will advance after the live pages are verified. [Release record](evidence/mahabharata-lake-to-spiral-release-2026-12-18.json) · [Source notes](evidence/mahabharata-lake-to-spiral-sources-2026-12-18.md)
+
 ## Checklist for each story
 
 - [ ] Confirm the canonical claims and the English Full. Preserve approved tellings that already meet the requirements.

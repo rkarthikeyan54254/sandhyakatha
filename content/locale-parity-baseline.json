@@ -4,26 +4,6 @@
   "policy": "Sealed existing mechanical rendition/timing/parent-question findings only. Entries may only be removed. Any story or locale content/review change invalidates its exception. New stories receive full parity checks.",
   "entries": [
     {
-      "key": "hi-IN/abhimanyu-spiral",
-      "sourceDigest": "655ec9381fd0da03cbc025f4741b8617d1da7e23cbb0ba19c83c9f5a1d1aa671",
-      "editionDigest": "ceaa999a82b63dfbdb7b585bee3fc55e960321200399117069ce24062838456a",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/abhimanyu-spiral",
-      "sourceDigest": "655ec9381fd0da03cbc025f4741b8617d1da7e23cbb0ba19c83c9f5a1d1aa671",
-      "editionDigest": "22fa189234fbad29e6213fcaa19cb0d2b7ebbfc2da130847dae47db0237f3d49",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
       "key": "hi-IN/ambarisha-waits",
       "sourceDigest": "7614e256a3cccbe0195c4e101146d8a0a740499be146a2045dd8d9b5bb7d10ca",
       "editionDigest": "ca197069b438b149f9a4d0bf6a315574eeb62239c535b087d535bad9672a5956",
@@ -270,26 +250,6 @@
       ]
     },
     {
-      "key": "hi-IN/ekalavya-thumb",
-      "sourceDigest": "0fe5be73a00e2901429e4426453a4904a464519ef717f6910a96411947b63598",
-      "editionDigest": "9a58c0425251996714a0d0bbef5ed559d08e4cf17a886483ca95e3387ccd54d8",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/ekalavya-thumb",
-      "sourceDigest": "0fe5be73a00e2901429e4426453a4904a464519ef717f6910a96411947b63598",
-      "editionDigest": "7475d8459f5aea20800ac5a4fccadb1a8f1551fdeb4c31673d1239b69782355e",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
       "key": "hi-IN/gajendra-lake",
       "sourceDigest": "d26bdc3f0d094dd50beaee3ab8fcbe9f9ef11e8105c6163dc11be8a33c24aa5d",
       "editionDigest": "a7dc3d57bec44a3f88d59312654ae3b7ca549e5e18efeebc6e43c263a7467614",
@@ -405,26 +365,6 @@
       "key": "ta-IN/kali-stops",
       "sourceDigest": "239191862ab3be3665f8a8bd4143ec7ba9606f2de46c9c15622fc7d2676476bf",
       "editionDigest": "bb0b6ea5a1be8398b20428f2b8c809af6db3842203738803483c03602e7c5e58",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "hi-IN/karna-armour",
-      "sourceDigest": "db420ac1d3177ffeb64d87725628aa6c49568980cd30645520cfbe9c72d5be5e",
-      "editionDigest": "0a760cb57078b036759a578afe19b7e8128e159367f973530cd8645f798f01e2",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/karna-armour",
-      "sourceDigest": "db420ac1d3177ffeb64d87725628aa6c49568980cd30645520cfbe9c72d5be5e",
-      "editionDigest": "68dd51c8eeeb51190b38bbc2df694ebe7751114bbfe6f0191405563fba6f08c5",
       "errors": [
         "rendition keys short must match canonical full,short",
         "nativeReadAloud keys short must match canonical full,short",
@@ -919,26 +859,6 @@
       "key": "ta-IN/vamana-three-steps",
       "sourceDigest": "8a03587b4a8ecd4947fbe575c9ddb2f30787d219c66161a46092730ea9e8e736",
       "editionDigest": "d2647be3be11e584991baf82938d5755a537b8224b043bd37e1fdaede02d6129",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "hi-IN/yaksha-lake",
-      "sourceDigest": "a162460e638032bdb3e4eff1375fac8ced3dcfb00a83752aeada04dd330f4f54",
-      "editionDigest": "e7078c475ba45c7df4b4cb586da2bb672e8dbdb6fb771e2a6d80ef26988b0936",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/yaksha-lake",
-      "sourceDigest": "a162460e638032bdb3e4eff1375fac8ced3dcfb00a83752aeada04dd330f4f54",
-      "editionDigest": "3a90801ee4d16a1c460c96be7831334f970d64ff26a1679af279d8c1561f8497",
       "errors": [
         "rendition keys short must match canonical full,short",
         "nativeReadAloud keys short must match canonical full,short",

@@ -2,8 +2,8 @@
   "id": "yaksha-lake",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-18",
   "title": "The Crane at the Lake",
   "tease": "Four brothers drink and fall. The fifth is asked what the greatest wonder in the world is, and answers it in one sentence.",
   "source": {
@@ -12,19 +12,19 @@
     "work": "Mahābhārata",
     "locus": "Vana Parva — the Yakṣa Praśna",
     "stability": "stable",
-    "traditionNote": "The questions and answers are quoted rather than summarised, which is why they have survived word for word — people have memorised this exchange for two thousand years without necessarily knowing the story around it.",
+    "traditionNote": "In the Sanskrit telling, Yudhiṣṭhira sends Nakula for water first, then Sahadeva. Arjuna and Bhīma follow. This telling retells a selection of the yakṣa’s questions and Yudhiṣṭhira’s answers in English.",
     "checkedAgainst": [
       "Mahābhārata — Poona critical edition, Vana Parva (Āraṇyaka Parva)",
       "van Buitenen trans., Chicago, vol. 2"
     ],
     "sourcing": [
       {
-        "claim": "The five brothers are in exile and thirsty; Yudhiṣṭhira sends them for water one at a time",
-        "locus": "Vana Parva, Yakṣa Praśna"
+        "claim": "The brothers are thirsty in exile. Yudhiṣṭhira sends Nakula for water first, then Sahadeva, then Arjuna, then Bhīma.",
+        "locus": "Vana Parva 3.296.5–38 (Critical Edition)"
       },
       {
         "claim": "A voice forbids drinking until its questions are answered; each brother drinks anyway and falls — one, then two, then three of them lying by the water",
-        "locus": "ibid."
+        "locus": "Vana Parva 3.296.10–38 (Critical Edition)"
       },
       {
         "claim": "Yudhiṣṭhira finds the four of them and does not drink",
@@ -56,7 +56,7 @@
       }
     ],
     "reviewedBy": "rama",
-    "reviewedOn": "2026-09-10"
+    "reviewedOn": "2026-12-18"
   },
   "audience": {
     "minAge": 10,
@@ -121,7 +121,7 @@
         },
         {
           "t": "p",
-          "text": "«Sahadeva» went to look and found a lake — clear, cold, full. And as he knelt down, a voice said: _answer me first, then drink._"
+          "text": "«Nakula» went to look and found a lake — clear, cold, full. And as he knelt down, a voice said: _answer me first, then drink._"
         },
         {
           "t": "p",
@@ -132,7 +132,7 @@
         },
         {
           "t": "p",
-          "text": "«Nakula» went after him and found his brother lying there and the water beside him, and the voice said the same thing, and he drank, and fell."
+          "text": "«Sahadeva» went after him and found his brother lying there and the water beside him, and the voice said the same thing, and he drank, and fell."
         },
         {
           "t": "p",
@@ -203,7 +203,7 @@
         },
         {
           "t": "p",
-          "text": "«Sahadeva», the youngest, went to look, and found a lake. Clear, cold, completely still. He knelt down."
+          "text": "«Nakula» went to look for water and found a lake. Clear, cold, completely still. He knelt down."
         },
         {
           "t": "p",
@@ -218,7 +218,7 @@
         },
         {
           "t": "p",
-          "text": "«Nakula» went after him."
+          "text": "«Sahadeva» went after him."
         },
         {
           "t": "p",

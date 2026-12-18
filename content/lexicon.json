@@ -1473,7 +1473,7 @@
     "say": "suh-huh-DAY-vuh",
     "ipa": "sɐ.ɦɐˈdeː.ʋɐ",
     "kind": "person",
-    "gloss": "The youngest of the five, and the first sent for water at the lake.",
+    "gloss": "The youngest of the five Pāṇḍava brothers, and the second to go looking for water at the lake.",
     "aliases": [
       "Sahadeva",
       "Sahadev"
@@ -4289,5 +4289,42 @@
     "aliases": [
       "Vindhyas"
     ]
+  },
+  "Pāṇḍavas": {
+    "id": "pandavas",
+    "native": {
+      "taml": "பாண்டவர்கள்",
+      "deva": "पाण्डव"
+    },
+    "say": "PAAN-duh-vuhs",
+    "kind": "term",
+    "gloss": "The five brothers Yudhiṣṭhira, Bhīma, Arjuna, Nakula and Sahadeva.",
+    "aliases": [
+      "Pandavas"
+    ]
+  },
+  "Dharma": {
+    "id": "dharma-deva",
+    "native": {
+      "taml": "தர்மதேவன்",
+      "deva": "धर्म"
+    },
+    "say": "DHUR-muh",
+    "kind": "being",
+    "gloss": "The deity Dharma, Yudhiṣṭhira’s father and the questioner at the lake.",
+    "aliases": [
+      "Dharma Deva"
+    ]
+  },
+  "Sumitra": {
+    "id": "sumitra-abhimanyu",
+    "native": {
+      "taml": "சுமித்திரன்",
+      "deva": "सुमित्र"
+    },
+    "say": "soo-MIT-ruh",
+    "kind": "person",
+    "gloss": "Abhimanyu’s charioteer, who warns him before driving into Droṇa’s formation.",
+    "aliases": []
   }
 }
