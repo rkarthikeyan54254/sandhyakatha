@@ -4223,5 +4223,71 @@
       "Sarayu",
       "Sarju"
     ]
+  },
+  "Kumbhakarṇa": {
+    "id": "kumbhakarna",
+    "native": {
+      "deva": "कुम्भकर्ण",
+      "taml": "கும்பகர்ணன்"
+    },
+    "say": "KOOM-bhuh-kur-nuh",
+    "kind": "person",
+    "gloss": "One of Rāvaṇa’s brothers, whose strength Vibhīṣaṇa describes to Rāma.",
+    "aliases": [
+      "Kumbhakarna"
+    ]
+  },
+  "Indrajit": {
+    "id": "indrajit",
+    "native": {
+      "deva": "इन्द्रजित्",
+      "taml": "இந்திரஜித்"
+    },
+    "say": "IN-druh-jit",
+    "kind": "person",
+    "gloss": "Rāvaṇa’s son. Vibhīṣaṇa tells Rāma of his ability to fight unseen.",
+    "aliases": [
+      "Meghanada"
+    ]
+  },
+  "Tamasā": {
+    "id": "tamasa-river",
+    "native": {
+      "deva": "तमसा",
+      "taml": "தமசை"
+    },
+    "say": "tuh-muh-SAA",
+    "kind": "place",
+    "gloss": "The river where Vālmīki hears the cry of the krauñca bird and speaks the first śloka in the Rāmāyaṇa’s frame story.",
+    "aliases": [
+      "Tamasa"
+    ]
+  },
+  "Bharadvāja": {
+    "id": "bharadvaja",
+    "native": {
+      "deva": "भरद्वाज",
+      "taml": "பரத்வாஜர்"
+    },
+    "say": "bhuh-rud-VAA-juh",
+    "kind": "person",
+    "gloss": "In the opening of the Rāmāyaṇa, Vālmīki’s student who accompanies him to the Tamasā and hears the first śloka.",
+    "aliases": [
+      "Bharadvaja",
+      "Bharadwaja"
+    ]
+  },
+  "Vindhya": {
+    "id": "vindhya",
+    "native": {
+      "deva": "विन्ध्य",
+      "taml": "விந்திய"
+    },
+    "say": "VIN-dhyuh",
+    "kind": "place",
+    "gloss": "The mountain country where Sampāti falls after shielding his brother Jaṭāyu from the heat of the sun.",
+    "aliases": [
+      "Vindhyas"
+    ]
   }
 }

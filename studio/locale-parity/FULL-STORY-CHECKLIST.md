@@ -52,6 +52,10 @@ All twelve pages open on the six-minute Full. The existing Shorts remain selecta
 
 All twelve pages open on the six-minute Full. The existing Shorts remain selectable. The native reader files serve both tellings. The source notes distinguish Śravaṇa’s pilgrimage baskets and Ayodhyā’s lamp-lit road from their earlier textual accounts. [Production verification](evidence/ramayana-next-four-release-2026-12-18.json) · [Source notes](evidence/ramayana-next-four-sources-2026-12-18.md)
 
+## Approved for the next release
+
+Vibhīṣaṇa Comes Across the Sky, The First Poem Was an Accident, Sampāti Can Help Only With Words, and The Ring in the Aśoka Grove have approved six-minute Tamil and Hindi Full tellings. This release corrects the English note about Vālmīki’s first śloka and retains the existing Shorts. [Release record](evidence/ramayana-sky-to-grove-release-2026-12-18.json) · [Source notes](evidence/ramayana-sky-to-grove-sources-2026-12-18.md)
+
 ## Checklist for each story
 
 - [ ] Confirm the canonical claims and the English Full. Preserve approved tellings that already meet the requirements.

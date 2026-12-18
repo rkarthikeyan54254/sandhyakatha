@@ -2,8 +2,8 @@
   "id": "valmiki-first-shloka",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-18",
   "title": "The First Poem Was an Accident",
   "tease": "A man walks to the river to bathe. He comes back with the first line of poetry anyone in that language had ever made, and he did not mean to make it.",
   "source": {
@@ -12,7 +12,7 @@
     "work": "Vālmīki Rāmāyaṇa",
     "locus": "Bāla Kāṇḍa, sarga 2",
     "stability": "stable",
-    "traditionNote": "This is how the Rāmāyaṇa introduces itself — the poem explaining where it came from, before it begins. It sits the same way in every recension, and the four lines Vālmīki says are quoted in full rather than described.",
+    "traditionNote": "Bāla Kāṇḍa 2 tells how Vālmīki’s grief at the krauñca’s cry gave rise to the first śloka. The English narration recalls the verse’s meaning and its four equal parts. The parent answer quotes the opening half in Sanskrit.",
     "checkedAgainst": [
       "Vālmīki Rāmāyaṇa — Baroda critical edition, Bāla Kāṇḍa",
       "Goldman trans., Princeton Library of Asian Translations, vol. 1"
@@ -56,7 +56,7 @@
       }
     ],
     "reviewedBy": "rama",
-    "reviewedOn": "2026-09-09"
+    "reviewedOn": "2026-12-18"
   },
   "audience": {
     "minAge": 8,
@@ -286,7 +286,7 @@
     "ifTheyAsk": [
       {
         "q": "What were the actual words?",
-        "a": "In Sanskrit the first line is _mā niṣāda pratiṣṭhāṃ tvam agamaḥ śāśvatīḥ samāḥ_ — roughly, hunter, may you never come to rest through all the endless years. Then it says why: because you killed one of a pair of krauñcas while they were lost in love. It is worth reading out loud even if you do not know the language, because the whole point of the story is the shape of it, and you can hear the shape."
+        "a": "In Sanskrit the opening half is _mā niṣāda pratiṣṭhāṃ tvam agamaḥ śāśvatīḥ samāḥ_ — roughly, hunter, may you never come to rest through all the endless years. Then it says why: because you killed one of a pair of krauñcas while they were lost in love. It is worth reading out loud even if you do not know the language, because the whole point of the story is the shape of it, and you can hear the shape."
       },
       {
         "q": "So was it an accident or not?",

@@ -169,7 +169,7 @@
     "hi-IN/hanuman-ring-sita": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "c72b2bc23ea4743a"
+      "hash": "fcfd1fd03ee40ee6"
     },
     "hi-IN/hanuman-tail": {
       "sourceVersion": 1,
@@ -354,7 +354,7 @@
     "hi-IN/sampati-words": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "d7afce4b8e110469"
+      "hash": "6c53fda7250d0d97"
     },
     "hi-IN/satyakama-truth": {
       "sourceVersion": 2,
@@ -452,9 +452,9 @@
       "hash": "85f95a5d90385527"
     },
     "hi-IN/valmiki-first-shloka": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "2ba55243b3243bb9"
+      "hash": "57dcd65ee0198729"
     },
     "hi-IN/vamana-three-steps": {
       "sourceVersion": 2,
@@ -469,7 +469,7 @@
     "hi-IN/vibhishana-crosses": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "9f1c0e91bd3fddb1"
+      "hash": "d764f6b51d6a0cb8"
     },
     "hi-IN/yaksha-lake": {
       "sourceVersion": 2,
@@ -649,7 +649,7 @@
     "ta-IN/hanuman-ring-sita": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "9ceeb053d9037f7f"
+      "hash": "d5c1d69ed218fb8b"
     },
     "ta-IN/hanuman-tail": {
       "sourceVersion": 1,
@@ -834,7 +834,7 @@
     "ta-IN/sampati-words": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "b7696616e8dcc665"
+      "hash": "81623c1390af7cd8"
     },
     "ta-IN/satyakama-truth": {
       "sourceVersion": 2,
@@ -932,9 +932,9 @@
       "hash": "962775da611d5505"
     },
     "ta-IN/valmiki-first-shloka": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "01f266378d5f5cad"
+      "hash": "5bbea382b4901a62"
     },
     "ta-IN/vamana-three-steps": {
       "sourceVersion": 2,
@@ -949,7 +949,7 @@
     "ta-IN/vibhishana-crosses": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "97103c9f9560827b"
+      "hash": "bb08e7593e6d249b"
     },
     "ta-IN/yaksha-lake": {
       "sourceVersion": 2,

@@ -1,0 +1,222 @@
+{
+  "status": "approved-preparing-release",
+  "reviewer": "rama",
+  "reviewedOn": "2026-12-18",
+  "userStatement": "All four reviewed and approved. Tamil and Hindi Full are six minutes.",
+  "reviewPacketSha256": "7a0af6f356240df5b0a9a7684cce57987cae585d752f933919c3b34937befaa6",
+  "reviewedSourceNotesSha256": "3b9a171acba12577ed0aa07475526889f073f2fe900d3e882e3e3d4b9d15aaaf",
+  "baselineCommit": "78cc796429fb8b2176b0efcd17bd6a6b9cc0b8b0",
+  "sourceNotes": "studio/locale-parity/evidence/ramayana-sky-to-grove-sources-2026-12-18.md",
+  "fullTimingPrecision": "Reported in whole minutes for Tamil and Hindi.",
+  "englishNarrationPreserved": true,
+  "englishNoteCorrection": {
+    "storyId": "valmiki-first-shloka",
+    "scope": "Tradition note and first parent answer",
+    "description": "The Sanskrit excerpt in the English parent answer is the opening half of the verse."
+  },
+  "nativeShorts": "Existing approved text, names and duration records retained. Eight exact Short seals cover the time-label differences.",
+  "canonical": [
+    {
+      "storyId": "vibhishana-crosses",
+      "version": 2,
+      "oldPin": "cb62d352a1dff053b8358a3114c168ec7719345b",
+      "newPin": "cb62d352a1dff053b8358a3114c168ec7719345b",
+      "shortSha256": "893ab821eb6d21a73e9a3e9822089ed4398efdd7e372ca86517e02cae0ffb59d",
+      "fullSha256": "3a0cb2dd53c161b28f675a8307ef2262c8203b0ed416dda901e7c4afbd070ca2",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "valmiki-first-shloka",
+      "version": 3,
+      "oldPin": "ce8b37e394c4506314d88355581d9c71512411f8",
+      "newPin": "0221d921af20d21a7a924c255cd0e83b5e590aa9",
+      "shortSha256": "3485747f0d995ab2d9f3e7fec9d6436e06c2e1fdd40775c03c5015aa3f320208",
+      "fullSha256": "3e31815b6a400dec8de3a74c49d56a04b18ef318812852b2de31e39570446568",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "sampati-words",
+      "version": 2,
+      "oldPin": "59a18d55d86151ad56018c0dcbb9fab1c498df35",
+      "newPin": "59a18d55d86151ad56018c0dcbb9fab1c498df35",
+      "shortSha256": "c34527af7bb3141705fc3c0a5976bcf0ba715e0b4e558d8a0c05dc49b230e3c6",
+      "fullSha256": "4ac687b8723cef04bf0b4bd23aa4bd7a882eea4bbc2f7ee2008eaaec465bdbaf",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "hanuman-ring-sita",
+      "version": 2,
+      "oldPin": "f85f1acf9a42b5b0838ea1b5092b20ca82bab818",
+      "newPin": "f85f1acf9a42b5b0838ea1b5092b20ca82bab818",
+      "shortSha256": "32d8c8d27079b15108583eeccd45e1974018238495dbc2fb4a1ceebcc3b8181d",
+      "fullSha256": "3652a0941e4ec93746749435d2376f399d62c80a09410ae556dfef4f8fdbed4e",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    }
+  ],
+  "editions": [
+    {
+      "storyId": "vibhishana-crosses",
+      "locale": "ta-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "cb62d352a1dff053b8358a3114c168ec7719345b",
+      "reviewedSha256": "d1332ae6a885e2d64bfcb26ebc360a19f537dd9cfd19d47729d015575c1a208e",
+      "lockedEditionHash": "bb08e7593e6d249b",
+      "shortSha256": "5ce786ae86938e11d623c2203ad91b6bcda384ec4ea49cccc4d32cfa9e5abadb",
+      "fullSha256": "6be52ffab46be5c59469e426d52e2625eae5d961657f3ed52b7a9577a2b7905b",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "vibhishana-crosses",
+      "locale": "hi-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "cb62d352a1dff053b8358a3114c168ec7719345b",
+      "reviewedSha256": "ed69809c8908149f97d69d7cdc6022e99a78a85496adb54799057567a7c4547d",
+      "lockedEditionHash": "d764f6b51d6a0cb8",
+      "shortSha256": "5d1578a7d18ded476526908c9ae035011b281ec7cf9ce5893ef83e82b2c4b772",
+      "fullSha256": "74012e1767e2830849a27619014f80168adc665ab4ea6af03e6caff55f22d14e",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "valmiki-first-shloka",
+      "locale": "ta-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "0221d921af20d21a7a924c255cd0e83b5e590aa9",
+      "reviewedSha256": "b5877aa74515a31e4860c503571eed107a82bc7f576fb4db585db063bc1e503a",
+      "lockedEditionHash": "5bbea382b4901a62",
+      "shortSha256": "4255f02c7f1d1957c9c53729ec7e292a0984e4f5abb8f7cdab68173741a1555f",
+      "fullSha256": "3b20cdfd572f2eb675f6e070f44a4da571323e8cd4d4603452800af41414e41f",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "valmiki-first-shloka",
+      "locale": "hi-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "0221d921af20d21a7a924c255cd0e83b5e590aa9",
+      "reviewedSha256": "08ed5e25bad6e3a91ba72d67e4a3ec8ae8c5016faedf5e65bd8fdd26442a1f43",
+      "lockedEditionHash": "57dcd65ee0198729",
+      "shortSha256": "da3dff9942c9349dbe739879a4562d16e736b0a4e4d13b009e14412d5ae746de",
+      "fullSha256": "3ea895c63a22b2bcb6fcf7ac8d41190e2c262a1db34aa726ed0aa9d3f14b9388",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "sampati-words",
+      "locale": "ta-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "59a18d55d86151ad56018c0dcbb9fab1c498df35",
+      "reviewedSha256": "b7b0fb9038841a5e145ee26f27c2a380ace5d7f2cc7b182a84bd414642c49664",
+      "lockedEditionHash": "81623c1390af7cd8",
+      "shortSha256": "8e0bf24e547d8aaf6930b2f699266c75c0521a0bcc8b122d1d5989604099ef83",
+      "fullSha256": "2d659097c9c0c14aba5672cda068212998b29e52b87eaa63a2a5edfb1ef746eb",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "sampati-words",
+      "locale": "hi-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "59a18d55d86151ad56018c0dcbb9fab1c498df35",
+      "reviewedSha256": "1247b05fc12ba976ab567b4aaa0759fc70864c668e5b800a8e9561eb3ded7117",
+      "lockedEditionHash": "6c53fda7250d0d97",
+      "shortSha256": "de1689234f169a57a79a62804f1344133aca251c35a516d42ad60913b62737c1",
+      "fullSha256": "05e3032654b674de090ad5a0da5f03664ae45ec035b47c357bab849ad7f13dcd",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "hanuman-ring-sita",
+      "locale": "ta-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "f85f1acf9a42b5b0838ea1b5092b20ca82bab818",
+      "reviewedSha256": "1849355803bec6747399e7de580240979b9b39bb9061c380a75463b2e5fcc5e3",
+      "lockedEditionHash": "d5c1d69ed218fb8b",
+      "shortSha256": "46157726bf4a9da332d3f7e3cc99cf21d0d88e3bec2a712127a9535f87f70f78",
+      "fullSha256": "b5195faed0ad5c86db19f16a6ed9c0f10dbd7e9d75129b78114f190e975a0e53",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "hanuman-ring-sita",
+      "locale": "hi-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "f85f1acf9a42b5b0838ea1b5092b20ca82bab818",
+      "reviewedSha256": "f061bbc5ff0b6b763e2f0322c9efad6b9878e46f8695ff5d08bf3f2b816058a1",
+      "lockedEditionHash": "fcfd1fd03ee40ee6",
+      "shortSha256": "2f135da3424a97db14737d9287456879ef708076765d4d6348ab0ca4356d03b0",
+      "fullSha256": "d7b16a20985e51bcab54eac532d9d7fea2c70cbedf60eb5f28106b08fc5dacba",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    }
+  ]
+}

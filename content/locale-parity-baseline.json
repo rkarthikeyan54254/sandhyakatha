@@ -392,26 +392,6 @@
       ]
     },
     {
-      "key": "hi-IN/hanuman-ring-sita",
-      "sourceDigest": "58ce9089283d36d6ae651ecfd7b695bb2cceaac8442eff49ed48b7dea2690caa",
-      "editionDigest": "7cca630f403a8cd7dfa277cab0320b9e64d8a0bfcd706f1d0d03e67de2a6069c",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/hanuman-ring-sita",
-      "sourceDigest": "58ce9089283d36d6ae651ecfd7b695bb2cceaac8442eff49ed48b7dea2690caa",
-      "editionDigest": "bf5650fb1dae907e3e3da16dd0952a77510ace511caf32ebebd38a2b7c093d61",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
       "key": "hi-IN/kali-stops",
       "sourceDigest": "239191862ab3be3665f8a8bd4143ec7ba9606f2de46c9c15622fc7d2676476bf",
       "editionDigest": "98a91344ca59c94c41f9815ad7b0726d564b65c707539325fc9014e1d0484c59",
@@ -782,26 +762,6 @@
       ]
     },
     {
-      "key": "hi-IN/sampati-words",
-      "sourceDigest": "2485b888781de86712e4d91daa1c3ff3a63d8fd6f6cc7011022d835cb7b4b9ee",
-      "editionDigest": "34ec1d0707017c9062bc679d496f6019c636f3267e747661ec9998994dc046f6",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/sampati-words",
-      "sourceDigest": "2485b888781de86712e4d91daa1c3ff3a63d8fd6f6cc7011022d835cb7b4b9ee",
-      "editionDigest": "27bd49bb24fc98b0b5691cce1f654e50c28f8bfba9d4876f35daec16caf4eb13",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
       "key": "hi-IN/satyakama-truth",
       "sourceDigest": "6fac5c195e2b22947c3d982a20cb9a1186dff92343b4e25dd78edda29e226e0f",
       "editionDigest": "e22da62217a5102c3981e85093b7ff3b7cc44e5788cc4685233a831a5e69f636",
@@ -946,26 +906,6 @@
       ]
     },
     {
-      "key": "hi-IN/valmiki-first-shloka",
-      "sourceDigest": "010c94c686f84df442a606c6ae6394959ce94f0c8653abe5bf20a94c492dc0ba",
-      "editionDigest": "5c8a2aae67d48aabe4f27113bc853c0d4f5f4c7a21f33a68033c88b08b730e6e",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/valmiki-first-shloka",
-      "sourceDigest": "010c94c686f84df442a606c6ae6394959ce94f0c8653abe5bf20a94c492dc0ba",
-      "editionDigest": "2885587622ce36114838050342b5149a9098ef0f2ce4ad8be313e13931978629",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
       "key": "hi-IN/vamana-three-steps",
       "sourceDigest": "8a03587b4a8ecd4947fbe575c9ddb2f30787d219c66161a46092730ea9e8e736",
       "editionDigest": "0a8c7458454531acc7e06d09475a1c1739e648b13eeabbac9e778e658a851d0b",
@@ -979,26 +919,6 @@
       "key": "ta-IN/vamana-three-steps",
       "sourceDigest": "8a03587b4a8ecd4947fbe575c9ddb2f30787d219c66161a46092730ea9e8e736",
       "editionDigest": "d2647be3be11e584991baf82938d5755a537b8224b043bd37e1fdaede02d6129",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "hi-IN/vibhishana-crosses",
-      "sourceDigest": "7af0a72f48c226cb07c1eaf54a073b516c0e5b23da788ed27aff7fe843ab282d",
-      "editionDigest": "a5b99e06b8872f42a196f3bdfa0137bfb6e6cd5a2ef1a9a25afd3ca9b7daadaa",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/vibhishana-crosses",
-      "sourceDigest": "7af0a72f48c226cb07c1eaf54a073b516c0e5b23da788ed27aff7fe843ab282d",
-      "editionDigest": "35c0c03a5a3436c2d5aca159234308c0d59a86f2f421a08ace6f55380f35a5a0",
       "errors": [
         "rendition keys short must match canonical full,short",
         "nativeReadAloud keys short must match canonical full,short",
