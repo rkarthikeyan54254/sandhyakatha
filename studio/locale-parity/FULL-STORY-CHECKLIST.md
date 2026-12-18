@@ -7,10 +7,10 @@ Finish the Full tellings in English, Tamil, and Hindi. Keep Short available duri
 | Measure | Count |
 | --- | ---: |
 | Published stories in the catalog | 96 |
-| Stories with both Tamil and Hindi Full available | 53 |
-| Stories still missing both Tamil and Hindi Full | 43 |
-| Missing Tamil Full editions | 43 |
-| Missing Hindi Full editions | 43 |
+| Stories with both Tamil and Hindi Full available | 57 |
+| Stories still missing both Tamil and Hindi Full | 39 |
+| Missing Tamil Full editions | 39 |
+| Missing Hindi Full editions | 39 |
 | Native Full editions published in the latest four-story release | 8 |
 
 The counts reflect the published catalog and the verified releases through 18 December. [Catalog on main](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/canon.json) · [Tracked legacy gaps](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/locale-parity-baseline.json)
@@ -63,9 +63,14 @@ All twelve pages open on the six-minute Full. The existing Shorts remain selecta
 
 All twelve pages open on the six-minute Full. The existing Shorts remain selectable. The native reader files serve both tellings. The English parent note identifies its quotation as the opening half of Vālmīki’s first śloka. The complete verse appears in the Tamil and Hindi Full tellings. [Production verification](evidence/ramayana-sky-to-grove-release-2026-12-18.json) · [Source notes](evidence/ramayana-sky-to-grove-sources-2026-12-18.md)
 
-## Approved for the next release
+### The lake, Karṇa’s armour, Ekalavya, and Abhimanyu
 
-The Tamil and Hindi Full tellings for The Crane at the Lake, Karṇa Gives Away His Armour, Ekalavya’s Thumb, and Abhimanyu and the Spiral are approved at six minutes. The lake order is corrected across English, Tamil and Hindi. The counts above will advance after the live pages are verified. [Release record](evidence/mahabharata-lake-to-spiral-release-2026-12-18.json) · [Source notes](evidence/mahabharata-lake-to-spiral-sources-2026-12-18.md)
+- [x] **The Crane at the Lake** — [English](https://sandhyakatha.com/s/yaksha-lake/) · [Tamil](https://sandhyakatha.com/s/yaksha-lake/ta/) · [Hindi](https://sandhyakatha.com/s/yaksha-lake/hi/)
+- [x] **Karṇa Gives Away His Armour** — [English](https://sandhyakatha.com/s/karna-armour/) · [Tamil](https://sandhyakatha.com/s/karna-armour/ta/) · [Hindi](https://sandhyakatha.com/s/karna-armour/hi/)
+- [x] **Ekalavya's Thumb** — [English](https://sandhyakatha.com/s/ekalavya-thumb/) · [Tamil](https://sandhyakatha.com/s/ekalavya-thumb/ta/) · [Hindi](https://sandhyakatha.com/s/ekalavya-thumb/hi/)
+- [x] **Abhimanyu and the Spiral** — [English](https://sandhyakatha.com/s/abhimanyu-spiral/) · [Tamil](https://sandhyakatha.com/s/abhimanyu-spiral/ta/) · [Hindi](https://sandhyakatha.com/s/abhimanyu-spiral/hi/)
+
+All twelve pages open on the six-minute Full and offer Short. The Tamil and Hindi reader data serve both tellings. Nakula goes first, followed by Sahadeva, in Full and Short in all three languages. [Production verification](evidence/mahabharata-lake-to-spiral-release-2026-12-18.json) · [Source notes](evidence/mahabharata-lake-to-spiral-sources-2026-12-18.md)
 
 ## Checklist for each story
 
@@ -76,7 +81,7 @@ The Tamil and Hindi Full tellings for The Crane at the Lake, Karṇa Gives Away 
 - [ ] Publish all three editions. Check that social and direct story links open Full without a tap. Check parent-gated stories through the reader with the gate enabled.
 - [ ] Record the release and verification evidence and update the counts above.
 
-## Stories awaiting Full drafts in Tamil and Hindi
+## Stories awaiting published Full in Tamil and Hindi
 
 Check off a story when the entire per-story checklist is done.
 
@@ -85,10 +90,6 @@ Check off a story when the entire per-story checklist is done.
 
 ### Mahābhārata
 
-- [ ] **The Crane at the Lake** — `yaksha-lake`
-- [ ] **Karṇa Gives Away His Armour** — `karna-armour`
-- [ ] **Ekalavya's Thumb** — `ekalavya-thumb`
-- [ ] **Abhimanyu and the Spiral** — `abhimanyu-spiral`
 - [ ] **The Last Errand Before the War** — `krishna-embassy`
 - [ ] **He Would Not Go In Without the Dog** — `yudhishthira-dog`
 - [ ] **What Kuntī Came to the River to Say** — `kunti-and-karna` · Parent-gated
@@ -160,7 +161,7 @@ Check off a story when the entire per-story checklist is done.
 
 - [x] Record the Full-first rollout order.
 - [x] Save the first six native Full approvals, with durations attached where reported.
-- [ ] Bring all 43 outstanding stories through the per-story checklist.
+- [ ] Bring all 39 outstanding stories through the per-story checklist.
 - [x] Bring Guha’s English Full to six minutes.
 - [ ] Resolve the 32 parent-question count differences flagged by the rollout audit.
 - [ ] Pass `node scripts/locale-parity-gates.mjs --full-catalog` on the release checkout.

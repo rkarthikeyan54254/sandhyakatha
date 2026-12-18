@@ -1,5 +1,5 @@
 {
-  "status": "approved-preparing-release",
+  "status": "live-verified",
   "reviewer": "rama",
   "reviewedOn": "2026-12-18",
   "userStatement": "All four reviewed and approved. Tamil and Hindi Full are six minutes. Fix the order at the lake so Nakula goes first.",
@@ -231,5 +231,153 @@
       "shortOrderCorrected": false,
       "fullTimingReportedOn": "2026-12-18"
     }
-  ]
+  ],
+  "verifiedAt": "2026-12-18T07:50:03+05:30",
+  "releaseCommit": "31492db7a7e3eb5dbdc8c6db2e52b7bd53454a5e",
+  "localChecks": {
+    "build": "passed",
+    "strictContentValidation": "passed",
+    "strictLocaleValidation": "passed without warnings",
+    "testsPassed": 227,
+    "designParity": "passed",
+    "generatedPagesVerified": 12,
+    "fullCatalogAudit": {
+      "newFindings": 0,
+      "releaseStoriesWithFindings": 0,
+      "outstandingStories": 39,
+      "missingNativeFullEditions": 78,
+      "followUpCountDifferences": 32
+    }
+  },
+  "production": {
+    "nativeReaderDocumentsVerified": 8,
+    "lakeRenditionsVerified": 6,
+    "origin": "https://sandhyakatha.com",
+    "commit": "31492db7a7e3eb5dbdc8c6db2e52b7bd53454a5e",
+    "pages": [
+      {
+        "route": "/s/yaksha-lake/",
+        "version": 3,
+        "nakulaFirstInBothRenditions": true,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "96e9ac2255d8bee3dbf1fe6d91476bfe66225682c598debb9d912857cfb75767",
+        "shortSha256": "0014e1b954238b117e445a79d3419fb8ff5ec77c3f58fe0c05963c4f93982909"
+      },
+      {
+        "route": "/s/yaksha-lake/ta/",
+        "version": 3,
+        "nakulaFirstInBothRenditions": true,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "ec53f97e55a0565ad65d612a6a5594304304c7e24532d7cc5fa8fb4e85eb7b6a",
+        "shortSha256": "2f290b4bb717b673071c7cebe742e781bfc9a92d377fcb867b100922d3e241b4"
+      },
+      {
+        "route": "/s/yaksha-lake/hi/",
+        "version": 3,
+        "nakulaFirstInBothRenditions": true,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "4eb77b2dba26dce5826b0471d7b0c979947860f85516bfb33f0fdae563f51a24",
+        "shortSha256": "5b4125ee857c6a544b06aed5b86840b7b860610ffe4ee9185468d56a6a906eda"
+      },
+      {
+        "route": "/s/karna-armour/",
+        "version": 1,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "2dc5de899e1f386c6964a08fc08e93175e99d8c3143d93b945aab161cf147e64",
+        "shortSha256": "b073d423212847c86f9713b20c5197fc87a1ac1bb75b5e8e03fa9072dcf2e795"
+      },
+      {
+        "route": "/s/karna-armour/ta/",
+        "version": 1,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "40f36941e6c622d8b4d6a061db9b15966dec83a7949ce6c911549a2c5a762872",
+        "shortSha256": "24af7fd626253b5411662c0667e284e87548a9abc154937ec62fefad8cda1021"
+      },
+      {
+        "route": "/s/karna-armour/hi/",
+        "version": 1,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "ded305b84ae3f36f59910a1a3f39ef6be8ac42c1e2926820aaadbf81470ee1e6",
+        "shortSha256": "e4fc451b7ec0815097a25e756e37ba177197bf4933b822fdf86cdd3b080070a9"
+      },
+      {
+        "route": "/s/ekalavya-thumb/",
+        "version": 1,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "508b0200db5bfbb63213207a6925f522a1be406f2334595f805f063cdb36188c",
+        "shortSha256": "df68694b05650d58560ff5896de155d42dcf169b48b865d1a43e0aa8d71ab11e"
+      },
+      {
+        "route": "/s/ekalavya-thumb/ta/",
+        "version": 1,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "97c48ca290f12f6d97a95a76beae408e31bc27e3a601dc32fe1fa083546d43cb",
+        "shortSha256": "48c42f6d6c9f6ebb0c2a8cc635a600b9c730acc872baba47d3cb6202b449ebcc"
+      },
+      {
+        "route": "/s/ekalavya-thumb/hi/",
+        "version": 1,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "63aece4f5343d6ea880c8f9cffa401268b4783433024d7022518a5790997ab84",
+        "shortSha256": "072ab0588d8c9906884c1254faca8654f56d6216f2459ade420109110ebdf9f7"
+      },
+      {
+        "route": "/s/abhimanyu-spiral/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 3,
+        "fullSha256": "a90513d0a1557f21d114fd53abff998cdac62638cd24583e3790cdd6325fbe26",
+        "shortSha256": "2fcbb0f7ab2324130a900b3a7c59cc6e81b1535701c38668022eb6b11d2f02fd"
+      },
+      {
+        "route": "/s/abhimanyu-spiral/ta/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "d00f9d6fcfe44a8ae576ccabdd836422efc50739b35716f4789d89be969b63df",
+        "shortSha256": "1f2b17fc4f42e313af04a525cdea5c252b79761d178eae5f69962ef8e6f62a4f"
+      },
+      {
+        "route": "/s/abhimanyu-spiral/hi/",
+        "version": 2,
+        "fullOpen": true,
+        "fullMinutes": 6,
+        "shortSelectable": true,
+        "shortMinutes": 6,
+        "fullSha256": "08568b500de5f0ec50c660d6328d3ae4c6c560a4a25c469936fce053a04d3c13",
+        "shortSha256": "985606be7c0916be4a0067a21fd962aadc11e4f71e03a36a6a77d91561a1d35e"
+      }
+    ]
+  }
 }
