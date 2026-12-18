@@ -122,28 +122,6 @@
       ]
     },
     {
-      "key": "hi-IN/churning-ocean",
-      "sourceDigest": "89ae84af011f435176e447704cb24baa01ec5ddb8ea91c5f964a3ce425bb8898",
-      "editionDigest": "795d9339c462e687a8418fc68e76dea54524ed6780f19aebbea0bca20a7c69c9",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
-      "key": "ta-IN/churning-ocean",
-      "sourceDigest": "89ae84af011f435176e447704cb24baa01ec5ddb8ea91c5f964a3ce425bb8898",
-      "editionDigest": "b187204137ba314cfd1a8e4fcbdf69929b4cd4840995273ef0dacdfd25401001",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
       "key": "ta-IN/devi-messenger",
       "sourceDigest": "591e5044650b872d6800a4e81b30da0e9a8bf1148f6a9b3c57f2e4ee22025552",
       "editionDigest": "71a6fe15694ed990b3d0075ef7dd343e1752bf27132f68197d5e4ca9296fa9bc",
@@ -164,28 +142,6 @@
       "sourceDigest": "c0a9253bedb3420a535a8a6cb8e920968eaedabbbf329b153ec75f21ca02d676",
       "editionDigest": "f0b58ecf8f5af817ca795c9c030fa8afea0e0d4c8eb2f6f0d3c882c00f06fc72",
       "errors": [
-        "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
-      "key": "hi-IN/dhruva-still",
-      "sourceDigest": "5c6a65b6064f108b6879a84a09062dcbdee581e201a2b3faaff9a4b6b39c77af",
-      "editionDigest": "5b2c38326310e7777a745652608f4788b0b837d92f7d5bfc28c1ed794d1fbd81",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
-      "key": "ta-IN/dhruva-still",
-      "sourceDigest": "5c6a65b6064f108b6879a84a09062dcbdee581e201a2b3faaff9a4b6b39c77af",
-      "editionDigest": "95d66cb0f6b2728484875575ed4fc5436c53358d7d0e679095c0f922ffab21a0",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
         "If they ask: follow-up count must match canonical edition"
       ]
     },
@@ -227,28 +183,6 @@
         "rendition keys short must match canonical full,short",
         "nativeReadAloud keys short must match canonical full,short",
         "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "hi-IN/gajendra-lake",
-      "sourceDigest": "d26bdc3f0d094dd50beaee3ab8fcbe9f9ef11e8105c6163dc11be8a33c24aa5d",
-      "editionDigest": "a7dc3d57bec44a3f88d59312654ae3b7ca549e5e18efeebc6e43c263a7467614",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
-      "key": "ta-IN/gajendra-lake",
-      "sourceDigest": "d26bdc3f0d094dd50beaee3ab8fcbe9f9ef11e8105c6163dc11be8a33c24aa5d",
-      "editionDigest": "4123969382d0b0082a5c0ef3aa15a76adae3e6d27528fe7ef31b2e02a3097cfc",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
       ]
     },
     {
@@ -576,28 +510,6 @@
       ]
     },
     {
-      "key": "hi-IN/prahlada-pillar",
-      "sourceDigest": "5902a307b15f424c8b33f74dd87e91d2bfe60671bf0445df9a9b13de2bdbe47f",
-      "editionDigest": "146e10c93b547272fe15cb3ed18a27758844cc25210cf64b3912671d5de695bc",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
-      "key": "ta-IN/prahlada-pillar",
-      "sourceDigest": "5902a307b15f424c8b33f74dd87e91d2bfe60671bf0445df9a9b13de2bdbe47f",
-      "editionDigest": "db1625d99e304933cc590bddfaa36cf87614419db11b8f94a69a85425da98c66",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
       "key": "hi-IN/prithu-earth-cow",
       "sourceDigest": "2d1f0d069344c80dd08cef2b555f3ec3347a872fca837d080270753140918631",
       "editionDigest": "eba87e2ab07f4419d80f0268f834ec901df944b66422909a8f19d005a2640075",
@@ -679,28 +591,6 @@
         "rendition keys short must match canonical full,short",
         "nativeReadAloud keys short must match canonical full,short",
         "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "hi-IN/sudama-poha",
-      "sourceDigest": "657c8e4c4f9858cf0a48779ba9ecd2eef38029aa381a42ad9659cf10ff0f0fbb",
-      "editionDigest": "2069ddf22e976e7f527b1af8686a5cba44577a4b031e483117d25ce750c5bf4f",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
-      "key": "ta-IN/sudama-poha",
-      "sourceDigest": "657c8e4c4f9858cf0a48779ba9ecd2eef38029aa381a42ad9659cf10ff0f0fbb",
-      "editionDigest": "233fcd6a9788b422cc08158de8a7fbdbdb48fd54f80daec57d571f3dfcbdd2c5",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
       ]
     },
     {

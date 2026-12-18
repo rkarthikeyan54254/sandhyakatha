@@ -2,8 +2,8 @@
   "id": "gajendra-lake",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-18",
   "title": "Gajendra Lets Go",
   "tease": "An elephant king fights a crocodile for a thousand years. When his strength fails and his herd cannot free him, he reaches for a different kind of help.",
   "source": {
@@ -268,6 +268,19 @@
   "close": {
     "question": "Why do you think it took Gajendra so long to ask for a different kind of help?",
     "seed": "Sometimes strength is also knowing what your strength cannot do.",
-    "ifTheyAsk": []
+    "ifTheyAsk": [
+      {
+        "q": "Why didn’t Gajendra ask for help at once?",
+        "a": "He had great strength, and the other elephants tried to pull him free. When their efforts could no longer loosen the crocodile’s grip, he remembered his prayer and turned to Nārāyaṇa."
+      },
+      {
+        "q": "Why did Gajendra lift a lotus?",
+        "a": "When he saw Nārāyaṇa on Garuḍa, Gajendra was still held by the crocodile. He managed to lift a lotus with his trunk and offered it as he greeted Nārāyaṇa."
+      },
+      {
+        "q": "Who was the crocodile?",
+        "a": "The next chapter says he was Hūhū, a gandharva who had been cursed to live as a crocodile. The curse ended when Nārāyaṇa freed Gajendra."
+      }
+    ]
   }
 }

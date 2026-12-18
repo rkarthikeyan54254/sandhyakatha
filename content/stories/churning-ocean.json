@@ -2,8 +2,8 @@
   "id": "churning-ocean",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-18",
   "title": "Whoever Drinks the Poison First",
   "tease": "Gods and asuras churn the ocean for nectar. The first great thing that rises is a poison spreading fast enough to threaten everyone.",
   "source": {
@@ -248,6 +248,19 @@
   "close": {
     "question": "Why do you think the story makes the poison come before the nectar?",
     "seed": "Sometimes the first result of a big effort is the problem that has to be handled before anyone gets the reward.",
-    "ifTheyAsk": []
+    "ifTheyAsk": [
+      {
+        "q": "Why did the poison come first?",
+        "a": "The Bhāgavata gives us the order. The churning brings up the poison first, and the danger has to be dealt with before anyone can get to the nectar."
+      },
+      {
+        "q": "Why did Śiva drink the poison?",
+        "a": "Śiva tells Bhavānī that someone with the power to help should protect living beings in danger. She knows what he can bear and agrees. He gathers the poison and drinks it."
+      },
+      {
+        "q": "Did all the poison stay with Śiva?",
+        "a": "It left a blue mark on his throat. A little fell from his hand, and the Bhāgavata links those drops with venomous creatures and poisonous plants."
+      }
+    ]
   }
 }

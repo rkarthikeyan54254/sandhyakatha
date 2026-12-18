@@ -2,8 +2,8 @@
   "id": "prahlada-pillar",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-18",
   "title": "Prahlāda and the Pillar",
   "tease": "A boy keeps giving the answer his father forbids. At last the king points to a pillar and asks whether the power Prahlāda trusts is inside that too.",
   "source": {
@@ -267,6 +267,19 @@
   "close": {
     "question": "What makes telling the truth different when the person asking has already decided what answer is allowed?",
     "seed": "Prahlāda’s courage is not that he likes arguing; it is that fear does not make him replace his answer.",
-    "ifTheyAsk": []
+    "ifTheyAsk": [
+      {
+        "q": "Why was Hiraṇyakaśipu so angry with his son?",
+        "a": "He expected Prahlāda to repeat the lessons he had been sent to learn. Prahlāda kept speaking about devotion to Viṣṇu. His father tried to punish him for giving that answer."
+      },
+      {
+        "q": "How did Nṛsiṃha get past the conditions of the boon?",
+        "a": "Nṛsiṃha had the face of a lion and a human body. He held the king on his lap at the doorway and used his claws. The boon also covered day and night, and popular tellings place the scene at twilight."
+      },
+      {
+        "q": "Was Viṣṇu really in the pillar?",
+        "a": "Prahlāda says that Viṣṇu is everywhere. Hiraṇyakaśipu strikes the pillar, and Nṛsiṃha comes out of it. That is how the Bhāgavata shows Prahlāda’s answer in the story."
+      }
+    ]
   }
 }

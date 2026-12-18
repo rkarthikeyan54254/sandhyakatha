@@ -2,8 +2,8 @@
   "id": "sudama-poha",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-18",
   "title": "Sudāmā's Handful of Rice",
   "tease": "His wife borrows four handfuls of flattened rice for him to take to an old schoolfriend. He carries it to Dvārakā and still cannot bring himself to ask for help.",
   "source": {
@@ -273,6 +273,19 @@
   "close": {
     "question": "Why do you think Sudāmā could carry a gift all that way but still could not ask his friend for help?",
     "seed": "Needing help and being able to say that you need it are two different things.",
-    "ifTheyAsk": []
+    "ifTheyAsk": [
+      {
+        "q": "Did Sudāmā ever ask Kṛṣṇa for money?",
+        "a": "He left without asking for wealth. He was glad to have seen his friend and to have been welcomed so warmly. He discovered what had changed only when he got home."
+      },
+      {
+        "q": "Where did the four handfuls of flattened rice come from?",
+        "a": "Sudāmā’s wife asked the neighbours for them. She tied the rice in an old cloth so he could carry a gift to his friend."
+      },
+      {
+        "q": "What had changed when Sudāmā got home?",
+        "a": "A fine house and gardens stood where his family had lived in poverty. Sudāmā understood that Kṛṣṇa had helped him without being asked."
+      }
+    ]
   }
 }

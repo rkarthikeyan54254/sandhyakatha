@@ -82,6 +82,10 @@ All twelve pages open on the six-minute Full and offer Short. The Tamil and Hind
 
 All twelve public pages open on the six-minute Full and offer Short. For Kuntī and Karṇa, the 14+ parent note comes first in all three languages. After consent, Full opens and Short is selectable. [Production verification](evidence/mahabharata-embassy-to-svayamvara-release-2026-12-18.json) · [Source notes](evidence/mahabharata-embassy-to-svayamvara-sources-2026-12-18.md)
 
+## Approved for the next release
+
+The Tamil and Hindi Full tellings for Dhruva, Gajendra, Sudāmā, the churning of the ocean, and Prahlāda are approved at six minutes. The parent questions match in all three languages. Short stays available. Counts will advance after live verification. [Release record](evidence/bhagavata-dhruva-to-prahlada-release-2026-12-18.json) · [Source notes](evidence/bhagavata-dhruva-to-prahlada-sources-2026-12-18.md)
+
 ## Checklist for each story
 
 - [ ] Confirm the canonical claims and the English Full. Preserve approved tellings that already meet the requirements.

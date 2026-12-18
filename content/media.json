@@ -140,7 +140,7 @@
     },
     "dhruva-still": {
       "canonStatus": "published",
-      "storyVersion": 2,
+      "storyVersion": 3,
       "image": {
         "status": "approved",
         "type": "illustration",
@@ -157,7 +157,7 @@
     },
     "gajendra-lake": {
       "canonStatus": "published",
-      "storyVersion": 2,
+      "storyVersion": 3,
       "image": {
         "status": "approved",
         "type": "illustration",
@@ -174,7 +174,7 @@
     },
     "churning-ocean": {
       "canonStatus": "published",
-      "storyVersion": 2,
+      "storyVersion": 3,
       "image": {
         "status": "approved",
         "type": "illustration",
@@ -225,7 +225,7 @@
     },
     "prahlada-pillar": {
       "canonStatus": "published",
-      "storyVersion": 2,
+      "storyVersion": 3,
       "image": {
         "status": "approved",
         "type": "illustration",
@@ -378,7 +378,7 @@
     },
     "sudama-poha": {
       "canonStatus": "published",
-      "storyVersion": 2,
+      "storyVersion": 3,
       "image": {
         "status": "approved",
         "type": "illustration",

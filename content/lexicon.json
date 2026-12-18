@@ -4353,5 +4353,70 @@
     "aliases": [
       "Varuna"
     ]
+  },
+  "Madhuvana": {
+    "id": "madhuvana",
+    "native": {
+      "deva": "मधुवन",
+      "taml": "மதுவனம்"
+    },
+    "say": "MUH-dhoo-vuh-nuh",
+    "kind": "place",
+    "gloss": "The forest by the Yamunā where Nārada sends Dhruva to worship Viṣṇu.",
+    "aliases": [
+      "Madhuvan"
+    ]
+  },
+  "Indradyumna": {
+    "id": "indradyumna",
+    "native": {
+      "deva": "इन्द्रद्युम्न",
+      "taml": "இந்திரத்யும்னன்"
+    },
+    "say": "IN-druh-DYOOM-nuh",
+    "kind": "person",
+    "gloss": "The king who was born as Gajendra and remembered his earlier worship when he was in danger.",
+    "aliases": [
+      "Indradyumn"
+    ]
+  },
+  "Hūhū": {
+    "id": "huhu-gandharva",
+    "native": {
+      "deva": "हूहू",
+      "taml": "ஹூஹூ"
+    },
+    "say": "HOO-hoo",
+    "kind": "being",
+    "gloss": "The gandharva who became a crocodile and was released during Gajendra’s rescue.",
+    "aliases": [
+      "Huhu"
+    ]
+  },
+  "Agastya": {
+    "id": "agastya",
+    "native": {
+      "deva": "अगस्त्य",
+      "taml": "அகத்தியர்"
+    },
+    "say": "uh-GUS-tyuh",
+    "kind": "person",
+    "gloss": "The sage who encountered Indradyumna meditating in the Malaya hills.",
+    "aliases": [
+      "Agathiyar"
+    ]
+  },
+  "hālāhala": {
+    "id": "halahala",
+    "native": {
+      "deva": "हालाहल",
+      "taml": "ஹாலாஹலம்"
+    },
+    "say": "HA-laa-huh-luh",
+    "kind": "term",
+    "gloss": "The poison that rises from the Ocean of Milk before the nectar.",
+    "aliases": [
+      "halahala"
+    ]
   }
 }

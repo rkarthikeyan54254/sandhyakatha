@@ -2,8 +2,8 @@
   "id": "dhruva-still",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-18",
   "title": "Dhruva Stands Still",
   "tease": "He is told he cannot sit on his father's lap. He is five. He walks into the forest instead, and is promised a fixed place among the stars.",
   "source": {
@@ -241,6 +241,19 @@
   "close": {
     "question": "What do you think Dhruva was really looking for when he left home?",
     "seed": "He began from hurt, but he refused to let the hurt decide how small his world would be.",
-    "ifTheyAsk": []
+    "ifTheyAsk": [
+      {
+        "q": "Why did Dhruva go into the forest when he was so young?",
+        "a": "Being turned away from his father’s lap hurt him deeply. His mother told him to turn toward Viṣṇu. Nārada first urged him to go home, then showed him how to worship when he saw how determined Dhruva was."
+      },
+      {
+        "q": "Was Dhruva just angry when he set out?",
+        "a": "He was hurt, and he wanted a place greater than any of his ancestors had held. After seeing Viṣṇu, he looked back and felt how small that first wish had been."
+      },
+      {
+        "q": "Did Dhruva become the pole star right away?",
+        "a": "He went home first. His father welcomed him back, and Dhruva lived and ruled before reaching the fixed place in the sky."
+      }
+    ]
   }
 }
