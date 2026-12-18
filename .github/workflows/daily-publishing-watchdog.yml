@@ -1,0 +1,53 @@
+name: Daily publishing coverage
+
+on:
+  schedule:
+    - cron: '25 15 * * *'
+    - cron: '58 17 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/daily-publishing-watchdog.yml
+      - studio/ops/daily-publishing/watchdog/check.py
+
+permissions:
+  contents: read
+
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    outputs:
+      finished: ${{ steps.horizon.outputs.finished }}
+    steps:
+      - id: horizon
+        name: Check the last publishing date
+        run: |
+          if [[ "$(TZ=Asia/Kolkata date +%F)" > "2028-01-01" ]]; then
+            echo "finished=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.horizon.outputs.finished != 'true'
+        with:
+          sparse-checkout: studio/ops/daily-publishing/watchdog
+          persist-credentials: false
+      - name: Check receipt mirrors
+        if: steps.horizon.outputs.finished != 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 studio/ops/daily-publishing/watchdog/check.py
+
+  retire:
+    needs: coverage
+    if: needs.coverage.outputs.finished == 'true'
+    permissions:
+      actions: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: End the completed 2027 schedule
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow disable daily-publishing-watchdog.yml
