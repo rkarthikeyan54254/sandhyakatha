@@ -92,6 +92,10 @@ All twelve public pages open on the six-minute Full and offer Short. For Kuntī 
 
 All fifteen pages open on the six-minute Full and offer Short. Each story has the same three parent-question topics and order across English, Tamil, and Hindi. The reader files carry the same questions and answers as their public pages. [Production verification](evidence/bhagavata-dhruva-to-prahlada-release-2026-12-18.json) · [Source notes](evidence/bhagavata-dhruva-to-prahlada-sources-2026-12-18.md)
 
+## Approved for the next release
+
+The Tamil and Hindi Full tellings for Bharata, Rantideva, Mārkaṇḍeya, Pṛthu, and Naraka are approved at six minutes. The parent questions are aligned and Naraka’s source variants are documented. Counts will advance after live verification. [Release record](evidence/bhagavata-bharata-to-naraka-release-2026-12-18.json) · [Source notes](evidence/bhagavata-bharata-to-naraka-sources-2026-12-18.md)
+
 ## Checklist for each story
 
 - [ ] Confirm the canonical claims and the English Full. Preserve approved tellings that already meet the requirements.

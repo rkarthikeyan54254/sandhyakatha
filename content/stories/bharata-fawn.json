@@ -2,8 +2,8 @@
   "id": "bharata-fawn",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-18",
   "title": "Bharata and the Fawn",
   "tease": "A king gives away his kingdom to live quietly in the forest. Then one frightened fawn begins to occupy more of his mind than the renunciation ever did.",
   "source": {
@@ -270,6 +270,15 @@
   "close": {
     "question": "How can something good like caring for a helpless creature slowly become a problem?",
     "seed": "The story does not say kindness is bad. It says even kindness can become attachment if it takes over the whole mind.",
-    "ifTheyAsk": []
+    "ifTheyAsk": [
+      {
+        "q": "Should Bharata have rescued the fawn?",
+        "a": "Yes. The fawn needed help, and Bharata saved it. Later, his worry about the deer began to fill the time and attention he had given to his own practice. That is where the story turns."
+      },
+      {
+        "q": "Was Bharata really born as a deer in the story?",
+        "a": "That is how the Bhāgavata tells it. Even as a deer, Bharata remembers his earlier life and understands how his attachment shaped this birth."
+      }
+    ]
   }
 }

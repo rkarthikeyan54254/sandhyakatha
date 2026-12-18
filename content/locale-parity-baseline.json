@@ -44,28 +44,6 @@
       ]
     },
     {
-      "key": "hi-IN/bharata-fawn",
-      "sourceDigest": "e1f87d8fea26f5eee88f151fbf6fd6b8263eef17f692ae7895ea936da571495d",
-      "editionDigest": "2c84a20fdd097cd966ae4f91e25139a584898914f52556bc5588275cfb8e3276",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
-      "key": "ta-IN/bharata-fawn",
-      "sourceDigest": "e1f87d8fea26f5eee88f151fbf6fd6b8263eef17f692ae7895ea936da571495d",
-      "editionDigest": "4cc79b23fd8788708b448a49fa3382f39ca4d64eb169d03ed5cd190b4058a235",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
       "key": "hi-IN/bhrigu-vishnu",
       "sourceDigest": "916d5308c30633c923edc5dc79b8a7a8848e0b13edf3d4f9b6f9dad78294603e",
       "editionDigest": "c355d55fcbfa8b88c8a980059a2e12cb49def31c37499361a88529a37696e445",
@@ -408,26 +386,6 @@
       ]
     },
     {
-      "key": "hi-IN/markandeya-leaf",
-      "sourceDigest": "9cfed3ec9af2a0883a3f923a14390d02f2070f6f4e7e35e7dfbbc06a6a838137",
-      "editionDigest": "0da3658aec6e7dc2ea6a1b016d320ee1599ba5350d186b651f43ed1493fcf44e",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/markandeya-leaf",
-      "sourceDigest": "9cfed3ec9af2a0883a3f923a14390d02f2070f6f4e7e35e7dfbbc06a6a838137",
-      "editionDigest": "9d24f50807d70f95145ce866e07545731977ec609a61bde0971fcf0bba87720f",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
       "key": "hi-IN/nachiketa-three-nights",
       "sourceDigest": "7533c3f8fda357dd1c891d1b06f2e4cd922378036a40fad2520ff8dabe44272f",
       "editionDigest": "4ca0029302ed9b5c37947f6fae53005dc5741ada0200875d215282a66368f1ef",
@@ -447,26 +405,6 @@
         "nativeReadAloud keys short must match canonical full,short",
         "short: measured 360s rounds to 6 min; canonical promises 3 min",
         "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
-      "key": "hi-IN/narakasura",
-      "sourceDigest": "f8ddef4e6b7ec8d5e760bfb5f8cc310ac562a15f615b3a755db4cb29ab87c68f",
-      "editionDigest": "41a1ed625bee660c21651f952ac5fc02b9f854ee7007e641d16ab7f4e56463bd",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "ta-IN/narakasura",
-      "sourceDigest": "f8ddef4e6b7ec8d5e760bfb5f8cc310ac562a15f615b3a755db4cb29ab87c68f",
-      "editionDigest": "38634b2b57e4fc41c24f51f8595a6e29f3e3c5094622ba082c5ece4ac1e3a57c",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min"
       ]
     },
     {
@@ -507,50 +445,6 @@
         "rendition keys short must match canonical full,short",
         "nativeReadAloud keys short must match canonical full,short",
         "short: measured 360s rounds to 6 min; canonical promises 3 min"
-      ]
-    },
-    {
-      "key": "hi-IN/prithu-earth-cow",
-      "sourceDigest": "2d1f0d069344c80dd08cef2b555f3ec3347a872fca837d080270753140918631",
-      "editionDigest": "eba87e2ab07f4419d80f0268f834ec901df944b66422909a8f19d005a2640075",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
-      "key": "ta-IN/prithu-earth-cow",
-      "sourceDigest": "2d1f0d069344c80dd08cef2b555f3ec3347a872fca837d080270753140918631",
-      "editionDigest": "91e92485fe2161de4759750faf90913d9031d6dbda97ee49538b863950bd0321",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
-      "key": "hi-IN/rantideva-water",
-      "sourceDigest": "755b8904a851966bebf7df96d9bf28321f548915304890e171cb5a0a8aef3767",
-      "editionDigest": "d88c592fc9ecf53f4e5fdbca3f67bce1ae6d1805fda817d1b6f6a1f3194644c5",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
-      ]
-    },
-    {
-      "key": "ta-IN/rantideva-water",
-      "sourceDigest": "755b8904a851966bebf7df96d9bf28321f548915304890e171cb5a0a8aef3767",
-      "editionDigest": "ecd92319574963184ba625f41cb05a07d11e391364e9aa42830f3366ad51b763",
-      "errors": [
-        "rendition keys short must match canonical full,short",
-        "nativeReadAloud keys short must match canonical full,short",
-        "short: measured 360s rounds to 6 min; canonical promises 3 min",
-        "If they ask: follow-up count must match canonical edition"
       ]
     },
     {

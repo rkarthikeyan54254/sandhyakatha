@@ -2,8 +2,8 @@
   "id": "narakasura",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-18",
   "title": "The Morning After Naraka",
   "tease": "He asks for one thing as he dies: that the day be kept as a festival rather than as his defeat. He gets it, and people still keep it.",
   "source": {
@@ -12,10 +12,11 @@
     "work": "Bhāgavata Purāṇa",
     "locus": "Skandha 10, chapter 59",
     "stability": "variant",
-    "traditionNote": "The Bhāgavata gives the war, Satyabhāmā's hand and the women brought out of his house. The dying request — lamps rather than mourning — is the festival's own story. It is why the fourteenth of the dark fortnight is called Naraka Chaturdaśī, and why in the south that day, not the new moon after it, is Deepavali.",
+    "traditionNote": "Bhāgavata 10.59 gives Kṛṣṇa the final blow and grants Bhūmi’s grandson protection. The English telling follows a regional account in which Satyabhāmā strikes the last blow. Tagare prints the enthronement in an additional verse, 32(A). The request for lamps belongs to Naraka Chaturdaśī tradition.",
     "checkedAgainst": [
-      "Bhāgavata Purāṇa, Skandha 10 — Tagare trans. (Motilal Banarsidass)",
-      "Viṣṇu Purāṇa, Book 5 — Wilson trans."
+      "Bhāgavata Purāṇa 10.59 — Sanskrit and verse-by-verse translation",
+      "Bhāgavata Purāṇa, Skandha 10 — Tagare, including the Padaratnāvalī reading at 10.59.32(A)",
+      "Viṣṇu Purāṇa, Book 5, chapter 29 — Wilson trans."
     ],
     "sourcing": [
       {
@@ -27,52 +28,62 @@
         "locus": "Bhāgavata 10.59.2–4"
       },
       {
-        "claim": "Kṛṣṇa cuts through the fortifications before reaching the city",
-        "locus": "Bhāgavata 10.59.5–9"
+        "claim": "Kṛṣṇa breaks the fortifications and defeats Mura before fighting Naraka.",
+        "locus": "Bhāgavata 10.59.4–11"
       },
       {
-        "claim": "The kingdom is given to Naraka's son at his mother's asking",
-        "locus": "Bhāgavata 10.59.25–27"
+        "claim": "Kṛṣṇa grants safety to Naraka’s son. An additional verse in the Padaratnāvalī reading says Kṛṣṇa restores him to his hereditary throne.",
+        "locus": "Bhāgavata 10.59.31–32; Tagare 10.59.32(A)"
       },
       {
-        "claim": "The earrings are returned to Aditi",
-        "locus": "Bhāgavata 10.59.38–40"
+        "claim": "Kṛṣṇa and Satyabhāmā return Aditi’s earrings.",
+        "locus": "Bhāgavata 10.59.38"
       },
       {
-        "claim": "Kṛṣṇa goes against him with Satyabhāmā",
-        "locus": "Bhāgavata 10.59.2"
+        "claim": "Kṛṣṇa goes to Prāgjyotiṣa with Satyabhāmā on Garuḍa.",
+        "locus": "Bhāgavata 10.59.2–3"
       },
       {
-        "claim": "Satyabhāmā is on the field and it is her hand at the end",
-        "locus": "Bhāgavata 10.59; and the tradition that follows it"
+        "claim": "Bhāgavata 10.59.21 gives Kṛṣṇa the final blow with his discus. Some regional tellings give Satyabhāmā the decisive blow.",
+        "locus": "Bhāgavata 10.59.21; regional and festival retellings"
       },
       {
-        "claim": "Sixteen thousand one hundred women are found held in his house and are freed",
-        "locus": "Bhāgavata 10.59.33–34"
+        "claim": "Kṛṣṇa finds and frees the captive women. Bhāgavata 10.59.33 counts sixteen thousand. The Viṣṇu Purāṇa counts sixteen thousand one hundred.",
+        "locus": "Bhāgavata 10.59.33–36; Viṣṇu Purāṇa 5.29.31"
       },
       {
-        "claim": "Kṛṣṇa marries them rather than leave them unplaceable in that society",
-        "locus": "Bhāgavata 10.59.42–45"
+        "claim": "The women choose Kṛṣṇa as their husband. He sends them to Dvārakā and later marries them.",
+        "locus": "Bhāgavata 10.59.34–36, 42–43"
       },
       {
-        "claim": "Naraka's mother is the earth, and she asks for his son to be spared",
-        "locus": "Bhāgavata 10.59.25–27"
+        "claim": "Bhūmi is Naraka’s mother. She asks Kṛṣṇa to protect her grandson.",
+        "locus": "Bhāgavata 10.59.23, 31–32"
       },
       {
-        "claim": "The dying request that the day be a festival is tradition, not a verse of the Bhāgavata",
+        "claim": "The story of Naraka asking for lamps and rejoicing belongs to Naraka Chaturdaśī festival tradition.",
         "locus": "Living tradition; Naraka Chaturdaśī"
       }
     ],
     "variants": [
       {
-        "differs": "Whose hand it is",
-        "tellings": "The Bhāgavata puts Satyabhāmā on the field and the tradition around it is firm that she strikes the blow, because a boon protected Naraka from Kṛṣṇa. Some retellings quietly give the whole thing to Kṛṣṇa.",
-        "weTell": "Hers, because the text put her there and the reason is the interesting part."
+        "differs": "Who strikes the final blow",
+        "tellings": "Bhāgavata 10.59.21 gives Kṛṣṇa the final blow. Some regional festival tellings give it to Satyabhāmā.",
+        "weTell": "The English tellings and the existing native Shorts keep Satyabhāmā’s role from regional tradition. The native Full tellings follow the Bhāgavata’s account of the battle."
+      },
+      {
+        "differs": "What happens to Naraka’s son",
+        "tellings": "Bhāgavata 10.59.31–32 gives Bhūmi’s grandson protection. The Padaratnāvalī reading printed by Tagare at 32(A) adds the enthronement.",
+        "weTell": "The native Full tellings stay with the grant of safety. The English Full and native Shorts include the enthronement from the additional reading."
+      },
+      {
+        "differs": "How many women are freed",
+        "tellings": "Bhāgavata 10.59.33 counts sixteen thousand. The Viṣṇu Purāṇa and Tagare’s translation note the reading with a further hundred.",
+        "weTell": "The native Full tellings say thousands. The English tellings and inherited native Shorts carry the two counts."
       },
       {
         "differs": "The dying request",
-        "tellings": "The Bhāgavata does not have it. It is the standard explanation of why the fourteenth night is lamps rather than mourning, and it is told everywhere the festival is kept.",
-        "weTell": "The request, marked as the festival's story rather than the book's."
+        "tellings": "The request for lamps and rejoicing is part of Naraka Chaturdaśī festival tradition.",
+        "weTell": "The festival ending names the tradition as it introduces the request."
       }
     ],
     "reviewedBy": "rama",
@@ -321,16 +332,16 @@
     "seed": "How a day gets remembered is sometimes the last thing anybody can choose.",
     "ifTheyAsk": [
       {
-        "q": "Why did Kṛṣṇa marry sixteen thousand women?",
-        "a": "Not for love, and the book does not pretend otherwise. In that world a woman who had been in Naraka's house could not go home — her family would not have taken her, and she would have had no standing anywhere. Marriage was the only arrangement that gave her one. It is worth saying plainly to an older child that this is a solution to an injustice, not a happy ending, and that the injustice is the part to be angry about."
+        "q": "Why did Kṛṣṇa marry the women who had been held by Naraka?",
+        "a": "The Bhāgavata says the women chose Kṛṣṇa as their husband. He arranged for them to go to Dvārakā before marrying them. Alongside the question of where they could live after captivity, the Purāṇa gives the women a choice of their own."
       },
       {
-        "q": "Is the last bit really in the book?",
-        "a": "No, and that is worth knowing. The Bhāgavata has the war, the earrings, the women and his mother. The dying request — lamps rather than mourning — is the festival's own story, told wherever Naraka Chaturdaśī is kept, rather than a verse anyone can point at. It is the reason the day has the shape it has, and it arrived after the book did."
+        "q": "Is Naraka’s request for lamps in the Bhāgavata?",
+        "a": "The chapter tells of the battle, the captives, the return of Aditi’s earrings and Bhūmi’s plea for her grandson. Naraka’s request for lamps belongs to the festival traditions of Naraka Chaturdaśī."
       },
       {
-        "q": "Why do people say Diwali is about Rāma, then?",
-        "a": "Because two stories settled on the same few nights, and where you grew up decides which one you were told. In the south the festival is the fourteenth — Naraka Chaturdaśī, kept before sunrise with an oil bath — and Naraka is the story. Further north the big night is the new moon after it, and the story is Rāma coming home, with Lakṣmī. Neither is a corruption of the other. And they are genuinely an age apart: Rāma belongs to the Tretā Yuga and Kṛṣṇa to the Dvāpara, landing on adjoining nights of the same month. Whether the festival gathered them because the dates matched, or the dates are remembered that way because it gathered them, nobody can say."
+        "q": "Why is Diwali also linked to Rāma’s return?",
+        "a": "Different communities tell different stories over the festival days. Many families celebrate Naraka Chaturdaśī before dawn, remembering Naraka’s defeat. Many others tell of Rāma’s homecoming and honour Lakṣmī on the new moon."
       }
     ]
   }

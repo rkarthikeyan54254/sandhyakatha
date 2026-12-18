@@ -2,8 +2,8 @@
   "id": "rantideva-water",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-18",
   "title": "Rantideva Gives Away the Water",
   "tease": "After long hunger, food finally arrives. So does a line of guests. The last thing left is a single drink of water.",
   "source": {
@@ -306,6 +306,19 @@
   "close": {
     "question": "Why does the story save the water for the very end?",
     "seed": "The hardest test is often not the first generous act, but the last one, when almost nothing remains.",
-    "ifTheyAsk": []
+    "ifTheyAsk": [
+      {
+        "q": "Why did Rantideva give away the last of the water?",
+        "a": "He tells us in his prayer. He wants the suffering of living beings to ease. He is terribly thirsty himself, and he sees that the man in front of him needs the water too."
+      },
+      {
+        "q": "Why does the story tell us the guests’ social identities?",
+        "a": "The guests come from different places in the social order of the story. Rantideva offers the same respect to each of them, even as the food and water run out."
+      },
+      {
+        "q": "Did Rantideva know that his guests were gods?",
+        "a": "They reveal themselves only after he has shared what he has. When the last guest asks for water, Rantideva sees someone who is thirsty."
+      }
+    ]
   }
 }

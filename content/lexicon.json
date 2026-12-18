@@ -4418,5 +4418,40 @@
     "aliases": [
       "halahala"
     ]
+  },
+  "Aditi": {
+    "id": "aditi",
+    "native": {
+      "deva": "अदिति",
+      "taml": "அதிதி"
+    },
+    "say": "UH-di-ti",
+    "kind": "deity",
+    "gloss": "Indra’s mother. Kṛṣṇa and Satyabhāmā return the earrings taken from her by Naraka.",
+    "aliases": []
+  },
+  "Prāgjyotiṣa": {
+    "id": "pragjyotisha",
+    "native": {
+      "deva": "प्राग्ज्योतिष",
+      "taml": "பிராக்ஜ்யோதிஷம்"
+    },
+    "say": "PRAAG-jyo-ti-shuh",
+    "kind": "place",
+    "gloss": "The fortified city ruled by Naraka in the Bhāgavata Purāṇa.",
+    "aliases": [
+      "Pragjyotisha"
+    ]
+  },
+  "Mura": {
+    "id": "mura-naraka",
+    "native": {
+      "deva": "मुर",
+      "taml": "முரன்"
+    },
+    "say": "MOO-ruh",
+    "kind": "being",
+    "gloss": "The five-headed guardian who rises from the water when Kṛṣṇa sounds his conch at Naraka’s city.",
+    "aliases": []
   }
 }

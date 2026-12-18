@@ -1,0 +1,330 @@
+{
+  "status": "approved-preparing-release",
+  "reviewer": "rama",
+  "reviewedOn": "2026-12-18",
+  "userStatement": "All five reviewed and approved. Tamil and Hindi Full are six minutes. Align the parent questions and fix the Naraka source notes.",
+  "reviewPacketSha256": "db3348955b491b5c2217df6ce2be6d24ac0aadc91ba45f4350c858bc0d3779ab",
+  "reviewedSourceNotesSha256": "69e9dfda763758dcc7c8f205f5d55cd753725f96aa7a14d522c6ce5c561383dd",
+  "baselineCommit": "0736fce6d6f28527b6145305ba8d589f2fc662d8",
+  "sourceNotes": "studio/locale-parity/evidence/bhagavata-bharata-to-naraka-sources-2026-12-18.md",
+  "fullTimingPrecision": "Reported in whole minutes for Tamil and Hindi.",
+  "englishNarrationPreserved": true,
+  "parentQuestionUpdate": {
+    "englishQuestionsAdded": 8,
+    "questionsPerStory": {
+      "bharata-fawn": 2,
+      "rantideva-water": 3,
+      "markandeya-leaf": 3,
+      "prithu-earth-cow": 3,
+      "narakasura": 3
+    },
+    "nativeClarifications": [
+      "markandeya-leaf",
+      "narakasura"
+    ]
+  },
+  "sourceCorrection": {
+    "storyId": "narakasura",
+    "scope": "Battle attributions, variant enthronement verse, captive counts, and festival lamp tradition."
+  },
+  "nativeShorts": "The existing Short text, timing, and review records are retained. The ten exact Short seals cover the existing time-label differences.",
+  "canonical": [
+    {
+      "storyId": "bharata-fawn",
+      "version": 3,
+      "sourcePin": "a13ed23608243c7b0a97e6be55a567d114261785",
+      "previousSourcePin": "feca98965f085a30ce53ca889b0aaf06fdca07b3",
+      "parentGated": false,
+      "parentQuestionsSha256": "ea6eb440dee7c8ddd61bd17e71e941891491f6dc6412968701993b8b3ca2af90",
+      "parentQuestionCount": 2,
+      "shortSha256": "af9cd24625b654736afe30c57a34773405bbb9c9f3b50a3eddcd54279a9974a2",
+      "fullSha256": "9b59c664fb60c8b8df8d9d01517e6f2bdb4a1acaad29a83075da11afa67880c5",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "rantideva-water",
+      "version": 3,
+      "sourcePin": "a3c26a4c857fb93b942ae4728e75d7786ad63205",
+      "previousSourcePin": "61f7bb549421dd338ddac6d96c6072c9954f2911",
+      "parentGated": false,
+      "parentQuestionsSha256": "10f630f4e85344652d5c77ae57be0ff407a5f92a1ce2b23b662aae7229621730",
+      "parentQuestionCount": 3,
+      "shortSha256": "7a452b252bc7df0f38c20028c7836a20cdfef5414e125c98d4b4cd56fd21a0cb",
+      "fullSha256": "565a3f5b2865b9711309cea21821195e9c85c1b0fe23c733f641473421c0cc7b",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "markandeya-leaf",
+      "version": 2,
+      "sourcePin": "66e245c485599fc0b684c3570aa0f3b663236ce0",
+      "previousSourcePin": "18cec91a790ca0b4e13d0aeb470452f41cfd2791",
+      "parentGated": false,
+      "parentQuestionsSha256": "747178f753af6d1b8a587ba1714b561781cf808cf1cb7a04f31f3624a7973336",
+      "parentQuestionCount": 3,
+      "shortSha256": "0c14262a09e4c0081e53f056275c399f24557839bb5b0bd8a04f401ced07d1b4",
+      "fullSha256": "efdfd84be52515fa674e49a887f710d83b04a8eb2b12665a283fa505439295cf",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "prithu-earth-cow",
+      "version": 3,
+      "sourcePin": "6f0217e358e8b88d3b5205b7dc2a578bbc6e9474",
+      "previousSourcePin": "4ccd7dc287546cc424a837cef6342ecfcc1d4b67",
+      "parentGated": false,
+      "parentQuestionsSha256": "d4db915e2961b37d9a08bd7fbcf471d49f7e45abc0cc44d81bb9cf38660ccf40",
+      "parentQuestionCount": 3,
+      "shortSha256": "21be154bd4aba37f31486364f951f86a6b19ccb11cbff5887aa450a60796416e",
+      "fullSha256": "6df872ba71ce7a4e1731e23db395ad8129263e25bb31eea53d22e4f425aadbab",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    },
+    {
+      "storyId": "narakasura",
+      "version": 3,
+      "sourcePin": "e87d717c38bdd47bf09620e0fe5d07c0d53d20e3",
+      "previousSourcePin": "19fbba49f64f6b816e121171eddae4d733e8d584",
+      "parentGated": false,
+      "parentQuestionsSha256": "c391beda8ab6d353c0ea2d36088cc60a93bf5f2136961d7b0aff607f2c9d851e",
+      "parentQuestionCount": 3,
+      "shortSha256": "b102093dbf6647bb1f1e41c4eaff72a214781aa026c9e1cdfd9977491db23833",
+      "fullSha256": "36b1799c89ef4ce1d8af959498d1f74b3697cdd2743b9da5a976c73898cfb1ec",
+      "shortMinutes": 3,
+      "fullMinutes": 6
+    }
+  ],
+  "editions": [
+    {
+      "storyId": "bharata-fawn",
+      "locale": "ta-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "a13ed23608243c7b0a97e6be55a567d114261785",
+      "parentGated": false,
+      "parentQuestionsSha256": "9bc09a36416a9a9b22e19f49aaacad8de8fb5715cc20cb6b394928da818f0e63",
+      "parentQuestionCount": 2,
+      "reviewedSha256": "d0690d30464c270abfe23fd25c90f9ab2cccb9c5abf8ab88f1b4f7c5ffdf495c",
+      "lockedEditionHash": "faf6c508817d9bdb",
+      "shortSha256": "63299f4b0ca6f11cd11546773cba6491b390ec09426888ca5d69b5e089ea4344",
+      "fullSha256": "5cacc6aa198566fa9e9daeee46b4afe4576d9753d242e15d9e25071754f45016",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "bharata-fawn",
+      "locale": "hi-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "a13ed23608243c7b0a97e6be55a567d114261785",
+      "parentGated": false,
+      "parentQuestionsSha256": "0110fad72eabc7b713ce87ffb3c8dbd4605d740df4160d7528f3ab66fc171784",
+      "parentQuestionCount": 2,
+      "reviewedSha256": "a6613e0cb30190a103d5b95720bbf8d123e92bd89c36a7cc9a9c4b51e8c93072",
+      "lockedEditionHash": "7479359b95826b7b",
+      "shortSha256": "04af889a46ea9a6a592ed18e5c5c28623f003afa0175f65bdd2f9d3815f942ba",
+      "fullSha256": "7cfe3ee26a254cbadd92ee17d8d9abb1516e636ae98a97684a58649c89a69afe",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "rantideva-water",
+      "locale": "ta-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "a3c26a4c857fb93b942ae4728e75d7786ad63205",
+      "parentGated": false,
+      "parentQuestionsSha256": "31aa2971542f6d30c8682ea24ed3386b36b13b241ef440758792de62caf21c40",
+      "parentQuestionCount": 3,
+      "reviewedSha256": "627249fb56ae2dc82a233af8ac0fe2fc7c45fa96fb798390d9610572ba6f2dd2",
+      "lockedEditionHash": "31e0de379fc6960c",
+      "shortSha256": "4e3ae8a7fc62be35d9e1fcb346edf5932e091852a868887142943ae475518cd4",
+      "fullSha256": "664490eb8055533c75e4120d014fa15012fef7d19e8222313e5326bcb96daadc",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "rantideva-water",
+      "locale": "hi-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "a3c26a4c857fb93b942ae4728e75d7786ad63205",
+      "parentGated": false,
+      "parentQuestionsSha256": "aa233f282a8e4d3a7583ec3d6816649ee652dd6a9bd76743870f2d1cb02a7a10",
+      "parentQuestionCount": 3,
+      "reviewedSha256": "5c08fdc58512f1678a3def65006748cfa3688471d4ced5809f4049e4ee9d53f9",
+      "lockedEditionHash": "fab7dac3c1ab549d",
+      "shortSha256": "dc960da673137ca9916defe87ae3e885a90e7d0f222322975b8504a453e05e63",
+      "fullSha256": "9e5328bcdd45e589eba24d7757acb3ba86a276c93b89dbaab386259df92b381d",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "markandeya-leaf",
+      "locale": "ta-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "66e245c485599fc0b684c3570aa0f3b663236ce0",
+      "parentGated": false,
+      "parentQuestionsSha256": "a2fc5b7a01145af0e7932bdcdf5fea8d6609d4e2bcf00b705b7d8d3f42e67bd9",
+      "parentQuestionCount": 3,
+      "reviewedSha256": "558296d88430054b74b905735ec260fef2b208c9784541aa22e5d3bb2bd942e0",
+      "lockedEditionHash": "60528ef2829f802a",
+      "shortSha256": "b3076dc9d0facfabaa201108f5043952f172fda79bbf276659a2e533589d5de6",
+      "fullSha256": "6f7debccfa8733638559dba249b25974e60384ab1107e65b10f9f088e46b571b",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "markandeya-leaf",
+      "locale": "hi-IN",
+      "sourceVersion": 2,
+      "sourceBlobSha1": "66e245c485599fc0b684c3570aa0f3b663236ce0",
+      "parentGated": false,
+      "parentQuestionsSha256": "13cd9d557fc90f41369eb58a5a06babf640374116905cbad3830ffc05f07b492",
+      "parentQuestionCount": 3,
+      "reviewedSha256": "0c63f20f0a0ae683c6d406f75b2bc83419e24d2bf3c4fea3a4466256132c0ec0",
+      "lockedEditionHash": "76c9de2dc40b1ce5",
+      "shortSha256": "c1d85e003903e56788d00178a2e516827db55fb500779ecb5850bf2e919e5481",
+      "fullSha256": "10586a245b0d8d141845bf0471a1262c886f4cca58aefdd3f43bd0d17e29dd20",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "prithu-earth-cow",
+      "locale": "ta-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "6f0217e358e8b88d3b5205b7dc2a578bbc6e9474",
+      "parentGated": false,
+      "parentQuestionsSha256": "b7cdcba64891c17c29edf36479b7d9d83ac9643fac4eb4ea3d0abf325ddd14a1",
+      "parentQuestionCount": 3,
+      "reviewedSha256": "4d48795b8bcac1d8089069ab2f02a28ad1acb5e96f1f8bfe5e234382bf932664",
+      "lockedEditionHash": "e0e6203b02eee639",
+      "shortSha256": "9151d8c6dc88ab780204852639cd4666788a914e13bd6d1d40fa8adf503e58c2",
+      "fullSha256": "dfa4499a706639a72961a177cc04f3b87f61f81d9721338dbdf0f0233532d9b5",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "prithu-earth-cow",
+      "locale": "hi-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "6f0217e358e8b88d3b5205b7dc2a578bbc6e9474",
+      "parentGated": false,
+      "parentQuestionsSha256": "ca2651b99b2567056e97c18090f3450822ff0ed85ea540fd6212b95f6f9ccb4e",
+      "parentQuestionCount": 3,
+      "reviewedSha256": "8271bbbc3ad2bd5df3618bd5dce99d05b29e12b94e0b58e4b1996e514e601678",
+      "lockedEditionHash": "eb0a8328fca6d4ba",
+      "shortSha256": "3ab21607f174ce1dc521baacc50922a63ed83f53d4f78faf8cc142cab4434a9c",
+      "fullSha256": "20b2a0ac25db3ae8c7f273eda48960ede46b028fc9e6caa5e9eef818a9d756fc",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "narakasura",
+      "locale": "ta-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "e87d717c38bdd47bf09620e0fe5d07c0d53d20e3",
+      "parentGated": false,
+      "parentQuestionsSha256": "615e25b25fe94edd4317298e61be31d11957b4bcf9601dca4b184acc488c0a7b",
+      "parentQuestionCount": 3,
+      "reviewedSha256": "2a0f93a3465b9db4fb21d192b5184d6cf5b0b954b085568ae14d58b766d36c73",
+      "lockedEditionHash": "25a150d184d2b3d8",
+      "shortSha256": "a27529f29ce53d6ecc97f1c67291dfd9cbe3ade8f28213712a45c045c34ffebd",
+      "fullSha256": "beda6fc344bcbafdaee480179aea69836270cebdb7fd10c70feab691d3432717",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    },
+    {
+      "storyId": "narakasura",
+      "locale": "hi-IN",
+      "sourceVersion": 3,
+      "sourceBlobSha1": "e87d717c38bdd47bf09620e0fe5d07c0d53d20e3",
+      "parentGated": false,
+      "parentQuestionsSha256": "6fc47e381bf3ddd7f25e5e436573cb890135314fea22f82af25fb89f448dc7fe",
+      "parentQuestionCount": 3,
+      "reviewedSha256": "0004b085cee6a93c5f64cbf703c953fc1ce82244e4b5cee562dd9ed999274108",
+      "lockedEditionHash": "29d6730ede7719f9",
+      "shortSha256": "ca93d5d2cf89acaa791df53e22fe795a60b1de4431c7225f4e9f4d21e18afa4e",
+      "fullSha256": "5b9e85469ac4e39a18611d7a8b4a54be431c91c07f647d623c8438027faa1813",
+      "shortSeconds": 360,
+      "fullSeconds": 360,
+      "shortMinutes": 6,
+      "fullMinutes": 6,
+      "shortTimingProvenance": {
+        "status": "approved",
+        "reviewer": "rama",
+        "reviewedOn": "2026-09-22"
+      },
+      "fullTimingReportedOn": "2026-12-18"
+    }
+  ]
+}

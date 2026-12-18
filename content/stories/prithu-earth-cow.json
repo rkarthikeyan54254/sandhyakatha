@@ -2,8 +2,8 @@
   "id": "prithu-earth-cow",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-18",
   "title": "What the Earth Agreed To",
   "tease": "A king chases the Earth because people have no food. She flees in the form of a cow — and then explains why simply forcing her is not the answer.",
   "source": {
@@ -280,6 +280,19 @@
   "close": {
     "question": "Why do you think the Earth story becomes a conversation instead of ending with the chase?",
     "seed": "The story suggests that stewardship means responsibility plus understanding, not force alone.",
-    "ifTheyAsk": []
+    "ifTheyAsk": [
+      {
+        "q": "Why did Pṛthu threaten Earth?",
+        "a": "His people were hungry, and he believed Earth was holding back the seeds that could feed them. Earth asks where those people would live if he destroyed their ground. That begins the conversation that brings the seeds back."
+      },
+      {
+        "q": "What does it mean to milk Earth like a cow?",
+        "a": "The story pictures Earth as a cow that can nourish those who live on her. She asks for a calf, a vessel and someone to do the milking. Pṛthu follows her terms and receives grains and plants for his people."
+      },
+      {
+        "q": "Did anyone else milk Earth?",
+        "a": "Yes. Other groups choose their own calves and vessels. The trees receive sap, the mountains receive minerals, and each group draws what it needs."
+      }
+    ]
   }
 }
