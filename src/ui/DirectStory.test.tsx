@@ -30,7 +30,7 @@ describe('direct story routes',()=>{
  });
 });
 describe.each(['en','hi-IN','ta-IN'] as AppLocale[])('parent opt-in in %s',locale=>{
- it('fetches no narrative before consent; then preserves both tellings without family state',async()=>{
+ it('fetches no narrative before consent; then shows the Full without family state',async()=>{
   let tree: ReturnType<typeof create>;
   await act(async()=>{tree=create(<DirectStory route={{id,locale}}/>);});
   expect(fetcher.mock.calls.map(c=>c[0])).toEqual(['/data/direct-stories.json']);
@@ -41,9 +41,7 @@ describe.each(['en','hi-IN','ta-IN'] as AppLocale[])('parent opt-in in %s',local
   expect(JSON.stringify(tree!.toJSON())).toContain('FULL NARRATION');
   expect(tree!.root.findByProps({className:'story-share'})).toBeTruthy();
   expect(JSON.stringify(tree!.toJSON())).not.toContain('SHORT NARRATION');
-  const choices=tree!.root.findByProps({'data-story-length-controls':true}).findAllByType('button');
-  act(()=>choices[0].props.onClick());
-  expect(JSON.stringify(tree!.toJSON())).toContain('SHORT NARRATION');
+  expect(tree!.root.findAllByProps({'data-story-length-controls':true})).toHaveLength(0);
   expect(tree!.root.findAllByProps({className:'mark'})).toHaveLength(0);
   act(()=>tree!.unmount());
  });
@@ -79,7 +77,7 @@ it('mounts the unchanged family app only on ordinary routes',async()=>{
 });
 
 
-it('opens an older reviewed short-only edition without inventing a full telling', async () => {
+it('keeps the care screen when an older cached story has only Short', async () => {
  const original = fetcher.getMockImplementation()!;
  fetcher.mockImplementation(async (path: string) => {
   const response = await original(path);
@@ -90,9 +88,8 @@ it('opens an older reviewed short-only edition without inventing a full telling'
  let tree:ReturnType<typeof create>;
  await act(async()=>{tree=create(<DirectStory route={{id,locale:'en'}}/>);});
  await act(async()=>{tree!.root.findByProps({className:'begin'}).props.onClick();});
- expect(JSON.stringify(tree!.toJSON())).toContain('SHORT NARRATION');
- const choices=tree!.root.findByProps({'data-story-length-controls':true}).findAllByType('button');
- expect(choices).toHaveLength(1);expect(choices[0].props['aria-pressed']).toBe(true);
+ expect(JSON.stringify(tree!.toJSON())).not.toContain('SHORT NARRATION');
+ expect(tree!.root.findByProps({role:'alert'})).toBeTruthy();
  expect(tree!.root.findAllByProps({className:'story-share'})).toHaveLength(1);
  act(()=>tree!.unmount());
 });

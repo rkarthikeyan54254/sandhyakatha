@@ -17,9 +17,12 @@ Locale runtime stories are build-time merges of canonical identity/provenance
 with reviewed locale prose. Family history therefore stores the same canonical
 story id regardless of language.
 
-Only reviewed short locale editions are emitted. English Full / One more
-controls are not fabricated for languages that do not yet have reviewed full
-editions.
+The public story page and reader serve the reviewed six-minute Full in all
+three languages. Each edition has a permanent URL. English uses
+`/s/<story>/` and Tamil and Hindi use `/s/<story>/ta/` and `/s/<story>/hi/`.
+Parent-gated editions use the same language suffixes under `/read/<story>/`
+and open the Full after the parent consents. The share controls use these
+same edition URLs.
 
 Generic acquisition:
 - English: https://sandhyakatha.com/
@@ -38,5 +41,5 @@ control, four navigation positions, greeting, date/panchanga context, festival
 context, Why-tonight band, source line, story title/tease, illustration,
 metadata and read CTA.
 
-Content capability can still differ honestly: Hindi/Tamil expose only reviewed
-short editions until reviewed full editions exist.
+Every reader payload contains only the approved Full text. English, Tamil
+and Hindi retain the same canonical story ID for reading history.

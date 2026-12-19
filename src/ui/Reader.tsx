@@ -20,9 +20,9 @@ function placeVars(rect: DOMRect): React.CSSProperties {
   } as React.CSSProperties;
 }
 
-export default function Reader({ story, lex, len, next, tomorrow, readBefore, hasProfile,
+export default function Reader({ story, lex, next, tomorrow, readBefore, hasProfile,
   locale = 'en', readOnly = false, onBack, onHeard, onRead, onPersonalize, backLabel = 'Tonight' }: {
-  story: Story; lex: Lexicon; len: 'short' | 'full' | 'more';
+  story: Story; lex: Lexicon;
   next: Card | null; tomorrow?: Pick | null; readBefore?: boolean;
   hasProfile: boolean; locale?: AppLocale; readOnly?: boolean;
   onBack: () => void; onHeard: (id: string) => void; onRead: (id: string) => void;
@@ -37,14 +37,11 @@ export default function Reader({ story, lex, len, next, tomorrow, readBefore, ha
   const [completed, setCompleted] = useState(false);
   const [age, setAge] = useState(8);
   const completionGuard = useRef(false);
-  const key = len === 'short' ? 'short' : 'full';
-  const r = story.lengths[key];
+  const r = story.lengths.full;
   const sharePath = story.audience.gated ? storyPath(story.id, true, locale) : story.publicPath ?? storyPath(story.id, false, locale);
   if (!r) return <><p role="status">{ui.tellingUnavailable}</p>
     <StoryShare title={story.title} href={sharePath} locale={locale} /></>;
-  const heardLabel = localized
-    ? `${key === 'short' ? ui.short : ui.full} · ${r.minutes} ${copy.minutes}`
-    : `${key === 'short' ? 'Short' : 'Full'} · ${r.minutes} min`;
+  const heardLabel = `${r.minutes} ${copy.minutes}`;
 
   function completeStory() {
     if (completionGuard.current) return;
@@ -119,7 +116,7 @@ export default function Reader({ story, lex, len, next, tomorrow, readBefore, ha
           )}
         </section>
 
-        {len === 'more' && next && (
+        {completed && next && (
           <button className="onemore" onClick={() => onRead(next.id)}>
             <span className="eyebrow">{ui.oneMoreHeading}</span>
             <h3>{next.title}</h3>

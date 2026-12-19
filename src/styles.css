@@ -43,10 +43,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   border-left:2px solid var(--ember);background:rgba(201,87,63,.08);padding:10px 12px;border-radius:0 6px 6px 0}
 .care b{color:var(--ember-lit)}
 
-.dial{display:flex;gap:6px;background:var(--night-3);padding:4px;border-radius:11px;margin-top:16px}
-.dial button{flex:1;padding:9px 4px;border-radius:8px;font-size:12px;font-weight:600;color:var(--muted);text-align:center}
-.dial button small{display:block;font-weight:400;font-size:10.5px;opacity:.75}
-.dial button[aria-pressed=true]{background:var(--lamp);color:#2a1c08}
+
+
+
 .begin{display:block;width:100%;margin-top:14px;padding:15px;border-radius:12px;background:var(--lamp);
   color:#2a1c08;font-weight:700;font-size:14.5px;text-align:center}
 
@@ -150,12 +149,12 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .chip.lit{background:rgba(240,180,88,.13);color:var(--lamp);font-weight:600}
 .chip.val{background:rgba(148,138,166,.10);color:var(--paper-dim)}
 .chip.trad{background:none;border-color:rgba(201,87,63,.42);color:var(--ember-lit);font-style:italic}
-.dial .lbl{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
-.dial .lbl span:last-child{font-size:11.5px;color:var(--muted)}
-.dial .opts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;background:var(--night-3);padding:4px;border-radius:11px}
-.dial .opts button{padding:9px 4px;border-radius:8px;font-size:12px;font-weight:700;color:var(--muted);text-align:center;line-height:1.35}
-.dial .opts button small{display:block;font-weight:400;font-size:10.5px;opacity:.75}
-.dial .opts button[aria-pressed=true]{background:var(--lamp);color:#2a1c08}
+
+
+
+
+
+
 .begin{display:flex;align-items:center;justify-content:center;gap:9px}
 .eyebrow{font-size:10.5px;letter-spacing:var(--locale-eyebrow-tracking,.17em);text-transform:uppercase;color:var(--muted);font-weight:700}
 .hair{display:flex;align-items:center;gap:10px;margin:28px 0 6px}
@@ -297,19 +296,20 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   font-size:13px;font-weight:700;text-align:center}
 .onemore{display:block;width:100%;margin-top:22px;border:1px dashed var(--line);border-radius:14px;padding:16px;text-align:left}
 .onemore:hover{border-color:var(--lamp-dim)}
+.read-time{margin:14px 0 0;color:var(--muted);font-size:13px}
 .onemore h3{font-family:var(--display);font-weight:400;font-size:19px;margin:9px 0 0}
 .onemore p{margin:5px 0 0;font-size:12.5px;color:var(--muted);line-height:1.5}
 .onemore .link{color:var(--lamp-dim);margin-top:8px}
 .pop i{display:block;font-family:var(--display);font-style:normal;font-size:16px;color:var(--lamp-dim);margin-top:6px}
 
-/* ---------- narrow phones: the dial must not shred ---------- */
-.dial{margin-top:18px}
-.dial .lbl{gap:10px;flex-wrap:wrap}
-.dial .lbl .eyebrow{white-space:nowrap}
-.dial .lbl span:last-child{white-space:nowrap;margin-left:auto}
+/* ---------- narrow phones ---------- */
+
+
+
+
 @media (max-width:380px){
-  .dial .opts button{font-size:11px;padding:8px 2px}
-  .dial .opts button small{font-size:9.5px}
+
+
   .greet{font-size:23px}
   .hero h2{font-size:24px}
 }

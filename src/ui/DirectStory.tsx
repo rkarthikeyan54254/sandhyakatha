@@ -21,7 +21,6 @@ export default function DirectStory({ route }: { route: DirectRoute | null }) {
   const locale = route?.locale ?? 'en', copy = COPY[locale], ui = localeUi(locale);
   const [editions, setEditions] = useState<Record<string, DirectEdition> | null>(null);
   const [story, setStory] = useState<Story | null>(null), [lex, setLex] = useState<Lexicon>({});
-  const [len, setLen] = useState<'short' | 'full'>('full');
   const [error, setError] = useState(false), [busy, setBusy] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const edition = editions?.[directLanguage(locale)];
@@ -43,8 +42,8 @@ export default function DirectStory({ route }: { route: DirectRoute | null }) {
     setBusy(true); setError(false);
     try {
       const [loaded, words] = await Promise.all([json<Story & { status: string }>(edition.runtimePath), json<Lexicon>('/data/lexicon.json')]);
-      if (loaded.id !== route.id || loaded.status !== 'published' || !loaded.audience.gated || loaded.title !== edition.title) throw Error('Unavailable');
-      setLex(words); setLen(loaded.lengths.full ? 'full' : 'short'); setStory(loaded);
+      if (loaded.id !== route.id || loaded.status !== 'published' || !loaded.audience.gated || loaded.title !== edition.title || !loaded.lengths.full) throw Error('Unavailable');
+      setLex(words); setStory(loaded);
     } catch { setError(true); } finally { setBusy(false); }
   }
   const home = () => window.location.assign(shelf);
@@ -65,12 +64,7 @@ export default function DirectStory({ route }: { route: DirectRoute | null }) {
           {error && <p role="alert">{copy.failed}</p>}
           <button className="begin" disabled={busy} onClick={() => void continueReading()}>{busy ? copy.loading : copy.continue}</button>
         </article>
-        : <>
-          <div className="dial" data-story-length-controls><div className="opts" role="group" aria-label={ui.storyLength}>
-            {(['short', 'full'] as const).filter(length => !!story.lengths[length]).map(length => <button key={length} aria-pressed={len === length} onClick={() => setLen(length)}>{length === 'short' ? ui.short : ui.full}<small>{story.lengths[length].minutes} {ui.reader.minutes}</small></button>)}
-          </div></div>
-          <Reader key={story.id} story={story} lex={lex} len={len} next={null} locale={locale} hasProfile={false} readOnly onBack={home} onHeard={() => {}} onRead={() => {}} onPersonalize={home} backLabel={ui.shelfTab} />
-        </>}
+        : <Reader key={story.id} story={story} lex={lex} next={null} locale={locale} hasProfile={false} readOnly onBack={home} onHeard={() => {}} onRead={() => {}} onPersonalize={home} backLabel={ui.shelfTab} />}
       {edition && !story && <StoryShare title={edition.title} href={edition.href} locale={locale} />}
     </main>
   </div>;

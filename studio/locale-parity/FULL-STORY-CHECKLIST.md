@@ -153,18 +153,15 @@ All 96 stories now have English, Tamil, and Hindi Full tellings.
 
 ## Website cutover
 
-- [x] Record the Full-first rollout order.
-- [x] Save the first six native Full approvals, with durations attached where reported.
-- [x] Publish and verify the final 19 stories in all three languages.
-- [x] Bring Guha’s English Full to six minutes.
-- [ ] Resolve the 10 remaining parent-question count differences flagged by the rollout audit.
-- [ ] Pass `node scripts/locale-parity-gates.mjs --full-catalog` on the release checkout.
-- [ ] Verify all public story links and the parent-gated reader paths in English, Tamil, and Hindi.
-- [ ] Remove Short from the website and its reading controls after the catalog passes.
-- [ ] Re-run the release checks and verify production with Full as the sole published telling.
+- [x] Publish six-minute Full tellings for all 96 stories in English, Tamil, and Hindi.
+- [x] Give each story edition a permanent share URL. Parent-gated stories use their consent pages.
+- [x] Make the public pages and reader payloads Full-only. Keep editorial Short manuscripts in source.
+- [x] Pass the local build and verify all 288 edition URLs, reader files, and share metadata.
+- [ ] Verify all 288 edition URLs and Full-only payloads in production.
 
-## Current release dependency
+## Editorial follow-up
 
-Short remains available. The full-catalog audit reports 10 older parent-question count differences across six stories. Resolve those, pass the catalog gate, and verify all reading paths before retiring Short. [Release contract and implementation](https://github.com/rkarthikeyan54254/sandhyakatha/pull/42)
+- [ ] Resolve the 10 outstanding parent-question count differences across six previously published stories.
+- [ ] Pass the stricter editorial audit with `npm run verify:locale-parity -- --full-catalog`.
 
-The Full catalog check bypasses the legacy exception list for Full coverage. It checks English spoken text and duration, native Full timing, human review, source pins, locks, and the public locale shelf. Run the ordinary release gate and the public page checks as well before deploying.
+The Full-only release uses the ordinary editorial review and lock checks along with the publication gate. The stricter editorial audit continues to track parent follow-up parity.

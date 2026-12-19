@@ -19,7 +19,7 @@ import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from 
 import { join } from 'node:path';
 import { displayTerm } from './lib/lexicon-display.mjs';
 import { approvedHeroUrl } from './lib/media.mjs';
-import { renderPublicRenditions } from './lib/public-renditions.mjs';
+import { renderPublicFull } from './lib/public-renditions.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const SITE = process.env.SITE_URL ?? 'https://sandhyakatha.com';
@@ -152,8 +152,7 @@ function page(s) {
     : b.t === 'aside'
       ? `<aside class="note"><span>for you, not aloud</span><p>${render(b.text, seen)}</p></aside>`
       : `<p${b.t === 'slow' ? ' class="slow"' : ''}>${b.t === 'slow' ? '<span class="slowtag">slow down here</span>' : ''}${render(b.text, seen)}</p>`).join('\n');
-  const body = renderPublicRenditions(s.lengths, { short: 'Short', full: 'Full', minutes: 'min aloud' },
-    (_length, rendition) => bodyFor(rendition));
+  const body = renderPublicFull(r, bodyFor(r));
   const asks = (s.close.ifTheyAsk ?? []).map(f =>
     `<details class="ask"><summary>If they ask: “${render(f.q, new Set())}”</summary><p>${render(f.a, new Set())}</p></details>`
   ).join('');
@@ -630,7 +629,7 @@ function aboutPage({ published, planned }) {
 
 <h2>Written for a voice, not an eye</h2>
 <p>Short breath lines. A printed pause before the turn, where the reader stops. A last line marked to slow down for. Every name tappable for a respelling, so nobody has to guess <em>nuh-chi-KAY-taa</em> in front of a seven-year-old.</p>
-<p>Each story exists in two lengths, and the short one is not the long one with paragraphs deleted — it is written separately, with its own turn and its own last line. Three minutes on a school night, six when there is time.</p>
+<p>Every published story takes about six minutes to read aloud. Choose English, Tamil, or Hindi from the language links on the story page.</p>
 
 <h2>It ends with a question, not a moral</h2>
 <p>Every story closes with one open question to ask your child, a plain fallback line for when they shrug, and honest answers to the follow-ups children actually ask — including the awkward ones. <em>Was Indra bad, then?</em> gets a real answer, not a deflection. The moral is arrived at, not delivered.</p>
@@ -640,7 +639,7 @@ function aboutPage({ published, planned }) {
 <p>Nothing is cut from the collection. The Mahābhārata is a war and the Periya Purāṇam is in places brutal, and sanitising them produces a collection nobody needs. Instead the hardest stories are <strong>held behind a setting</strong>: they never turn up as tonight's pick until you switch them on, and the care note is shown first. You decide when your child is ready, because you are the only one who can.</p>
 
 <h2>How a story gets here</h2>
-<p>Choose the night, not the story. Pull the sources and write down every claim the telling is allowed to make. Draft the long version, then draft the short one separately. An age and care pass, a read-aloud pass, then the closing question. Then a person approves it. Then it is published.</p>
+<p>Choose the night, not the story. Pull the sources and write down every claim the telling is allowed to make. Draft the six-minute telling. An age and care pass, a read-aloud pass, then the closing question. Then a person approves it. Then it is published.</p>
 <p>Between those, the drafts go through mechanical checks and an adversarial review that argues against them from the editions. Those layers have caught real mistakes — a birth order taken from the wrong region, an episode quietly borrowed from the chapter next door, an Upaniṣad verse said to stop where it does not. They are also not enough on their own: <strong>checking a story against sources its own drafter chose is marking your own homework.</strong> That is why a person still reads every story out loud before it ships, and why the last check is the one below.</p>
 
 <h2>When we are wrong</h2>

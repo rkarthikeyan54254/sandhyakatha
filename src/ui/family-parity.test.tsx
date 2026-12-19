@@ -14,7 +14,7 @@ describe.each(['en', 'hi-IN', 'ta-IN'] as AppLocale[])('family controls in %s', 
     const cb = callbacks();
     const tree = create(<Tonight {...cb} locale={locale} profile={profile} child={profile.children[0]} heard={profile.heard.a}
       pick={null} cards={[]} canon={[]} published={0} pan={{ date: '', masa: '', paksha: 'shukla', tithi: '', nakshatra: '', festivals: [], season: '', approximate: true }}
-      len="full" setLen={vi.fn()} onRead={vi.fn()} account={null} syncing={false} syncPending={false}
+      onRead={vi.fn()} account={null} syncing={false} syncPending={false}
       onAccountChanged={vi.fn()} onSignOut={async () => 'ok'} onShelf={vi.fn()} onMap={vi.fn()} onWhy={vi.fn()} observances={[]} />);
     expect(tree.root.findAllByType(FamilyControls)).toHaveLength(1);
     expect(tree.root.findAllByProps({ className: 'kidname' })).toHaveLength(2);

@@ -21,3 +21,7 @@ export function previewLocaleHref(storyId, locale) {
 export function publicLocaleHref(storyId, locale) {
   return `/s/${storyId}/${localeLanguage(locale)}/`;
 }
+
+export function directStoryHref(storyId, language = 'en') {
+  return `/read/${storyId}/${language === 'en' ? '' : `${language}/`}`;
+}

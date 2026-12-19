@@ -14,6 +14,9 @@ for(const id of ids)for(const lang of ['en','hi','ta']){
  if(sitemap.includes(e.href))errors.push('Direct link in sitemap '+e.href);
  const source=read(`dist${e.runtimePath.split('?')[0]}`);
  if(source.id!==id||!source.audience.gated)errors.push('Invalid source '+e.href);
+ if(Object.keys(source.lengths).join(',')!=='full'||source.lengths.full?.minutes!==6)
+  errors.push('Direct story must serve the six-minute Full only '+e.href);
+ if(lang!=='en'&&source.publicPath!==e.href)errors.push('Wrong localized reader path '+e.href);
  for(const rendition of Object.values(source.lengths))for(const block of rendition.blocks){
   if(block.text && html.includes(block.text))errors.push('Narration embedded before opt-in '+e.href);
  }

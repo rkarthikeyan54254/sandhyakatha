@@ -24,9 +24,9 @@ function render(text, doc) {
 }
 function gateState(gate) { return gate?.status ?? 'pending'; }
 function reviewRows(doc) {
-  const duration = Number.isInteger(doc.lengths?.short?.measuredSeconds)
-    ? `approved · ${Math.round(doc.lengths.short.measuredSeconds / 60)} min measured`
-    : gateState(doc.review?.nativeReadAloud?.short);
+  const duration = Number.isInteger(doc.lengths?.full?.measuredSeconds)
+    ? `approved · ${Math.round(doc.lengths.full.measuredSeconds / 60)} min measured`
+    : gateState(doc.review?.nativeReadAloud?.full);
   return [
     ['Exact source story + version','approved'],
     ['Native read-aloud',duration],
@@ -38,7 +38,7 @@ function reviewRows(doc) {
   }).join('');
 }
 function blocks(doc) {
-  return doc.lengths.short.blocks.map(b => b.t === 'beat'
+  return (doc.lengths.full?.blocks ?? []).map(b => b.t === 'beat'
     ? `<div class="beat" aria-label="Pause"><span class="sr-only">Pause</span><i aria-hidden="true">• • •</i></div>`
     : b.t === 'aside'
       ? `<aside class="note"><span class="label">For the parent</span><p>${render(b.text,doc)}</p></aside>`
@@ -63,7 +63,7 @@ function edition(doc, source, hero) {
   const shareNote = approved
     ? 'This is a reviewed language edition being shared through the preview lane before multilingual discovery is added to Tonight and The Shelf.'
     : 'This link is intentionally labelled as a preview. It does not place the edition on The Shelf or imply that native review is complete.';
-  return `<article class="locale" lang="${esc(doc.language)}" data-locale-edition data-lang="${esc(doc.language)}" data-locale="${esc(doc.locale)}" data-status="${esc(doc.status)}" data-title="${esc(doc.title)}" data-share-text="${esc(shareText)}"><h1>${esc(doc.title)}</h1><p class="tease">${render(doc.tease,doc)}</p><div class="attrib"><p><b>${esc(source.source.work)}</b> — ${esc(source.source.locus)}</p><p><b>Tradition note.</b> ${render(doc.traditionNote,doc)}</p><p><b>Before you begin.</b> ${render(doc.parentNote,doc)}</p></div><div class="meta"><span>${esc(lang.name)} ${approved ? 'reviewed edition' : 'preview'}</span><span>Short edition</span><span>${Number.isInteger(doc.lengths.short.measuredSeconds) ? `${Math.round(doc.lengths.short.measuredSeconds/60)} min measured` : 'timing not yet certified'}</span></div><details class="editionstatus"><summary>Review status for this edition</summary><div class="reviewgrid">${reviewRows(doc)}</div><p style="margin-top:10px">${esc(statusNote)}</p></details>${hero ? `<figure class="storyart"><img src="${esc(hero)}" alt="Illustration for ${esc(source.title)}"><figcaption>Reviewed illustration · canonical story v${source.version}</figcaption></figure>` : ''}<div class="prose">${blocks(doc)}</div><section class="turn"><span class="eyebrow">Now turn to your child</span><p>${render(doc.close.question,doc)}</p><p class="seed">And if they shrug, you can leave it at this: <b>${render(doc.close.seed,doc)}</b></p></section>${asks}${feedback(doc,source)}<section class="sharewrap"><p>${esc(shareNote)}</p><button type="button" class="sharebtn" data-share-preview>Share this preview</button></section></article>`;
+  return `<article class="locale" lang="${esc(doc.language)}" data-locale-edition data-lang="${esc(doc.language)}" data-locale="${esc(doc.locale)}" data-status="${esc(doc.status)}" data-title="${esc(doc.title)}" data-share-text="${esc(shareText)}"><h1>${esc(doc.title)}</h1><p class="tease">${render(doc.tease,doc)}</p><div class="attrib"><p><b>${esc(source.source.work)}</b> — ${esc(source.source.locus)}</p><p><b>Tradition note.</b> ${render(doc.traditionNote,doc)}</p><p><b>Before you begin.</b> ${render(doc.parentNote,doc)}</p></div><div class="meta"><span>${esc(lang.name)} ${approved ? 'reviewed edition' : 'preview'}</span><span>${Number.isInteger(doc.lengths.full.measuredSeconds) ? `${Math.round(doc.lengths.full.measuredSeconds/60)} min measured` : 'timing not yet certified'}</span></div><details class="editionstatus"><summary>Review status for this edition</summary><div class="reviewgrid">${reviewRows(doc)}</div><p style="margin-top:10px">${esc(statusNote)}</p></details>${hero ? `<figure class="storyart"><img src="${esc(hero)}" alt="Illustration for ${esc(source.title)}"><figcaption>Reviewed illustration · canonical story v${source.version}</figcaption></figure>` : ''}<div class="prose">${blocks(doc)}</div><section class="turn"><span class="eyebrow">Now turn to your child</span><p>${render(doc.close.question,doc)}</p><p class="seed">And if they shrug, you can leave it at this: <b>${render(doc.close.seed,doc)}</b></p></section>${asks}${feedback(doc,source)}<section class="sharewrap"><p>${esc(shareNote)}</p><button type="button" class="sharebtn" data-share-preview>Share this preview</button></section></article>`;
 }
 
 let rendered = 0;
@@ -75,7 +75,7 @@ for (const cfg of previews.previews ?? []) {
   if (source.audience?.gated) throw new Error(`${source.id}: gated stories cannot have public locale previews`);
   const docs = (cfg.locales ?? []).map(locale => {
     const rel = localePath(locale,cfg.storyId); if (!existsSync(join(ROOT,rel))) throw new Error(`${cfg.storyId}: allowlisted locale file missing: ${rel}`);
-    const doc = read(rel); if (doc.locale !== locale || doc.storyId !== cfg.storyId) throw new Error(`${rel}: identity mismatch`); if (doc.status === 'draft') throw new Error(`${rel}: draft locales cannot be public previews`); if (doc.sourceVersion !== source.version) throw new Error(`${rel}: source version mismatch`); if (doc.sourceBlobSha1 !== gitBlobSha1(sourceText)) throw new Error(`${rel}: source bytes changed; re-review required`); if (!doc.lengths?.short) throw new Error(`${rel}: public preview requires an independently written short rendition`); return doc;
+    const doc = read(rel); if (doc.locale !== locale || doc.storyId !== cfg.storyId) throw new Error(`${rel}: identity mismatch`); if (doc.status === 'draft') throw new Error(`${rel}: draft locales cannot be public previews`); if (doc.sourceVersion !== source.version) throw new Error(`${rel}: source version mismatch`); if (doc.sourceBlobSha1 !== gitBlobSha1(sourceText)) throw new Error(`${rel}: source bytes changed; re-review required`); return doc;
   });
   if (!docs.some(d => d.locale === cfg.defaultLocale)) throw new Error(`${cfg.storyId}: defaultLocale ${cfg.defaultLocale} is not allowlisted`);
   const hero = approvedHeroUrl({root:ROOT,story:source,media});

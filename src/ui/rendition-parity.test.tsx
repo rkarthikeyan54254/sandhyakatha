@@ -2,7 +2,6 @@ import { act, create } from 'react-test-renderer';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it, vi } from 'vitest';
 import Reader from './Reader';
-import StoryLength from './StoryLength';
 import Shelf from './Shelf';
 import { cardsForAppLocale, localeUi, type AppLocale, type LocaleCatalog } from '../lib/app-locale';
 import type { Card, CanonRow, Story } from '../lib/types';
@@ -18,33 +17,26 @@ function story(locale: AppLocale): Story {
     close: { question: 'Question', seed: 'Seed' } } as Story;
 }
 describe.each(['en', 'hi-IN', 'ta-IN'] as AppLocale[])('rendition selection in %s', locale => {
-  it('renders full text when selected, short text only when selected', () => {
+  it('renders the Full even if an older cached story contains a Short', () => {
     const props = { story: story(locale), locale, lex: {}, next: null, hasProfile: true,
       onBack: vi.fn(), onHeard: vi.fn(), onRead: vi.fn(), onPersonalize: vi.fn() };
-    const full = renderToStaticMarkup(<Reader {...props} len="full" />);
-    const short = renderToStaticMarkup(<Reader {...props} len="short" />);
-    expect(full).toContain('Distinct full scene'); expect(full).not.toContain('Distinct short telling');
-    expect(short).toContain('Distinct short telling'); expect(short).not.toContain('Distinct full scene');
+    const html = renderToStaticMarkup(<Reader {...props} />);
+    expect(html).toContain('Distinct full scene');
+    expect(html).not.toContain('Distinct short telling');
   });
-  it('offers all three choices and returns the actual choice', () => {
-    const setLen = vi.fn();
-    const tree = create(<StoryLength locale={locale} len="full" setLen={setLen} minutes={card.minutes} />);
-    const buttons = tree.root.findAllByType('button');
-    expect(buttons).toHaveLength(3); expect(buttons[1].props['aria-pressed']).toBe(true);
-    act(() => buttons.forEach(button => button.props.onClick()));
-    expect(setLen.mock.calls).toEqual([['short'], ['full'], ['more']]); tree.unmount();
-  });
-  it('offers the linked next story in One more mode', () => {
+  it('offers the linked next story after completing the Full', () => {
     const next = { ...card, id: 'next-id', title: 'Next title' };
     const read = vi.fn();
-    const tree = create(<Reader story={story(locale)} locale={locale} lex={{}} len="more" next={next}
+    const tree = create(<Reader story={story(locale)} locale={locale} lex={{}} next={next}
       hasProfile={true} onBack={vi.fn()} onHeard={vi.fn()} onRead={read} onPersonalize={vi.fn()} />);
+    expect(tree.root.findAllByProps({ className: 'onemore' })).toHaveLength(0);
+    act(() => tree.root.findByProps({ className: 'mark' }).props.onClick());
     act(() => tree.root.findByProps({ className: 'onemore' }).props.onClick());
     expect(read).toHaveBeenCalledWith('next-id'); tree.unmount();
   });
   it('never substitutes short for a missing full telling', () => {
     const s = story(locale); delete s.lengths.full;
-    const html = renderToStaticMarkup(<Reader story={s} locale={locale} lex={{}} len="full" next={null}
+    const html = renderToStaticMarkup(<Reader story={s} locale={locale} lex={{}} next={null}
       hasProfile={false} onBack={vi.fn()} onHeard={vi.fn()} onRead={vi.fn()} onPersonalize={vi.fn()} />);
     expect(html).toContain(localeUi(locale).tellingUnavailable);
     expect(html).not.toContain('Distinct short telling');
@@ -59,7 +51,7 @@ describe.each(['en', 'hi-IN', 'ta-IN'] as AppLocale[])('rendition selection in %
   it('records both stories when the reader changes canonical story identity', () => {
     const heard = vi.fn(), back = vi.fn();
     const first = story(locale), second = { ...story(locale), id: 'next-id' };
-    const element = (s: Story) => <Reader key={s.id} story={s} locale={locale} lex={{}} len="full" next={null}
+    const element = (s: Story) => <Reader key={s.id} story={s} locale={locale} lex={{}} next={null}
       hasProfile={true} onBack={back} onHeard={heard} onRead={vi.fn()} onPersonalize={vi.fn()} />;
     const tree = create(element(first));
     act(() => tree.root.findByProps({ className: 'mark' }).props.onClick());
@@ -71,18 +63,18 @@ describe.each(['en', 'hi-IN', 'ta-IN'] as AppLocale[])('rendition selection in %
 });
 it('uses actual locale rendition durations without borrowing canonical full metadata', () => {
   const catalog = { schemaVersion: '1.0', locales: { 'ta-IN': { locale: 'ta-IN', language: 'ta', label: 'தமிழ்', path: '/ta/', stories: [{
-    id: card.id, title: 'தமிழ்', tease: 'தமிழ்', minutes: 3, storyRevision: 'reviewed', publicPath: '/s/canonical-id/ta/', renditionMinutes: { short: 3, full: 6 }
+    id: card.id, title: 'தமிழ்', tease: 'தமிழ்', minutes: 6, storyRevision: 'reviewed', publicPath: '/s/canonical-id/ta/', renditionMinutes: { short: 3, full: 6 }
   }] } } } as LocaleCatalog;
-  expect(cardsForAppLocale([card], catalog, 'ta-IN')[0].minutes).toEqual({ short: 3, full: 6 });
+  expect(cardsForAppLocale([card], catalog, 'ta-IN')[0].minutes).toEqual({ full: 6 });
   delete catalog.locales['ta-IN']!.stories[0].renditionMinutes;
-  expect(cardsForAppLocale([card], catalog, 'ta-IN')[0].minutes).toEqual({ short: 3 });
+  expect(cardsForAppLocale([card], catalog, 'ta-IN')[0].minutes).toEqual({ full: 6 });
 });
 
 it.each(['en', 'hi-IN', 'ta-IN'] as AppLocale[])('shows share icons before completion for public and gated shelf readers in %s', locale => {
   for (const gated of [false, true]) {
     const s = story(locale); s.audience.gated = gated;
     const heard = vi.fn();
-    const tree = create(<Reader story={s} locale={locale} lex={{}} len="full" next={null}
+    const tree = create(<Reader story={s} locale={locale} lex={{}} next={null}
       hasProfile onBack={vi.fn()} onHeard={heard} onRead={vi.fn()} onPersonalize={vi.fn()} />);
     const sharing = tree.root.findByProps({ className: 'story-share' });
     expect(sharing.findAllByType('svg')).toHaveLength(3);

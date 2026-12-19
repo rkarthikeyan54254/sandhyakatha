@@ -41,14 +41,14 @@ beforeEach(() => {
   }));
 });
 
-it.each(['short', 'full', 'more'] as const)('preserves %s across English/Hindi/Tamil without editing family state', async len => {
+it('opens the same Full in English, Hindi and Tamil and records it once under the same family story ID', async () => {
   const originalFetch = globalThis.fetch;
   const card = { id: 'example', title: 'English', corpus: 'nayanmar', minAge: 6, gated: false,
-    calendar: {}, characters: [], values: [], minutes: { short: 3, full: 6 } };
+    calendar: {}, characters: [], values: [], minutes: { full: 6 } };
   const story = { ...card, source: { corpus: 'nayanmar' }, audience: { minAge: 6 }, lengths: {
-    short: { minutes: 3, blocks: [] }, full: { minutes: 6, blocks: [] } } };
+    full: { minutes: 6, blocks: [] } } };
   const catalog = { schemaVersion: '1.0', locales: Object.fromEntries(['hi-IN', 'ta-IN'].map(locale => [locale, {
-    stories: [{ ...card, minutes: 3, renditionMinutes: { short: 3, full: 6 }, storyRevision: 'reviewed', publicPath: `/s/example/${locale.slice(0, 2)}/` }]
+    stories: [{ ...card, minutes: 6, renditionMinutes: { full: 6 }, storyRevision: 'reviewed', publicPath: `/s/example/${locale.slice(0, 2)}/` }]
   }])) };
   (window as any).scrollTo = vi.fn();
   vi.stubGlobal('fetch', vi.fn(async (url: string, init?: RequestInit) => {
@@ -60,11 +60,10 @@ it.each(['short', 'full', 'more'] as const)('preserves %s across English/Hindi/T
   }));
   await mount();
   const before = JSON.stringify(P.load());
-  act(() => view.props.setLen(len));
   await act(async () => { await view.props.onRead('example'); });
   for (const locale of ['hi-IN', 'ta-IN', 'en']) {
     await act(async () => { await view.language.onLocale(locale); });
-    expect(view.reader.len).toBe(len);
+    expect(view.reader.story.lengths.full.minutes).toBe(6);
     expect(view.reader.story.id).toBe('example');
     expect(view.reader.story.locale).toBe(locale);
     expect(JSON.stringify(P.load())).toBe(before);
@@ -163,9 +162,9 @@ it('ignores a late response from a previous refresh/account generation', async (
 it.each([false, true])('addresses shelf stories and preserves family state (gated=%s)', async gated => {
   const originalFetch = globalThis.fetch;
   const card = { id: 'example', title: 'English', corpus: 'ramayana', minAge: 6, gated,
-    calendar: {}, characters: [], values: [], minutes: { short: 3, full: 6 } };
+    calendar: {}, characters: [], values: [], minutes: { full: 6 } };
   const story = { ...card, source: { corpus: 'ramayana' }, audience: { minAge: 6, gated }, lengths: {
-    short: { minutes: 3, blocks: [] }, full: { minutes: 6, blocks: [] } } };
+    full: { minutes: 6, blocks: [] } } };
   const catalog = { schemaVersion: '1.0', locales: Object.fromEntries(['hi-IN', 'ta-IN'].map(locale => [locale, {
     stories: [{ ...card, minutes: 3, storyRevision: 'reviewed', publicPath: gated ? '' : `/s/example/${locale.slice(0, 2)}/` }]
   }])) };

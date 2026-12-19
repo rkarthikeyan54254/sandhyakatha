@@ -11,9 +11,7 @@ import AccountPanel from './Account';
 import { Intro } from './Chrome';
 import { localeUi, localizedSourceWork, localizedSourceLocus, localizedPanchanga, localizedCount, type AppLocale } from '../lib/app-locale';
 
-import StoryLength, { type StoryLengthChoice } from './StoryLength';
 
-export type Len = StoryLengthChoice;
 
 const SOURCE_PAGES = [
   { corpus: 'ramayana', href: '/ramayana/' },
@@ -32,7 +30,7 @@ const SOURCE_PAGES = [
 ] as const;
 
 interface Props {
-  pick: Pick | null; pan: Panchanga; len: Len; setLen: (l: Len) => void; onRead: (id: string) => void;
+  pick: Pick | null; pan: Panchanga; onRead: (id: string) => void;
   profile: P.Profile; child: P.Child | null; heard: Record<string, string>;
   cards: Card[]; canon: CanonRow[]; published: number;
   account: Acct | null; syncing: boolean; syncPending: boolean; onAccountChanged: () => void;
@@ -51,7 +49,7 @@ interface Props {
 }
 
 export default function Tonight(p: Props) {
-  const { pick, pan, len, setLen, onRead, profile, child, heard, cards, canon, published } = p;
+  const { pick, pan, onRead, profile, child, heard, cards, canon, published } = p;
   const an = (n: number) => ([8, 11, 18].includes(n) ? 'an' : 'a');
   const name = child?.name?.trim() ?? '';
   const s = pick?.story;
@@ -86,7 +84,7 @@ export default function Tonight(p: Props) {
     .filter(x => x.count >= 2);
 
   if (p.locale !== 'en') {
-    return <><LocaleTonight locale={p.locale} len={len} setLen={setLen} pick={pick} cards={cards} pan={pan} onRead={onRead} onShelf={p.onShelf} observances={p.observances} /><FamilyControls {...p} />
+    return <><LocaleTonight locale={p.locale} pick={pick} cards={cards} pan={pan} onRead={onRead} onShelf={p.onShelf} observances={p.observances} /><FamilyControls {...p} />
       <div className="hair"><span className="eyebrow">{accountCopy(p.locale).heading}</span></div>
       <AccountPanel locale={p.locale} account={p.account} syncing={p.syncing} pending={p.syncPending}
         nudge={st.stories >= 3} onSignOut={p.onSignOut} onChanged={p.onAccountChanged} /></>;
@@ -178,8 +176,7 @@ export default function Tonight(p: Props) {
             </div>
             {s.careNote && <p className="care"><b>Before you begin:</b> {s.careNote}</p>}
 
-            <StoryLength locale={p.locale} len={len} setLen={setLen} minutes={s.minutes}
-                         additionalMinutes={pick.alternates[0]?.minutes.short} />
+            <p className="read-time">{s.minutes.full} {localeUi(p.locale).reader.minutes}</p>
             <button className="begin" onClick={() => onRead(s.id)}>
               Begin reading aloud
               <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M4 10h11M11 6l4 4-4 4" /></svg>
@@ -240,10 +237,8 @@ export default function Tonight(p: Props) {
   );
 }
 
-function LocaleTonight({ locale, len, setLen, pick, cards, pan, onRead, onShelf, observances }: {
+function LocaleTonight({ locale, pick, cards, pan, onRead, onShelf, observances }: {
   locale: Exclude<AppLocale,'en'>;
-  len: Len;
-  setLen: (length: Len) => void;
   pick: Pick | null;
   cards: Card[];
   pan: Panchanga;
@@ -294,8 +289,7 @@ function LocaleTonight({ locale, len, setLen, pick, cards, pan, onRead, onShelf,
             <div className="meta">
               <span className="chip lit">{ui.reviewedEdition}</span>
             </div>
-            <StoryLength locale={locale} len={len} setLen={setLen} minutes={s.minutes}
-                         additionalMinutes={pick.alternates[0]?.minutes.short} />
+            <p className="read-time">{s.minutes.full} {ui.reader.minutes}</p>
             <button className="begin" onClick={() => onRead(s.id)}>
               {ui.begin}
               <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M4 10h11M11 6l4 4-4 4" /></svg>

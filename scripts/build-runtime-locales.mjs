@@ -5,7 +5,7 @@ import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { approvedHeroUrl } from './lib/media.mjs';
 import { gitBlobSha1, localeContentHash } from './lib/locale-content.mjs';
-import { localeLanguage, publicLocaleHref } from './lib/locale-paths.mjs';
+import { directStoryHref, localeLanguage, publicLocaleHref } from './lib/locale-paths.mjs';
 import { humanReviewApproved, renditionParityErrors } from './lib/rendition-parity.mjs';
 import { runtimeLocaleEditions } from './lib/runtime-locale-editions.mjs';
 
@@ -73,19 +73,22 @@ for (const pub of editions) {
   if (parityErrors.length) throw new Error(`${key}: ${parityErrors.join('; ')}`);
 
   const reviews = [
-    doc.review?.nativeReadAloud?.short,
+    doc.review?.nativeReadAloud?.full,
     doc.review?.languageEditor,
     doc.review?.sourceFidelity
   ];
   if (reviews.some(r => !humanReviewApproved(r)))
     throw new Error(`${key}: human review gates are incomplete`);
-  const measuredSeconds = doc.lengths?.short?.measuredSeconds;
-  if (!Number.isInteger(measuredSeconds) || measuredSeconds <= 0)
-    throw new Error(`${key}: measured read-aloud seconds missing`);
+  const full = doc.lengths.full;
+  const measuredSeconds = full?.measuredSeconds;
+  const minutes = Math.round(measuredSeconds / 60);
+  if (!Number.isInteger(measuredSeconds) || minutes !== 6 || minutes !== story.lengths.full?.minutes)
+    throw new Error(`${key}: a measured six-minute Full is required for publication`);
 
   const hero = approvedHeroUrl({ root:ROOT, story, media });
-  const minutes = Math.max(1, Math.round((doc.lengths.full?.measuredSeconds ?? measuredSeconds) / 60));
-  const publicPath = publicLocaleHref(story.id, pub.locale);
+  const publicPath = story.audience.gated
+    ? directStoryHref(story.id, lang)
+    : publicLocaleHref(story.id, pub.locale);
 
   const builtStory = {
     ...story,
@@ -97,11 +100,7 @@ for (const pub of editions) {
     displayNames:doc.displayNames,
     source:{ ...story.source, traditionNote:doc.traditionNote },
     audience:{ ...story.audience, careNote:doc.parentNote },
-    lengths:Object.fromEntries(Object.entries(doc.lengths).map(([length, rendition]) => [length, {
-      minutes: Math.round(rendition.measuredSeconds / 60),
-      measuredSeconds: rendition.measuredSeconds,
-      blocks: rendition.blocks
-    }])),
+    lengths:{ full: { minutes, measuredSeconds, blocks: full.blocks } },
     close:doc.close,
     ...(hero ? { hero } : {})
   };
@@ -117,7 +116,7 @@ for (const pub of editions) {
     title:doc.title,
     tease:doc.tease,
     minutes,
-    renditionMinutes: Object.fromEntries(Object.entries(builtStory.lengths).map(([length, rendition]) => [length, rendition.minutes])),
+    renditionMinutes: { full: minutes },
     storyRevision,
     publicPath
   });

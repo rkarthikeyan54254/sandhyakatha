@@ -60,8 +60,8 @@ for (const pub of cfg.editions ?? []) {
 
   for (const error of releaseRenditionParityErrors(ROOT, source, doc)) fail(`${key}: ${error}`);
   const html=readFileSync(pagePath,'utf8');
-  const reviewedLengths = Object.fromEntries(Object.entries(doc.lengths).map(([length, rendition]) =>
-    [length, { ...rendition, minutes: Math.round(rendition.measuredSeconds / 60) }]));
+  const full = doc.lengths.full;
+  const reviewedLengths = { full: { ...full, minutes: Math.round(full.measuredSeconds / 60) } };
   const resolveText = raw => String(raw).replace(/«([^»]+)»/g, (_m, term) => doc.displayNames[term] ?? term).replace(/_/g, '');
   for (const error of publicRenditionErrors(html, reviewedLengths, resolveText)) fail(`${key}: ${error}`);
   const en=existsSync(enPath)?readFileSync(enPath,'utf8'):'';

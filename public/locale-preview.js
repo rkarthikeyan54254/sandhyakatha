@@ -27,7 +27,7 @@
       else a.removeAttribute('aria-current');
     });
     try {
-      if (typeof window.gtag === 'function') window.gtag('event', 'story_opened', { story_id: body.getAttribute('data-story-id'), corpus: body.getAttribute('data-story-corpus'), from: 'locale_preview', mode: 'short', locale: locale, repeat: false, one_more: false });
+      if (typeof window.gtag === 'function') window.gtag('event', 'story_opened', { story_id: body.getAttribute('data-story-id'), corpus: body.getAttribute('data-story-corpus'), from: 'locale_preview', mode: 'full', locale: locale, repeat: false, one_more: false });
     } catch (_) {}
     qa('[data-share-preview]').forEach(function (btn) {
       btn.addEventListener('click', async function () {

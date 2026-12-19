@@ -7,8 +7,8 @@
  * Artwork is content-addressed in the URL, so CacheFirst is safe.
  */
 export const CACHE_NAMES = Object.freeze({
-  stories: 'stories-v3',
-  corpus: 'corpus-v3',
+  stories: 'stories-v4',
+  corpus: 'corpus-v4',
   art: 'story-art-v2',
   fonts: 'fonts'
 });

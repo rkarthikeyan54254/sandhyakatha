@@ -9,17 +9,13 @@ import { recordStoryOpen } from './lib/retention';
 import { currentAccount, syncProfile, signOut, type Account as Acct } from './lib/sync';
 import { adoptSnapshot, sameSnapshot } from './lib/sync-adoption';
 import { Header, LanguageBar, Tabs, type Tab } from './ui/Chrome';
-import Tonight, { type Len } from './ui/Tonight';
+import Tonight from './ui/Tonight';
 import Reader from './ui/Reader';
 import Shelf from './ui/Shelf';
 import Constellation from './ui/Constellation';
 import Why from './ui/Why';
 import { currentTab, currentPath, isStoryPath, onRoutePop, pathForTab, pushTabPath, pushStoryPath, storyPath } from './lib/route';
 import { appLocaleFromLocation, cardsForAppLocale, initialAppLocale, localeLanguage, localeStoryMeta, localeUi, persistAppLocale, type AppLocale, type LocaleCatalog } from './lib/app-locale';
-
-function analyticsMode(len: Len): 'short' | 'full' {
-  return len === 'short' ? 'short' : 'full';
-}
 
 export default function App() {
   const [cards, setCards] = useState<Card[]>([]);
@@ -33,7 +29,6 @@ export default function App() {
   const [open, setOpen] = useState<Story | null>(null);
   const [tab, setTab] = useState<Tab>(currentTab);
   const [from, setFrom] = useState<Tab>(currentTab);   // where the reader was opened from
-  const [len, setLen] = useState<Len>('full');
   const [readerWasTonightPick, setReaderWasTonightPick] = useState(false);
   const [readerWasReadBefore, setReaderWasReadBefore] = useState(false);
 
@@ -105,7 +100,7 @@ export default function App() {
     if (!('caches' in window)) return;
     const retired = new Set([
       'stories', 'corpus', 'story-art',
-      'stories-v2', 'corpus-v2'
+      'stories-v2', 'corpus-v2', 'stories-v3', 'corpus-v3'
     ]);
     void caches.keys()
       .then(names => Promise.all(names.filter(n => retired.has(n)).map(n => caches.delete(n))))
@@ -305,9 +300,9 @@ export default function App() {
         story_id: s.id,
         corpus: s.source.corpus,
         from: tab,
-        mode: analyticsMode(len),
+        mode: 'full',
         repeat: !!heard[id],
-        one_more: len === 'more',
+        one_more: false,
         locale: appLocale,
         ...retention
       });
@@ -327,9 +322,9 @@ export default function App() {
       story_id: storyId,
       corpus,
       from,
-      mode: analyticsMode(len),
+      mode: 'full',
       repeat: !!(current && P.heardOf(profile, current.id)[storyId]),
-      one_more: len === 'more',
+      one_more: false,
       locale: open?.locale ?? 'en'
     });
 
@@ -401,7 +396,7 @@ export default function App() {
     setProfile(p => P.patchChildProfile(p, id, patch));
 
 
-  const nextCard = open?.linked ? localeCards.find(c => c.id === open.linked!.next) ?? null : null;
+  const nextCard = open?.linked ? localeCards.find(c => c.id === open.linked!.next && (!c.gated || profile.gate)) ?? null : null;
 
   useEffect(() => {
     if (typeof document === 'undefined' || typeof window === 'undefined') return;
@@ -476,7 +471,7 @@ export default function App() {
       <LanguageBar locale={appLocale} onLocale={chooseLocale} />
       <main id="main" key={open ? open.id : tab}>
         {open ? (
-          <Reader key={open.id} story={open} lex={lex} len={len} next={nextCard} locale={appLocale}
+          <Reader key={open.id} story={open} lex={lex} next={nextCard} locale={appLocale}
                   tomorrow={tomorrowForOpen}
                   readBefore={readerWasReadBefore}
                   hasProfile={!!child}
@@ -490,7 +485,7 @@ export default function App() {
                         ? localeUi(appLocale).whyTab
                         : localeUi(appLocale).tonightTab} />
         ) : tab === 'tonight' ? (
-          <Tonight pick={pick} pan={pan} len={len} setLen={setLen} onRead={read}
+          <Tonight pick={pick} pan={pan} onRead={read}
                    profile={profile} child={child} heard={heard} cards={localeCards}
                    canon={canon} published={cards.length}
                    account={account} syncing={syncing} syncPending={syncPending} onAccountChanged={refresh} onSignOut={handleSignOut}

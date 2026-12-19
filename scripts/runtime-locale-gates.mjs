@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-import { isRetainedNativeShort, legacyParityEntry, runtimeRenditionKeys, releaseRenditionParityErrors } from './lib/release-rendition-parity.mjs';
+import { releaseRenditionParityErrors } from './lib/release-rendition-parity.mjs';
 import { existsSync, readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
-import { localeLanguage, publicLocaleHref } from './lib/locale-paths.mjs';
+import { directStoryHref, localeLanguage, publicLocaleHref } from './lib/locale-paths.mjs';
 import { runtimeLocaleEditions } from './lib/runtime-locale-editions.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
@@ -39,7 +39,8 @@ for (const [locale, entry] of Object.entries(catalog.locales ?? {})) {
       fail(`${key}: storyRevision does not match runtime JSON`);
     if (doc.id !== story.id || doc.locale !== locale || doc.language !== lang)
       fail(`${key}: runtime story identity mismatch`);
-    if (doc.publicPath !== publicLocaleHref(story.id,locale))
+    const route = doc.audience?.gated ? directStoryHref(story.id,lang) : publicLocaleHref(story.id,locale);
+    if (doc.publicPath !== route || story.publicPath !== route)
       fail(`${key}: runtime publicPath mismatch`);
     if (doc.title !== story.title || doc.tease !== story.tease)
       fail(`${key}: runtime card/story locale text mismatch`);
@@ -48,23 +49,20 @@ for (const [locale, entry] of Object.entries(catalog.locales ?? {})) {
       fail(`${key}: runtime audience gate differs from canonical story`);
     const edition = read(`content/locales/${lang}/${story.id}.json`);
     for (const error of releaseRenditionParityErrors(ROOT, source, edition)) fail(`${key}: ${error}`);
-    const legacy = legacyParityEntry(ROOT, source, edition);
-    const expectedLengths = runtimeRenditionKeys(ROOT, source, edition);
-    if (JSON.stringify(Object.keys(doc.lengths ?? {}).sort()) !== JSON.stringify(expectedLengths))
-      fail(`${key}: runtime rendition keys must match canonical ${expectedLengths.join(',')}`);
-    for (const length of expectedLengths) {
-      const rendition = doc.lengths?.[length];
-      if (!rendition) continue;
-      if (JSON.stringify(rendition.blocks) !== JSON.stringify(edition.lengths?.[length]?.blocks))
-        fail(`${key}/${length}: runtime text differs from reviewed locale text`);
-      if (rendition.measuredSeconds !== edition.lengths?.[length]?.measuredSeconds ||
-          !Number.isInteger(rendition.measuredSeconds) ||
-          rendition.minutes !== Math.round(rendition.measuredSeconds / 60) ||
-          (!legacy && !(length === 'short' && isRetainedNativeShort(source, edition)) && rendition.minutes !== source.lengths[length].minutes))
-        fail(`${key}/${length}: runtime timing does not match reviewed/canonical duration`);
-      if (story.renditionMinutes?.[length] !== rendition.minutes)
-        fail(`${key}/${length}: catalog rendition duration missing or mismatched`);
+    const reviewedFull = edition.lengths?.full;
+    const full = doc.lengths?.full;
+    if (Object.keys(doc.lengths ?? {}).join(',') !== 'full' || !full || !reviewedFull) {
+      fail(`${key}: runtime must contain only an approved Full`);
+      continue;
     }
+    if (JSON.stringify(full.blocks) !== JSON.stringify(reviewedFull.blocks))
+      fail(`${key}: runtime Full differs from reviewed text`);
+    if (!Number.isInteger(full.measuredSeconds) || full.measuredSeconds !== reviewedFull.measuredSeconds ||
+        full.minutes !== 6 || full.minutes !== Math.round(full.measuredSeconds / 60) ||
+        full.minutes !== source.lengths?.full?.minutes)
+      fail(`${key}: runtime Full timing does not match reviewed and canonical duration`);
+    if (JSON.stringify(story.renditionMinutes) !== JSON.stringify({full:full.minutes}) || story.minutes !== full.minutes)
+      fail(`${key}: catalog must list only the Full duration`);
     if (!doc.displayNames || typeof doc.displayNames !== 'object')
       fail(`${key}: localized display-name map missing`);
   }
@@ -77,4 +75,4 @@ if (errors.length) {
   for (const error of errors) console.error(`ERROR runtime locale gate: ${error}`);
   process.exit(1);
 }
-console.log(`runtime locale gates: PASS — ${actual.size} approved/locked public edition(s); all reviewed renditions preserved; sealed legacy gaps tracked separately; canonical story ids preserved`);
+console.log(`runtime locale gates: PASS — ${actual.size} approved/locked public edition(s); exact approved Full only; sealed legacy gaps tracked separately; canonical story ids preserved`);

@@ -1,5 +1,6 @@
 import {readFileSync,writeFileSync,mkdirSync,existsSync} from 'node:fs';
 import {join} from 'node:path';
+import {directStoryHref} from './lib/locale-paths.mjs';
 const root=new URL('..',import.meta.url).pathname;
 const read=p=>JSON.parse(readFileSync(join(root,p),'utf8'));
 const catalog={schemaVersion:'1.0',stories:{}};
@@ -15,7 +16,7 @@ for(const id of config.storyIds){
   if(source.status!=='published'||!source.audience?.gated||!source.audience.careNote)throw Error('Invalid direct entry '+card.id+'/'+lang);
   const revision=lang==='en'?card.storyRevision:native[`${lang}-IN`].stories.find(s=>s.id===card.id)?.storyRevision;
   if(!revision)throw Error('Missing current runtime revision '+card.id+'/'+lang);
-  editions[lang]={title:source.title,tease:source.tease,minAge:source.audience.minAge,careNote:source.audience.careNote,...(source.hero?{hero:source.hero}:{}),href:`/read/${card.id}/${lang==='en'?'':lang+'/'}`,runtimePath:`/data/${lang==='en'?'s':`l/${lang}`}/${card.id}.json?v=${revision}`};
+  editions[lang]={title:source.title,tease:source.tease,minAge:source.audience.minAge,careNote:source.audience.careNote,...(source.hero?{hero:source.hero}:{}),href:directStoryHref(card.id,lang),runtimePath:`/data/${lang==='en'?'s':`l/${lang}`}/${card.id}.json?v=${revision}`};
  }
  catalog.stories[card.id]=editions;
 }
@@ -26,6 +27,7 @@ const shell=readFileSync(join(root,'dist/index.html'),'utf8');
 let count=0;
 for(const[id,editions]of Object.entries(catalog.stories))for(const[lang,e]of Object.entries(editions)){
  const url='https://sandhyakatha.com'+e.href;
+ const ogLocale={en:'en_IN',hi:'hi_IN',ta:'ta_IN'}[lang];
  const nativeCard=`/og/${id}${lang==='en'?'':'-'+lang}.jpg`;
  // Older approved gated editions share an artwork-only card: native title
  // and description stay in metadata, with no English copy on the image.
@@ -39,6 +41,7 @@ for(const[id,editions]of Object.entries(catalog.stories))for(const[lang,e]of Obj
   .replace(/<meta property="og:title"[^>]*>/,`<meta property="og:title" content="${esc(e.title)}">`)
   .replace(/<meta property="og:description"[^>]*>/,`<meta property="og:description" content="${esc(e.tease)}">`)
   .replace(/<meta property="og:url"[^>]*>/,`<meta property="og:url" content="${url}">`)
+  .replace(/<meta property="og:locale"[^>]*>/g,'')
   .replace(/<meta property="og:image"[^>]*>/,`<meta property="og:image" content="https://sandhyakatha.com${card}">`)
   .replace(/<meta property="og:image:(?:width|height|type)"[^>]*>/g,'')
   .replace(/<meta name="twitter:title"[^>]*>/,`<meta name="twitter:title" content="${esc(e.title)}">`)
@@ -48,7 +51,7 @@ for(const[id,editions]of Object.entries(catalog.stories))for(const[lang,e]of Obj
  // a gated story link: only metadata is served before explicit parent consent.
  html=html.replace(/<div id="root">[\s\S]*?<\/div>/, '<div id="root"></div>');
  html=html.replace(/<noscript>[\s\S]*?<\/noscript>/g,'');
- html=html.replace('</head>',`<meta name="robots" content="noindex,nofollow"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">${Object.values(editions).map(a=>`<link rel="alternate" hreflang="${a===editions.en?'en':a===editions.hi?'hi':'ta'}" href="https://sandhyakatha.com${a.href}">`).join('')}</head>`);
+ html=html.replace('</head>',`<meta name="robots" content="noindex,nofollow"><meta property="og:locale" content="${ogLocale}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">${Object.values(editions).map(a=>`<link rel="alternate" hreflang="${a===editions.en?'en':a===editions.hi?'hi':'ta'}" href="https://sandhyakatha.com${a.href}">`).join('')}</head>`);
  const dir=join(root,'dist',e.href);mkdirSync(dir,{recursive:true});writeFileSync(join(dir,'index.html'),html);count++;
 }
 writeFileSync(join(root,'dist/data/direct-stories.json'),JSON.stringify(catalog));

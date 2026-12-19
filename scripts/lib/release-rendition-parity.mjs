@@ -171,6 +171,3 @@ export function releaseRenditionParityErrors(root,source,doc){
  const entry=legacyParityEntry(root,source,doc);
  return entry?errors.filter(error=>!entry.errors.includes(error)):errors;
 }
-export function runtimeRenditionKeys(root,source,doc){
- return Object.keys(legacyParityEntry(root,source,doc)?doc.lengths:source.lengths).sort();
-}

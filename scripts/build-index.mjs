@@ -29,7 +29,9 @@ for (const f of readdirSync(join(ROOT, 'content/stories')).filter(f => f.endsWit
   const s = read(`content/stories/${f}`);
   if (s.status !== 'published') continue;
   const hero = approvedHero(s);
-  const builtStory = { ...s, ...(hero ? { hero } : {}) };
+  const full = s.lengths.full;
+  if (full?.minutes !== 6) throw new Error(`${s.id}: a six-minute Full is required for publication`);
+  const builtStory = { ...s, lengths: { full }, ...(hero ? { hero } : {}) };
   const builtStoryJson = JSON.stringify(builtStory);
   const storyRevision = createHash('sha256').update(builtStoryJson).digest('hex').slice(0, 12);
   writeFileSync(join(ROOT, `public/data/s/${s.id}.json`), builtStoryJson);
@@ -41,7 +43,7 @@ for (const f of readdirSync(join(ROOT, 'content/stories')).filter(f => f.endsWit
     gated: !!s.audience.gated, careNote: s.audience.careNote ?? null,
     values: s.values, calendar: s.calendar ?? {},
     characters: s.characters.filter(c => c.role !== 'mentioned').map(c => c.ref),
-    minutes: Object.fromEntries(Object.entries(s.lengths).map(([k, v]) => [k, v.minutes])),
+    minutes: { full: full.minutes },
     linked: s.linked ?? null
   });
 }

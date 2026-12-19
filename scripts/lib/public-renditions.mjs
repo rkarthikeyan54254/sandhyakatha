@@ -1,12 +1,8 @@
 const esc = text => String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;')
   .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-export function renderPublicRenditions(lengths, labels, renderBlocks) {
-  const order = ['full', 'short', ...Object.keys(lengths).filter(k => !['full', 'short'].includes(k))];
-  return order.filter(length => lengths[length]).map(length => {
-    const rendition = lengths[length];
-    return `<!-- rendition:${length}:start --><details class="story-rendition" data-rendition="${esc(length)}" data-minutes="${rendition.minutes}"${length === 'full' ? ' open' : ''}><summary>${esc(labels[length] ?? length)} · ${rendition.minutes} ${esc(labels.minutes)}</summary><div class="prose">${renderBlocks(length, rendition)}</div></details><!-- rendition:${length}:end -->`;
-  }).join('\n');
+export function renderPublicFull(rendition, body) {
+  return `<!-- rendition:full:start --><section class="story-rendition" data-rendition="full" data-minutes="${esc(rendition.minutes)}"><div class="prose">${body}</div></section><!-- rendition:full:end -->`;
 }
 
 export function publicRenditionSection(html, length) {
@@ -33,8 +29,8 @@ export function publicRenditionErrors(html, lengths, resolveText) {
     const section = publicRenditionSection(html, length);
     if (!section) { errors.push(`${length}: public rendition section missing or duplicated`); continue; }
     if (!section.includes(`data-minutes="${rendition.minutes}"`)) errors.push(`${length}: public duration mismatch`);
-    if (length === 'full' && !/<details\b[^>]*\sopen(?:\s|>)/.test(section))
-      errors.push('full: public telling must be open by default');
+    if (length === 'full' && !/^<section\b[^>]*data-rendition="full"/.test(section))
+      errors.push('full: public telling must appear directly on the page');
     let remaining = plainText(section);
     for (const [i, block] of rendition.blocks.entries()) {
       if (block.t === 'beat') continue;

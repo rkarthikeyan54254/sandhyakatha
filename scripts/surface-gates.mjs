@@ -110,6 +110,8 @@ for (const file of storyFiles) {
 
   if (app.id !== s.id || app.version !== s.version)
     fail(s.id, `app JSON is not canonical v${s.version}`);
+  if (JSON.stringify(app.lengths) !== JSON.stringify({ full: s.lengths.full }))
+    fail(s.id, 'app JSON must contain only the exact canonical Full');
 
   expectText(s.id, text, s.title, 'title');
   expectText(s.id, text, s.source.work, 'source work');
@@ -117,7 +119,7 @@ for (const file of storyFiles) {
   expectText(s.id, text, s.source.traditionNote, 'tradition note');
   expectText(s.id, text, s.audience.careNote, 'care note');
 
-  for (const error of publicRenditionErrors(html, s.lengths, raw => audienceText(raw, lex)))
+  for (const error of publicRenditionErrors(html, { full: s.lengths.full }, raw => audienceText(raw, lex)))
     fail(s.id, error);
   const fullHtml = publicRenditionSection(html, 'full');
   const blocks = s.lengths.full.blocks;

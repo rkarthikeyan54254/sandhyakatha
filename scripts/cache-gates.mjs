@@ -112,7 +112,7 @@ else {
 const appSource = readFileSync(join(ROOT, 'src', 'App.tsx'), 'utf8');
 if (!appSource.includes('card?.storyRevision') || !appSource.includes('.json?v=${card.storyRevision}'))
   fail('App reader does not request content-revisioned story JSON');
-for (const retired of ['stories', 'corpus', 'story-art', 'stories-v2', 'corpus-v2']) {
+for (const retired of ['stories', 'corpus', 'story-art', 'stories-v2', 'corpus-v2', 'stories-v3', 'corpus-v3']) {
   if (!appSource.includes(`'${retired}'`))
     fail(`App cache migration does not retire ${retired}`);
 }

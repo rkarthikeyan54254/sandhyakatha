@@ -16,7 +16,6 @@ for (const rel of [
   'src/ui/Chrome.tsx',
   'src/ui/Tonight.tsx',
   'src/ui/Reader.tsx',
-  'src/ui/StoryLength.tsx',
   'src/ui/Shelf.tsx',
   'src/ui/Constellation.tsx',
   'src/ui/Why.tsx',
@@ -58,9 +57,8 @@ if (chooseBlock.includes("setTab('tonight')") || chooseBlock.includes("pushTabPa
 if (!app.includes('<Reader key={open.id}'))
   fail('Reader completion state must reset for a new canonical story, preserving the same story across languages');
 
-// Selected duration is independent of language, for opening and completing stories.
-for (const token of ["setLen(next === 'en'", "if (appLocale !== 'en' && len", "mode: appLocale === 'en' ?", "one_more: appLocale === 'en' &&", "one_more: (open?.locale ?? 'en') === 'en' &&"])
-  if (app.includes(token)) fail(`language-specific rendition downgrade remains: ${token}`);
+for (const token of ["setLen(", "mode: 'short'"])
+  if (app.includes(token)) fail(`The published app exposes a retired duration choice: ${token}`);
 
 // Product parity: locale is a property of the whole app, not only Tonight/Reader.
 const localeUi = source('src/lib/app-locale.ts');
@@ -87,12 +85,9 @@ for (const token of ["locale?: AppLocale","'hi-IN'","'ta-IN'","சாட்ப�
   if (!why.includes(token)) fail(`Why native product copy missing: ${token}`);
 
 const reader = source('src/ui/Reader.tsx');
-for (const token of ["localized ? 'short'", "story.lengths[key] ??", "!localized && len === 'more'"])
-  if (reader.includes(token)) fail(`Reader hides requested locale rendition: ${token}`);
-const lengthControls = source('src/ui/StoryLength.tsx');
-for (const token of ["setLen('short')", "setLen('full')", "setLen('more')", 'ui.storyLength'])
-  if (!lengthControls.includes(token)) fail(`shared rendition controls missing: ${token}`);
-if (!localeUi.includes('row.renditionMinutes')) fail('locale catalog must supply actual rendition durations');
+if (!reader.includes('story.lengths.full') || reader.includes('story.lengths.short'))
+  fail('The shared Reader must show only the approved Full');
+if (!localeUi.includes('row.renditionMinutes?.full')) fail('locale catalog must supply the Full duration');
 if (!reader.includes('localizedSourceWork') || !reader.includes('localizedSourceLocus'))
   fail('Reader must render native source metadata while retaining canonical evidence');
 for (const token of ['localized ? <>','copy.pronunciation','copy.nameHelp','story.displayNames?.[say.term]'])
@@ -120,8 +115,8 @@ const family = source('src/ui/FamilyControls.tsx');
 for (const token of ['familyCopy(p.locale)', 'p.setActive(c.id)', 'p.patchChild(c.id',
   'p.addChild', 'p.removeChild(c.id)', 'p.repairChildConflict(conflict.id, i)', 'p.setGate'])
   if (!family.includes(token)) fail(`shared family action missing: ${token}`);
-if ((tonight.match(/<StoryLength /g) ?? []).length !== 2)
-  fail('English and native Tonight must both expose shared length controls');
+if ((tonight.match(/className="read-time"/g) ?? []).length !== 2 || tonight.includes('<StoryLength'))
+  fail('English and native Tonight must show one read-aloud duration');
 if (!tonight.includes('pan: Panchanga') || !tonight.includes('localeReason(pick.reason, locale)'))
   fail('locale Tonight must preserve date/panchanga and Why-tonight structure');
 for (const token of ['localizedPanchanga','localizedSourceWork','localizedSourceLocus','onShelf'])

@@ -203,6 +203,7 @@ human review is deliberately non-automatable.
 - Every name is wrapped `«Like This»` and must exist in the lexicon with native
   script, respelling and gloss. A parent must never have to guess how to say a
   name in front of their child.
+- **Published reading format.** The website and reader serve the six-minute Full in English, Tamil, and Hindi. Short manuscripts stay in editorial source for review records and existing excerpt workflows.
 - **Each length is written, not truncated.** The short rendition is a different
   telling with its own turn and its own last line — not the long one with
   paragraphs deleted.
@@ -212,7 +213,7 @@ human review is deliberately non-automatable.
   that actually produce the labels we print are **`short` 300–360 words
   (3 minutes)** and **`full` 650–680 words (6 minutes — the ceiling drops as you add beats, since each is 0.05 of a minute)**. The older numbers
   here said 330–390 and 650–720; both top ends round up to the next minute, and
-  the public story page promises "the three-minute telling". The validator recomputes
+  the two authored durations round differently. The validator recomputes
   `minutes` from the actual text and will not let a label lie — if your full
   telling comes out at 4 minutes, the telling is short, not the label wrong.
   **The whole product promises six minutes. A `full` rendition that does not

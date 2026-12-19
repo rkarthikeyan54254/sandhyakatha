@@ -3,33 +3,33 @@ import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync,
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { publicRenditionErrors, publicRenditionSection } from '../scripts/lib/public-renditions.mjs';
+import { publicRenditionErrors, publicRenditionSection, renderPublicFull } from '../scripts/lib/public-renditions.mjs';
 import { gitBlobSha1, localeContentHash } from '../scripts/lib/locale-content.mjs';
 
 const lengths = {
   full: { minutes: 6, blocks: [{ t: 'p', text: 'Full first scene' }, { t: 'beat' },
-    { t: 'aside', text: 'Parent context' }, { t: 'slow', text: 'Full landing' }] },
-  short: { minutes: 3, blocks: [{ t: 'p', text: 'Short turn' }, { t: 'slow', text: 'Short landing' }] }
+    { t: 'aside', text: 'Parent context' }, { t: 'slow', text: 'Full landing' }] }
 };
-const html = `<!-- rendition:full:start --><details data-rendition="full" data-minutes="6" open><summary>Full · 6 min</summary><div class="prose"><p>Full first scene</p><div class="beat">pause</div><aside class="note">Parent context</aside><p class="slow">Full landing</p></div></details><!-- rendition:full:end -->
-<!-- rendition:short:start --><details data-rendition="short" data-minutes="3"><summary>Short · 3 min</summary><div class="prose"><p>Short turn</p><p class="slow">Short landing</p></div></details><!-- rendition:short:end -->`;
+const html = renderPublicFull(lengths.full,
+  '<p>Full first scene</p><div class="beat">pause</div><aside class="note">Parent context</aside><p class="slow">Full landing</p>');
+const short = '<!-- rendition:short:start --><div data-rendition="short" data-minutes="3">Short turn</div><!-- rendition:short:end -->';
 describe('public rendition evidence', () => {
-  it('accepts both complete tellings with full open by default', () => {
+  it('accepts the complete Full on the page', () => {
     expect(publicRenditionErrors(html, lengths, x => x)).toEqual([]);
   });
-  it('rejects short-only pages despite complete source metadata', () => {
-    const shortOnly = html.slice(html.indexOf('<!-- rendition:short:start -->'));
-    expect(publicRenditionErrors(shortOnly, lengths, x => x).join('\n')).toContain('full: public rendition section missing');
+  it('rejects Short content, even when Full is present', () => {
+    expect(publicRenditionErrors(html + short, lengths, x => x).join('\n')).toContain('public rendition choices');
+    expect(publicRenditionErrors(short, lengths, x => x).join('\n')).toContain('full: public rendition section missing');
   });
   it('rejects omitted, replaced, and reordered text within the correct wrapper', () => {
     for (const changed of [html.replace('Full first scene</p>', 'Short turn</p>'),
       html.replace('Full first scene</p>', 'Full landing</p>').replace('Full landing</p></div>', 'Full first scene</p></div>')])
       expect(publicRenditionErrors(changed, lengths, x => x).join('\n')).toContain('missing or out of order');
   });
-  it('rejects hiding full by default and a misleading duration', () => {
-    const errors = publicRenditionErrors(html.replace(' open>', '>').replace('data-minutes="6"', 'data-minutes="3"'), lengths, x => x);
+  it('rejects collapsing the Full or misstating its duration', () => {
+    const errors = publicRenditionErrors(html.replace('<section', '<details').replace('</section>', '</details>').replace('data-minutes="6"', 'data-minutes="3"'), lengths, x => x);
     expect(errors).toContain('full: public duration mismatch');
-    expect(errors).toContain('full: public telling must be open by default');
+    expect(errors).toContain('full: public telling must appear directly on the page');
   });
 });
 
@@ -58,7 +58,7 @@ describe('real reviewed locale runtime and public rendering', () => {
     return { root, id, run: script => spawnSync(process.execPath, [join(root, `scripts/${script}.mjs`)], { encoding: 'utf8' }),
       read: file => JSON.parse(readFileSync(join(root, file), 'utf8')) };
   }
-  it('preserves both reviewed tellings through generation, catalog, static pages, and gates', () => {
+  it('serves the exact reviewed Full through generation, catalog, static pages, and gates', () => {
     const f = fixture();
     try {
       for (const script of ['build-runtime-locales', 'runtime-locale-gates', 'prerender-public-locales', 'public-locale-gates']) {
@@ -67,11 +67,11 @@ describe('real reviewed locale runtime and public rendering', () => {
       for (const language of ['hi', 'ta']) {
         const doc = f.read(`content/locales/${language}/${f.id}.json`);
         const runtime = f.read(`public/data/l/${language}/${f.id}.json`);
-        expect(Object.keys(runtime.lengths).sort()).toEqual(['full', 'short']);
-        for (const length of ['full', 'short']) expect(runtime.lengths[length].blocks).toEqual(doc.lengths[length].blocks);
+        expect(Object.keys(runtime.lengths)).toEqual(['full']);
+        expect(runtime.lengths.full.blocks).toEqual(doc.lengths.full.blocks);
         const rendered = readFileSync(join(f.root, `dist/s/${f.id}/${language}/index.html`), 'utf8');
-        expect(publicRenditionSection(rendered, 'full')).toContain(' open>');
-        expect(publicRenditionSection(rendered, 'short')).toContain('data-minutes="3"');
+        expect(publicRenditionSection(rendered, 'full')).toMatch(/^<section/);
+        expect(publicRenditionSection(rendered, 'short')).toBe('');
       }
       const path = join(f.root, `dist/s/${f.id}/ta/index.html`);
       const rendered = readFileSync(path, 'utf8');
@@ -101,7 +101,10 @@ describe('real reviewed locale runtime and public rendering', () => {
         const result = f.run(script); expect(result.stderr).toBe(''); expect(result.status).toBe(0);
       }
       for (const language of ['hi', 'ta']) {
-        expect(f.read(`public/data/l/${language}/${f.id}.json`).audience.gated).toBe(true);
+        const runtime = f.read(`public/data/l/${language}/${f.id}.json`);
+        expect(runtime.audience.gated).toBe(true);
+        expect(runtime.publicPath).toBe(`/read/${f.id}/${language}/`);
+        expect(Object.keys(runtime.lengths)).toEqual(['full']);
         expect(existsSync(join(f.root, `dist/s/${f.id}/${language}/index.html`))).toBe(false);
       }
     } finally { rmSync(f.root, { recursive: true, force: true }); }
