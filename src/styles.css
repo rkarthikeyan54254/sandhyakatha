@@ -785,9 +785,12 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .app[data-locale="hi-IN"] .wordmark i{font-family:"Noto Serif Devanagari",var(--read);letter-spacing:0}
 .app[data-locale="ta-IN"] .wordmark i{font-family:"Noto Serif Tamil",var(--read);letter-spacing:0}
 
-/* Sharing remains available on parent-gated direct story links. */
-.story-share{margin:28px 0;padding:20px 0;border-top:1px solid var(--line)}
+/* Story sharing on the reader and consent screen. */
+.story-share{margin:16px 0 24px;font-family:var(--ui)}
+.story-share-label{margin:0 0 7px;color:var(--paper-dim);font-size:13px;font-weight:700}
 .story-share-actions{display:flex;flex-wrap:wrap;gap:10px}
 .story-share-actions a,.story-share-actions button{display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid var(--line);border-radius:8px;color:var(--paper);background:transparent;font:inherit;text-decoration:none;cursor:pointer}
 .story-share-actions a:hover,.story-share-actions button:hover{border-color:var(--muted)}
-.story-share [role="status"]{min-height:1.5em;font-size:13px;color:var(--muted)}
+.story-share [role="status"]{margin:6px 0 0;font-size:13px;color:var(--paper-dim)}
+.story-share [role="status"]:empty{margin:0}
+.story-share input{width:100%;margin-top:6px;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--night-2);color:var(--paper);font:inherit}

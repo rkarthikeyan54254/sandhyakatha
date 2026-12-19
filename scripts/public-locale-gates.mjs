@@ -93,7 +93,7 @@ for (const pub of cfg.editions ?? []) {
   const closeQuestionMarker=`data-close-question-source="${encodeURIComponent(doc.close.question)}"`;
   if (!html.includes(closeQuestionMarker))
     fail(`${key}: exact reviewed close-question marker missing`);
-  if (!html.includes('data-share=')) fail(`${key}: public share action missing`);
+  if (!html.includes('data-story-share=')) fail(`${key}: public share action missing`);
 
   const expectedOg=`https://sandhyakatha.com/og/${pub.storyId}.jpg?v=${source.version}`;
   if (!html.includes(`property="og:image" content="${expectedOg}"`))

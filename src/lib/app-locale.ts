@@ -45,8 +45,6 @@ export interface ReaderUi {
   age: string;
   chooseTomorrow: string;
   tomorrow: string;
-  share: string;
-  copied: string;
   done: string;
   wrongSummary: string;
   wrongPrompt: string;
@@ -125,8 +123,6 @@ const UI: Record<AppLocale, LocaleUi> = {
       age: 'Age',
       chooseTomorrow: 'Choose tomorrow',
       tomorrow: 'Tomorrow night',
-      share: 'Share this story',
-      copied: 'Story link copied',
       done: 'Done',
       wrongSummary: "Something isn't right here",
       wrongPrompt: 'If a name, a detail or a tradition is wrong here, tell us. Nobody needs an account and we do not ask who you are — so please leave your own details out of the box.',
@@ -180,8 +176,6 @@ const UI: Record<AppLocale, LocaleUi> = {
       age: 'उम्र',
       chooseTomorrow: 'कल की कहानी चुनें',
       tomorrow: 'कल रात',
-      share: 'यह कहानी साझा करें',
-      copied: 'कहानी का लिंक कॉपी हो गया',
       done: 'पूरा हुआ',
       wrongSummary: 'यहाँ कुछ सही नहीं लग रहा',
       wrongPrompt: 'अगर किसी नाम, विवरण या परंपरा में गलती लगे, हमें बताइए। खाता या नाम देने की जरूरत नहीं है; कृपया अपनी निजी जानकारी न लिखें।',
@@ -235,8 +229,6 @@ const UI: Record<AppLocale, LocaleUi> = {
       age: 'வயது',
       chooseTomorrow: 'நாளைய கதையைத் தேர்வு செய்',
       tomorrow: 'நாளை இரவு',
-      share: 'இந்தக் கதையைப் பகிரவும்',
-      copied: 'கதை இணைப்பு நகலெடுக்கப்பட்டது',
       done: 'முடிந்தது',
       wrongSummary: 'இங்கே ஏதோ சரியாக இல்லை',
       wrongPrompt: 'பெயர், விவரம் அல்லது மரபு குறித்த ஏதாவது தவறாகத் தோன்றினால் எங்களுக்குச் சொல்லுங்கள். கணக்கோ பெயரோ தேவையில்லை; உங்கள் தனிப்பட்ட தகவலை எழுத வேண்டாம்.',

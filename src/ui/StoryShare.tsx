@@ -1,15 +1,11 @@
 import { useState } from 'react';
-import { localeUi, type AppLocale } from '../lib/app-locale';
+import type { AppLocale } from '../lib/app-locale';
+import shareCopy from '../lib/story-share-copy.json';
 
 /** Share only an editorial route, never the visitor's query string or family state. */
 export default function StoryShare({ title, href, locale }: { title: string; href: string; locale: AppLocale }) {
-  const copy = localeUi(locale).reader;
+  const copy = shareCopy[locale];
   const [state, setState] = useState<'idle' | 'copied' | 'failed'>('idle');
-  const labels = locale === 'hi-IN'
-    ? { copy: 'लिंक कॉपी करें', failed: 'लिंक कॉपी नहीं हुआ। फिर कोशिश करें।' }
-    : locale === 'ta-IN'
-    ? { copy: 'இணைப்பை நகலெடுக்கவும்', failed: 'இணைப்பை நகலெடுக்க முடியவில்லை. மீண்டும் முயலவும்.' }
-    : { copy: 'Copy link', failed: 'Could not copy the link. Please try again.' };
   const url = new URL(href, 'https://sandhyakatha.com');
   const text = `${title}\n${url.href}`;
   async function copyLink() {
@@ -19,23 +15,25 @@ export default function StoryShare({ title, href, locale }: { title: string; hre
     } catch { setState('failed'); }
   }
   async function share() {
-    if (typeof navigator.share === 'function') {
-      try { await navigator.share({ title, url: url.href }); return; }
-      catch (error) { if (error instanceof DOMException && error.name === 'AbortError') return; }
+    try { await navigator.share({ title, url: url.href }); }
+    catch (error) {
+      if (error instanceof DOMException && error.name === 'AbortError') return;
+      await copyLink();
     }
-    await copyLink();
   }
-  return <section className="story-share" aria-label={copy.share}>
-    <p className="eyebrow">{copy.share}</p>
+  return <section className="story-share" aria-label={copy.label}>
+    <p className="story-share-label">{copy.label}</p>
     <div className="story-share-actions">
       <a href={`https://wa.me/?text=${encodeURIComponent(text)}`} target="_blank" rel="noopener noreferrer"><ShareIcon kind="whatsapp" />WhatsApp</a>
-      <button onClick={() => void copyLink()}><ShareIcon kind="copy" />{labels.copy}</button>
-      <button onClick={() => void share()}><ShareIcon kind="share" />{copy.share}</button>
+      <a href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url.href)}`} target="_blank" rel="noopener noreferrer">Facebook</a>
+      <button type="button" onClick={() => void copyLink()}><ShareIcon kind="copy" />{copy.copy}</button>
+      {typeof globalThis.navigator?.share === 'function' &&
+        <button type="button" onClick={() => void share()}><ShareIcon kind="share" />{copy.more}</button>}
     </div>
-    <p role="status">{state === 'copied' ? copy.copied : state === 'failed' ? labels.failed : ''}</p>
+    <p role="status">{state === 'copied' ? copy.copied : state === 'failed' ? copy.failed : ''}</p>
+    {state === 'failed' && <input aria-label={copy.link} value={url.href} readOnly autoFocus onFocus={e => e.currentTarget.select()} />}
   </section>;
 }
-
 
 function ShareIcon({ kind }: { kind: 'whatsapp' | 'copy' | 'share' }) {
   return <svg className="shareicon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">

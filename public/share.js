@@ -9,6 +9,40 @@
                 '_blank', 'noopener');
   }
 
+  document.querySelectorAll('[data-story-share]').forEach(function (section) {
+    var data = JSON.parse(section.dataset.storyShare);
+    var copy = section.querySelector('[data-story-share-copy]');
+    var native = section.querySelector('[data-story-share-native]');
+    var link = section.querySelector('[data-story-share-link]');
+    var status = section.querySelector('[role="status"]');
+
+    async function copyLink() {
+      try {
+        await navigator.clipboard.writeText(data.url);
+        link.hidden = true;
+        status.textContent = section.dataset.copied;
+      } catch {
+        status.textContent = section.dataset.copyFailed;
+        link.hidden = false;
+        link.focus();
+        link.select();
+      }
+    }
+
+    copy.hidden = false;
+    copy.addEventListener('click', copyLink);
+    if (typeof navigator.share === 'function') {
+      native.hidden = false;
+      native.addEventListener('click', async function () {
+        try {
+          await navigator.share({ title: data.title, url: data.url });
+        } catch (error) {
+          if (error?.name !== 'AbortError') await copyLink();
+        }
+      });
+    }
+  });
+
   document.addEventListener('click', function (ev) {
     var btn = ev.target.closest && ev.target.closest('button[data-share]');
     if (!btn) return;

@@ -59,13 +59,13 @@ export default function DirectStory({ route }: { route: DirectRoute | null }) {
         : !edition ? <p role="status">{copy.loading}</p>
         : !story ? <article className="story direct-gate">
           <h1>{edition.title}</h1><p className="tease">{edition.tease}</p>
+          <StoryShare title={edition.title} href={edition.href} locale={locale} />
           <div className="attrib"><p><b>{copy.parent}</b> · {copy.age} {edition.minAge}+</p><p className="care">{edition.careNote}</p><p>{copy.choice}</p></div>
           {edition.hero && <figure className="storyart"><div className="storyart-frame"><img src={edition.hero} alt={edition.title} /></div></figure>}
           {error && <p role="alert">{copy.failed}</p>}
           <button className="begin" disabled={busy} onClick={() => void continueReading()}>{busy ? copy.loading : copy.continue}</button>
         </article>
         : <Reader key={story.id} story={story} lex={lex} next={null} locale={locale} hasProfile={false} readOnly onBack={home} onHeard={() => {}} onRead={() => {}} onPersonalize={home} backLabel={ui.shelfTab} />}
-      {edition && !story && <StoryShare title={edition.title} href={edition.href} locale={locale} />}
     </main>
   </div>;
 }

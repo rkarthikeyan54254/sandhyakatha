@@ -65,6 +65,7 @@ export default function Reader({ story, lex, next, tomorrow, readBefore, hasProf
 
       <article className="story" lang={ui.language}>
         <h1>{story.title}</h1>
+        <StoryShare title={story.title} href={sharePath} locale={locale} />
         <div className="attrib">
           <p className="s" title={`${story.source.work} — ${story.source.locus}`}><b>{localizedSourceWork(story.source.work, locale)}</b>{localizedSourceLocus(story.source.locus, locale) ? <> — {localizedSourceLocus(story.source.locus, locale)}</> : null}</p>
           {story.source.traditionNote && <p className="trad"><b>{copy.traditionNote}</b> {line(story.source.traditionNote)}</p>}
@@ -157,8 +158,6 @@ export default function Reader({ story, lex, next, tomorrow, readBefore, hasProf
             <button className="mark" onClick={onBack}>{copy.done}</button>
           </section>
         )}
-
-        <StoryShare title={story.title} href={sharePath} locale={locale} />
 
         <Wrong id={story.id} version={story.version} copy={copy} />
       </article>

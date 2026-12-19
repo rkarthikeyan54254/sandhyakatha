@@ -40,6 +40,7 @@ const commonStructure = [
   'class="story-head"',
   'data-locale-switch',
   'class="story-title"',
+  'class="story-share"',
   'class="attrib"',
   'class="meta"',
   'class="prose"',
@@ -78,7 +79,7 @@ for (const row of publicRows) {
     requireText(html, `hreflang="${lang}" href="${SITE}/s/${row.id}/${lang}/"`, label);
   }
   requireText(html, 'class="wrong"', label);
-  requireText(html, 'class="send"', label);
+  requireText(html, 'class="follow"', label);
   if (media[row.id]?.image?.status === 'approved') {
     requireText(html, 'class="storyart"', label);
     requireText(html, 'class="storyart-frame"', label);

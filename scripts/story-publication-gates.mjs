@@ -102,10 +102,28 @@ await each(pages, async page => {
   } else {
     assert.match(html, /<section[^>]*data-rendition="full"[^>]*data-minutes="6"/, path + ' Full visible without expansion');
     assert.deepEqual([...html.matchAll(/data-rendition="([^"]+)"/g)].map(match => match[1]), ['full'], path + ' public rendition markup');
-    const encoded = html.match(/data-share='([^']+)'/)?.[1];
-    assert.ok(encoded, path + ' share control');
-    const shared = new URL(JSON.parse(encoded.replaceAll('&#39;', "'").replaceAll('&amp;', '&')).url);
-    assert.equal(shared.origin + shared.pathname, absolute, path + ' share control target');
+    const share = html.match(/<section[^>]+data-story-share='([^']+)'[^>]*>[\s\S]*?<\/section>/);
+    assert.ok(share, path + ' story sharing controls');
+    assert.ok(share.index > html.indexOf('</h1>') && share.index < html.indexOf('data-rendition='),
+      path + ' sharing must be visible above the narration');
+    const entities = { '&amp;': '&', '&#39;': "'", '&quot;': '"', '&lt;': '<' };
+    const decodeAttribute = value => value.replace(/&amp;|&#39;|&quot;|&lt;/g, entity => entities[entity]);
+    const payload = JSON.parse(decodeAttribute(share[1]));
+    assert.deepEqual(payload, { title: runtime.title, url: absolute }, path + ' native share payload');
+
+    const whatsapp = share[0].match(/data-share-platform="whatsapp" href="([^"]+)"/)?.[1];
+    const facebook = share[0].match(/data-share-platform="facebook" href="([^"]+)"/)?.[1];
+    assert.ok(whatsapp && facebook, path + ' direct social links');
+    const whatsAppUrl = new URL(decodeAttribute(whatsapp));
+    assert.equal(whatsAppUrl.origin, 'https://wa.me', path + ' WhatsApp destination');
+    assert.equal(whatsAppUrl.searchParams.get('text')?.split('\n').at(-1), absolute, path + ' WhatsApp story URL');
+    const facebookUrl = new URL(decodeAttribute(facebook));
+    assert.equal(facebookUrl.origin + facebookUrl.pathname, 'https://www.facebook.com/sharer/sharer.php',
+      path + ' Facebook destination');
+    assert.equal(facebookUrl.searchParams.get('u'), absolute, path + ' Facebook story URL');
+    assert.ok(share[0].includes('data-story-share-copy') && share[0].includes('data-story-share-native'),
+      path + ' copy and native share buttons');
+    assert.ok(html.includes('<script src="/share.js" defer>'), path + ' story sharing script');
   }
 
   for (const alternate of pages.filter(other => other.id === id)) {

@@ -1,0 +1,26 @@
+{
+  "en": {
+    "label": "Share this story",
+    "copy": "Copy link",
+    "more": "More ways to share",
+    "copied": "Story link copied",
+    "failed": "Could not copy the link. Copy it from the field below.",
+    "link": "Story link"
+  },
+  "hi-IN": {
+    "label": "यह कहानी साझा करें",
+    "copy": "लिंक कॉपी करें",
+    "more": "साझा करने के और विकल्प",
+    "copied": "कहानी का लिंक कॉपी हो गया",
+    "failed": "लिंक कॉपी नहीं हुआ। नीचे दिए गए लिंक को कॉपी करें।",
+    "link": "कहानी का लिंक"
+  },
+  "ta-IN": {
+    "label": "இந்தக் கதையைப் பகிரவும்",
+    "copy": "இணைப்பை நகலெடுக்கவும்",
+    "more": "பகிர்வதற்கான பிற வழிகள்",
+    "copied": "கதை இணைப்பு நகலெடுக்கப்பட்டது",
+    "failed": "இணைப்பை நகலெடுக்க முடியவில்லை. கீழே உள்ள இணைப்பை நகலெடுக்கவும்.",
+    "link": "கதை இணைப்பு"
+  }
+}

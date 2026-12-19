@@ -70,17 +70,18 @@ it('uses actual locale rendition durations without borrowing canonical full meta
   expect(cardsForAppLocale([card], catalog, 'ta-IN')[0].minutes).toEqual({ full: 6 });
 });
 
-it.each(['en', 'hi-IN', 'ta-IN'] as AppLocale[])('shows share icons before completion for public and gated shelf readers in %s', locale => {
+it.each(['en', 'hi-IN', 'ta-IN'] as AppLocale[])('shows social sharing before completion for public and gated shelf readers in %s', locale => {
   for (const gated of [false, true]) {
     const s = story(locale); s.audience.gated = gated;
     const heard = vi.fn();
     const tree = create(<Reader story={s} locale={locale} lex={{}} next={null}
       hasProfile onBack={vi.fn()} onHeard={heard} onRead={vi.fn()} onPersonalize={vi.fn()} />);
     const sharing = tree.root.findByProps({ className: 'story-share' });
-    expect(sharing.findAllByType('svg')).toHaveLength(3);
-    const wa = new URL(sharing.findByType('a').props.href);
+    const [wa, facebook] = sharing.findAllByType('a').map(link => new URL(link.props.href));
     const suffix = locale === 'en' ? '' : locale.slice(0, 2) + '/';
-    expect(wa.searchParams.get('text')).toContain(`https://sandhyakatha.com/${gated ? 'read' : 's'}/${s.id}/${suffix}`);
+    const url = `https://sandhyakatha.com/${gated ? 'read' : 's'}/${s.id}/${suffix}`;
+    expect(wa.searchParams.get('text')).toContain(url);
+    expect(facebook.searchParams.get('u')).toBe(url);
     expect(heard).not.toHaveBeenCalled();
     act(() => tree.root.findByProps({ className: 'mark' }).props.onClick());
     expect(tree.root.findAllByProps({ className: 'story-share' })).toHaveLength(1);
