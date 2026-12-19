@@ -2,18 +2,18 @@
 
 Finish the Full tellings in English, Tamil, and Hindi. Keep Short available during the rollout. Remove Short from the website after every published story has an approved Full telling in all three languages and the live reading paths are verified.
 
-## Progress on 18 December 2026
+## Progress on 19 December 2026
 
 | Measure | Count |
 | --- | ---: |
 | Published stories in the catalog | 96 |
-| Stories with both Tamil and Hindi Full available | 77 |
-| Stories still missing both Tamil and Hindi Full | 19 |
-| Missing Tamil Full editions | 19 |
-| Missing Hindi Full editions | 19 |
-| Native Full editions published in the latest five-story release | 10 |
+| Stories with both Tamil and Hindi Full available | 96 |
+| Stories still missing both Tamil and Hindi Full | 0 |
+| Missing Tamil Full editions | 0 |
+| Missing Hindi Full editions | 0 |
+| Native Full editions published in the final release | 38 |
 
-The counts reflect the published catalog and the verified releases through 18 December. [Catalog on main](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/canon.json) · [Tracked legacy gaps](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/locale-parity-baseline.json)
+The counts reflect the published catalog and the verified releases through 19 December. [Catalog on main](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/canon.json) · [Tracked legacy gaps](https://github.com/rkarthikeyan54254/sandhyakatha/blob/main/content/locale-parity-baseline.json)
 
 ## Published and verified on 17 December
 
@@ -112,9 +112,31 @@ All fifteen pages open on the six-minute Full and offer Short. Parent questions 
 
 All fifteen editions open on the six-minute Full and offer Short. For Pārvatī, the 10+ parent note comes first in all three languages. The source notes distinguish the Palani mango contest from the Śiva Purāṇa’s marriage contest and credit both the Śiva Purāṇa and Kālidāsa for Pārvatī’s test. [Production verification](evidence/vamana-to-parvati-release-2026-12-18.json) · [Source notes](evidence/vamana-to-parvati-sources-2026-12-18.md)
 
-## Approved for the final Full release
+## Published and verified on 19 December
 
-All 38 Tamil and Hindi Full tellings for the remaining 19 stories have human approval and reported six-minute readings. The release carries the source and parent-note corrections. The native Shorts retain their recorded wording and timing. Check off the 19 stories when their reading paths are verified in production. [Source notes](evidence/final-nineteen-sources-2026-12-19.md) · [Release evidence](evidence/final-nineteen-release-2026-12-19.json)
+### Final nineteen
+
+- [x] **The Boy Who Waited Three Nights** — [English](https://sandhyakatha.com/s/nachiketa-three-nights/) · [Tamil](https://sandhyakatha.com/s/nachiketa-three-nights/ta/) · [Hindi](https://sandhyakatha.com/s/nachiketa-three-nights/hi/)
+- [x] **The Chariot** — [English](https://sandhyakatha.com/s/chariot-and-horses/) · [Tamil](https://sandhyakatha.com/s/chariot-and-horses/ta/) · [Hindi](https://sandhyakatha.com/s/chariot-and-horses/hi/)
+- [x] **Śvetaketu and the Salt** — [English](https://sandhyakatha.com/s/svetaketu-salt/) · [Tamil](https://sandhyakatha.com/s/svetaketu-salt/ta/) · [Hindi](https://sandhyakatha.com/s/svetaketu-salt/hi/)
+- [x] **Satyakāma Says the Hard Thing** — [English](https://sandhyakatha.com/s/satyakama-truth/) · [Tamil](https://sandhyakatha.com/s/satyakama-truth/ta/) · [Hindi](https://sandhyakatha.com/s/satyakama-truth/hi/)
+- [x] **The Gods Who Could Not Burn a Blade of Grass** — [English](https://sandhyakatha.com/s/kena-blade-grass/) · [Tamil](https://sandhyakatha.com/s/kena-blade-grass/ta/) · [Hindi](https://sandhyakatha.com/s/kena-blade-grass/hi/)
+- [x] **Two Birds on One Tree** — [English](https://sandhyakatha.com/s/two-birds/) · [Tamil](https://sandhyakatha.com/s/two-birds/ta/) · [Hindi](https://sandhyakatha.com/s/two-birds/hi/)
+- [x] **Maitreyi's Question** — [English](https://sandhyakatha.com/s/maitreyi-wealth/) · [Tamil](https://sandhyakatha.com/s/maitreyi-wealth/ta/) · [Hindi](https://sandhyakatha.com/s/maitreyi-wealth/hi/)
+- [x] **Carried In on Someone’s Shoulders** — [English](https://sandhyakatha.com/s/panar-shoulders/) · [Tamil](https://sandhyakatha.com/s/panar-shoulders/ta/) · [Hindi](https://sandhyakatha.com/s/panar-shoulders/hi/)
+- [x] **Hanumān Wrote One Too** — [English](https://sandhyakatha.com/s/hanuman-own-ramayana/) · [Tamil](https://sandhyakatha.com/s/hanuman-own-ramayana/ta/) · [Hindi](https://sandhyakatha.com/s/hanuman-own-ramayana/hi/)
+- [x] **Gaṇeśa's One Condition** — [English](https://sandhyakatha.com/s/ganesha-condition/) · [Tamil](https://sandhyakatha.com/s/ganesha-condition/ta/) · [Hindi](https://sandhyakatha.com/s/ganesha-condition/hi/)
+- [x] **The Buffalo Nobody Could Fight** — [English](https://sandhyakatha.com/s/durga-mahishasura/) · [Tamil](https://sandhyakatha.com/s/durga-mahishasura/ta/) · [Hindi](https://sandhyakatha.com/s/durga-mahishasura/hi/)
+- [x] **The Woman Who Fed the World** — [English](https://sandhyakatha.com/s/shakambhari/) · [Tamil](https://sandhyakatha.com/s/shakambhari/ta/) · [Hindi](https://sandhyakatha.com/s/shakambhari/hi/)
+- [x] **Śiva Goes Begging at His Own Door** — [English](https://sandhyakatha.com/s/annapurna-bhiksha/) · [Tamil](https://sandhyakatha.com/s/annapurna-bhiksha/ta/) · [Hindi](https://sandhyakatha.com/s/annapurna-bhiksha/hi/)
+- [x] **The Foot She Almost Stepped On** — [English](https://sandhyakatha.com/s/kali-stops/) · [Tamil](https://sandhyakatha.com/s/kali-stops/ta/) · [Hindi](https://sandhyakatha.com/s/kali-stops/hi/)
+- [x] **The Blade of Grass Kubera Couldn't Outweigh** — [English](https://sandhyakatha.com/s/durva-kubera-scale/) · [Tamil](https://sandhyakatha.com/s/durva-kubera-scale/ta/) · [Hindi](https://sandhyakatha.com/s/durva-kubera-scale/hi/)
+- [x] **The Night We Don't Look at the Moon** — [English](https://sandhyakatha.com/s/ganesha-moon/) · [Tamil](https://sandhyakatha.com/s/ganesha-moon/ta/) · [Hindi](https://sandhyakatha.com/s/ganesha-moon/hi/)
+- [x] **The Blade of Darbha in the Water Spout** — [English](https://sandhyakatha.com/s/sukra-spout/) · [Tamil](https://sandhyakatha.com/s/sukra-spout/ta/) · [Hindi](https://sandhyakatha.com/s/sukra-spout/hi/)
+- [x] **The Garland Indra Did Not Get Down For** — [English](https://sandhyakatha.com/s/lakshmi-leaves-indra/) · [Tamil](https://sandhyakatha.com/s/lakshmi-leaves-indra/ta/) · [Hindi](https://sandhyakatha.com/s/lakshmi-leaves-indra/hi/)
+- [x] **The Feast Kubera Could Not Finish** — [English](https://sandhyakatha.com/s/kubera-feast/) · [Tamil](https://sandhyakatha.com/s/kubera-feast/ta/) · [Hindi](https://sandhyakatha.com/s/kubera-feast/hi/)
+
+All 57 reading paths open on the six-minute Full and offer Short. The 38 native Shorts retain their original text and timing. The parent notes mark the scope of the source corrections. [Production verification](evidence/final-nineteen-release-2026-12-19.json) · [Source notes](evidence/final-nineteen-sources-2026-12-19.md)
 
 ## Checklist for each story
 
@@ -125,69 +147,17 @@ All 38 Tamil and Hindi Full tellings for the remaining 19 stories have human app
 - [ ] Publish all three editions. Check that social and direct story links open Full without a tap. Check parent-gated stories through the reader with the gate enabled.
 - [ ] Record the release and verification evidence and update the counts above.
 
-## Stories awaiting published Full in Tamil and Hindi
+## Full tellings coverage
 
-Check off a story when the entire per-story checklist is done.
-
-### Rāmāyaṇa
-
-
-### Mahābhārata
-
-
-### Bhāgavata Purāṇa
-
-
-### Śiva Purāṇa
-
-
-### Upaniṣads
-
-- [ ] **The Boy Who Waited Three Nights** — `nachiketa-three-nights`
-- [ ] **The Chariot** — `chariot-and-horses`
-- [ ] **Śvetaketu and the Salt** — `svetaketu-salt`
-- [ ] **Satyakāma Says the Hard Thing** — `satyakama-truth`
-- [ ] **The Gods Who Could Not Burn a Blade of Grass** — `kena-blade-grass`
-- [ ] **Two Birds on One Tree** — `two-birds`
-- [ ] **Maitreyi's Question** — `maitreyi-wealth`
-
-### Āḻvārs
-
-- [ ] **Carried In on Someone’s Shoulders** — `panar-shoulders`
-
-### Other Rāmāyaṇa tellings
-
-- [ ] **Hanumān Wrote One Too** — `hanuman-own-ramayana`
-
-### Origin stories
-
-- [ ] **Gaṇeśa's One Condition** — `ganesha-condition`
-
-### Other Purāṇas
-
-- [ ] **The Buffalo Nobody Could Fight** — `durga-mahishasura`
-- [ ] **The Woman Who Fed the World** — `shakambhari`
-- [ ] **Śiva Goes Begging at His Own Door** — `annapurna-bhiksha`
-- [ ] **The Foot She Almost Stepped On** — `kali-stops`
-- [ ] **The Blade of Grass Kubera Couldn't Outweigh** — `durva-kubera-scale`
-- [ ] **The Night We Don't Look at the Moon** — `ganesha-moon`
-- [ ] **The Blade of Darbha in the Water Spout** — `sukra-spout`
-
-### Viṣṇu Purāṇa
-
-- [ ] **The Garland Indra Did Not Get Down For** — `lakshmi-leaves-indra`
-
-### Folk tradition
-
-- [ ] **The Feast Kubera Could Not Finish** — `kubera-feast`
+All 96 stories now have English, Tamil, and Hindi Full tellings.
 
 ## Website cutover
 
 - [x] Record the Full-first rollout order.
 - [x] Save the first six native Full approvals, with durations attached where reported.
-- [ ] Bring all 19 outstanding stories through the per-story checklist.
+- [x] Publish and verify the final 19 stories in all three languages.
 - [x] Bring Guha’s English Full to six minutes.
-- [ ] Resolve the 14 parent-question count differences flagged by the rollout audit.
+- [ ] Resolve the 10 remaining parent-question count differences flagged by the rollout audit.
 - [ ] Pass `node scripts/locale-parity-gates.mjs --full-catalog` on the release checkout.
 - [ ] Verify all public story links and the parent-gated reader paths in English, Tamil, and Hindi.
 - [ ] Remove Short from the website and its reading controls after the catalog passes.
@@ -195,6 +165,6 @@ Check off a story when the entire per-story checklist is done.
 
 ## Current release dependency
 
-The first release keeps the existing Shorts with their original wording and recorded durations. The remaining stories follow the same review and publication process before the website retires Short. [Release contract and implementation](https://github.com/rkarthikeyan54254/sandhyakatha/pull/42)
+Short remains available. The full-catalog audit reports 10 older parent-question count differences across six stories. Resolve those, pass the catalog gate, and verify all reading paths before retiring Short. [Release contract and implementation](https://github.com/rkarthikeyan54254/sandhyakatha/pull/42)
 
 The Full catalog check bypasses the legacy exception list for Full coverage. It checks English spoken text and duration, native Full timing, human review, source pins, locks, and the public locale shelf. Run the ordinary release gate and the public page checks as well before deploying.
