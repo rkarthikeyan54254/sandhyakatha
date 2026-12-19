@@ -157,7 +157,9 @@ All 96 stories now have English, Tamil, and Hindi Full tellings.
 - [x] Give each story edition a permanent share URL. Parent-gated stories use their consent pages.
 - [x] Make the public pages and reader payloads Full-only. Keep editorial Short manuscripts in source.
 - [x] Pass the local build and verify all 288 edition URLs, reader files, and share metadata.
-- [ ] Verify all 288 edition URLs and Full-only payloads in production.
+- [x] Verify all 288 edition URLs and Full-only payloads in production.
+
+Production serves 267 public story pages and 21 parent-consent pages. All 288 edition URLs and reader files, and all 121 distinct share images, passed verification. [Production verification](evidence/full-only-website-2026-12-19.json)
 
 ## Editorial follow-up
 

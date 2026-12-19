@@ -1,0 +1,28 @@
+{
+  "verifiedAt": "2026-12-19T06:23:05+05:30",
+  "releaseCommit": "f602b962a07853dd9c4e270872609e5923994d1c",
+  "production": {
+    "build": "f602b962a07853dd9c4e270872609e5923994d1c",
+    "scope": "live",
+    "stories": 96,
+    "editionUrls": 288,
+    "publicStoryPages": 267,
+    "parentConsentPages": 21,
+    "fullOnlyReaderFiles": 288,
+    "shareAssets": 121
+  },
+  "local": {
+    "build": "f602b962a07853dd9c4e270872609e5923994d1c",
+    "scope": "local",
+    "stories": 96,
+    "editionUrls": 288,
+    "publicStoryPages": 267,
+    "parentConsentPages": 21,
+    "fullOnlyReaderFiles": 288,
+    "shareAssets": 121
+  },
+  "testsPassed": 222,
+  "typecheck": "passed",
+  "historicalParentQuestionFindings": 10,
+  "editorialShortManuscriptsRetained": true
+}
