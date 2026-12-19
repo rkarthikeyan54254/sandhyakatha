@@ -3,7 +3,7 @@
   "schemaVersion": "1.0",
   "status": "published",
   "version": 2,
-  "updated": "2026-09-09",
+  "updated": "2026-12-19",
   "title": "The Buffalo Nobody Could Fight",
   "tease": "No god can beat him alone. So they each give up a piece of what they have, and something walks out of the pile that none of them expected.",
   "source": {
@@ -12,19 +12,20 @@
     "work": "Devī Māhātmya (Mārkaṇḍeya Purāṇa)",
     "locus": "Chapters 2–3",
     "stability": "stable",
-    "traditionNote": "The Devī Māhātmya is recited whole during Navarātri and is unusually stable — the assembling, the arming and the laugh are in every recension, in that order.",
+    "traditionNote": "The boon comes from Devī Bhāgavata Purāṇa 5.2. Devī Māhātmya 2–3 gives the defeat of the gods, the gathering of their light, the weapons and lion, and the Devī’s victory over Mahiṣāsura.",
     "checkedAgainst": [
       "Devī Māhātmya — Coburn, 'Encountering the Goddess', SUNY",
-      "Mārkaṇḍeya Purāṇa — Pargiter trans."
+      "Mārkaṇḍeya Purāṇa — Pargiter trans.",
+      "Devī Bhāgavata Purāṇa 5.2.11–14, Mahiṣāsura’s boon"
     ],
     "sourcing": [
       {
-        "claim": "Mahiṣāsura's boon: he cannot be killed by man or god",
-        "locus": "Devī Māhātmya 2.1–8"
+        "claim": "Mahiṣāsura asks Brahmā for protection from being killed by any male and is told that a woman will be able to kill him.",
+        "locus": "Devī Bhāgavata Purāṇa 5.2.11–14"
       },
       {
-        "claim": "He defeats the gods and occupies heaven",
-        "locus": "ibid."
+        "claim": "He defeats the gods and occupies heaven.",
+        "locus": "Devī Māhātmya 2.1–8"
       },
       {
         "claim": "The gods' anger issues as light, which combines into a single mass",
@@ -52,7 +53,13 @@
       }
     ],
     "reviewedBy": "rama",
-    "reviewedOn": "2026-09-08"
+    "reviewedOn": "2026-09-08",
+    "parallels": [
+      {
+        "work": "Devī Bhāgavata Purāṇa",
+        "locus": "Skandha 5, chapter 2, verses 11–14"
+      }
+    ]
   },
   "audience": {
     "minAge": 8,

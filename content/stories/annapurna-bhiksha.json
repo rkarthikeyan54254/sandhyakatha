@@ -2,37 +2,38 @@
   "id": "annapurna-bhiksha",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-19",
   "title": "Śiva Goes Begging at His Own Door",
   "tease": "He has argued that the world is an illusion and food along with it. She turns the kitchens off. He lasts about a day, and then queues with a bowl.",
   "source": {
     "corpus": "other-purana",
     "tradition": "sanskrit",
-    "work": "Kāśī Khaṇḍa, Skanda Purāṇa",
-    "locus": "The Annapūrṇā of Kāśī",
+    "work": "Kāśī Annapūrṇā temple tradition",
+    "locus": "Śiva’s bowl and the feeding of Kāśī",
     "stability": "regional",
-    "traditionNote": "The Kāśī Khaṇḍa establishes Annapūrṇā at Kāśī and has Śiva receive alms from her. The famous frame — the argument that food is māyā, and Pārvatī withdrawing until he is hungry — is how Kāśī itself tells the story and is not a verse you can point at. We tell the Kāśī version and say which part is the city's.",
+    "traditionNote": "The debate about māyā, the famine, and Śiva receiving alms from Annapūrṇā belong to the Kāśī temple tradition. The Skanda Purāṇa’s Kāśī Khaṇḍa 96 tells a parallel episode in which Pārvatī feeds Vyāsa and his disciples.",
     "checkedAgainst": [
       "Skanda Purāṇa, Kāśī Khaṇḍa — Tagare trans. (Motilal Banarsidass)",
-      "Annapūrṇā Sahasranāma / Kāśī temple tradition"
+      "Annapūrṇā Sahasranāma / Kāśī temple tradition",
+      "Skanda Purāṇa, Kāśī Khaṇḍa 96, Vyāsa and his disciples fed by Pārvatī"
     ],
     "sourcing": [
       {
-        "claim": "Annapūrṇā is the form of Pārvatī who feeds Kāśī",
-        "locus": "Kāśī Khaṇḍa, Skanda Purāṇa"
+        "claim": "As Annapūrṇā, Pārvatī feeds those who come to her in Kāśī.",
+        "locus": "Kāśī Annapūrṇā temple tradition; compare the feeding in Kāśī Khaṇḍa 96"
       },
       {
-        "claim": "Śiva receives alms from her hand at Kāśī",
-        "locus": "ibid."
+        "claim": "Śiva comes with a bowl and receives food from Annapūrṇā.",
+        "locus": "Kāśī Annapūrṇā temple tradition"
       },
       {
-        "claim": "Kāśī is the city Śiva does not leave",
-        "locus": "ibid."
+        "claim": "Kāśī is Śiva’s city in the episode.",
+        "locus": "Kāśī temple tradition and the Kāśī Khaṇḍa"
       },
       {
-        "claim": "The world, and the body's need of food with it, is māyā",
-        "locus": "Śiva's standing position in the Purāṇas, not specific to this episode"
+        "claim": "Śiva discusses food and the seeming reality of the world with Pārvatī.",
+        "locus": "Kāśī Annapūrṇā temple tradition"
       },
       {
         "claim": "The argument about food, Pārvatī's withdrawal, and the famine that follows",
@@ -45,18 +46,24 @@
     ],
     "variants": [
       {
-        "differs": "Whether the argument about food is in the text at all",
-        "tellings": "The Kāśī Khaṇḍa gives Annapūrṇā feeding Kāśī and Śiva taking alms from her hand. The frame — that he called food māyā and she withdrew until he was hungry — is carried by the Kāśī temple tradition and the later Annapūrṇā literature rather than by a citable verse.",
-        "weTell": "The Kāśī version, with the join marked. Some stories live in a text and some live in a place."
+        "differs": "Whom Pārvatī feeds",
+        "tellings": "In Kāśī Khaṇḍa 96 Pārvatī feeds Vyāsa and his followers. The Kāśī temple story tells how she gives food to Śiva after a famine.",
+        "weTell": "The Kāśī temple story of Śiva’s bowl."
       },
       {
-        "differs": "Whether Śiva concedes",
-        "tellings": "Some tellings have him praise her at length; others end at the bowl and say nothing more.",
-        "weTell": "The quiet ending, with what he said afterwards flagged as something only some tellings bother to report."
+        "differs": "Śiva’s response",
+        "tellings": "Some Kāśī tellings include a speech of praise. Others end with Śiva receiving food.",
+        "weTell": "The bowl is the centre of the scene."
       }
     ],
     "reviewedBy": "rama",
-    "reviewedOn": "2026-09-09"
+    "reviewedOn": "2026-09-09",
+    "parallels": [
+      {
+        "work": "Kāśī Khaṇḍa, Skanda Purāṇa",
+        "locus": "Chapter 96, Vyāsa Released from the Curse"
+      }
+    ]
   },
   "audience": {
     "minAge": 6,
@@ -318,7 +325,7 @@
       },
       {
         "q": "Is this actually in the book?",
-        "a": "Partly. The Kāśī Khaṇḍa has Annapūrṇā feeding Kāśī, and has Śiva take alms from her hand. The argument about food being an illusion, and her switching the kitchens off, is how Kāśī tells it rather than a verse anyone can point to — so we have told the city's version and labelled it. This is worth saying to a child: some stories live in a text, and some live in a place."
+        "a": "The conversation about māyā and the scene of Śiva receiving food belong to the Kāśī temple telling. The Kāśī Khaṇḍa has another story about Pārvatī feeding Vyāsa and his followers in Kāśī."
       }
     ]
   }

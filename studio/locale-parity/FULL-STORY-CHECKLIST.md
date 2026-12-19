@@ -112,6 +112,10 @@ All fifteen pages open on the six-minute Full and offer Short. Parent questions 
 
 All fifteen editions open on the six-minute Full and offer Short. For Pārvatī, the 10+ parent note comes first in all three languages. The source notes distinguish the Palani mango contest from the Śiva Purāṇa’s marriage contest and credit both the Śiva Purāṇa and Kālidāsa for Pārvatī’s test. [Production verification](evidence/vamana-to-parvati-release-2026-12-18.json) · [Source notes](evidence/vamana-to-parvati-sources-2026-12-18.md)
 
+## Approved for the final Full release
+
+All 38 Tamil and Hindi Full tellings for the remaining 19 stories have human approval and reported six-minute readings. The release carries the source and parent-note corrections. The native Shorts retain their recorded wording and timing. Check off the 19 stories when their reading paths are verified in production. [Source notes](evidence/final-nineteen-sources-2026-12-19.md) · [Release evidence](evidence/final-nineteen-release-2026-12-19.json)
+
 ## Checklist for each story
 
 - [ ] Confirm the canonical claims and the English Full. Preserve approved tellings that already meet the requirements.

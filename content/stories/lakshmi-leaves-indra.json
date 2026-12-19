@@ -2,8 +2,8 @@
   "id": "lakshmi-leaves-indra",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-19",
   "title": "The Garland Indra Did Not Get Down For",
   "tease": "A sage hands the king of the gods a gift on the road. He takes it without getting off his elephant, and that is how the world loses its luck.",
   "source": {
@@ -12,7 +12,7 @@
     "work": "Viṣṇu Purāṇa",
     "locus": "Book 1, chapter 9",
     "stability": "variant",
-    "traditionNote": "The churning of the ocean is told in several books and they do not agree on what came out of it or in what order. The Viṣṇu Purāṇa is the one that explains why it had to happen at all — the garland, the elephant, the curse — and that is the half most people have never heard.",
+    "traditionNote": "The Viṣṇu Purāṇa gives the garland, the curse and the return of Śrī. Airāvata throws the garland to the ground with his trunk. The older Tamil and Hindi Shorts add that he tramples it. The poison comes early in the Bhāgavata’s telling.",
     "checkedAgainst": [
       "Viṣṇu Purāṇa — Wilson trans., Book I ch. 9",
       "Bhāgavata Purāṇa, Skandha 8, chapters 5–9 — Tagare trans."
@@ -27,8 +27,8 @@
         "locus": "ibid."
       },
       {
-        "claim": "Airāvata throws it down and tramples it",
-        "locus": "ibid."
+        "claim": "Airāvata takes the garland in his trunk and throws it to the ground.",
+        "locus": "Viṣṇu Purāṇa 1.9, Wilson, pp. 70–71"
       },
       {
         "claim": "Durvāsa curses the three worlds to lose Śrī, saying the garland was her seat",
@@ -145,7 +145,7 @@
         },
         {
           "t": "p",
-          "text": "The elephant did not care for the smell. He shook it off, and it landed in the road, and he trod on it."
+          "text": "The fragrance caught the elephant’s attention. He lifted the garland off his brow with his trunk and threw it down into the road."
         },
         {
           "t": "beat"
@@ -181,7 +181,7 @@
     },
     "full": {
       "minutes": 6,
-      "words": 651,
+      "words": 655,
       "blocks": [
         {
           "t": "p",
@@ -220,7 +220,7 @@
         },
         {
           "t": "p",
-          "text": "Airāvata did not care for the smell of it. He shook his head, and the garland came off into the road, and then, because he was an elephant and it was in the road, he trod on it."
+          "text": "Airāvata caught the fragrance of the garland as it lay across his brow. He reached up with his trunk, took hold of the flowers, and threw the whole garland down into the road, where it lay in full sight of the sage."
         },
         {
           "t": "beat"

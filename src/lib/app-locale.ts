@@ -395,6 +395,7 @@ const WORK_NATIVE: Record<string, { hi:string; ta:string }> = {
   'Hanumannāṭaka (Mahānāṭaka)':{hi:'हनुमन्नाटक (महानाटक)',ta:'ஹனுமந்நாடகம் (மகாநாடகம்)'},
   'Kaṭha Upaniṣad':{hi:'कठ उपनिषद',ta:'கட உபநிடதம்'},
   'Kena Upaniṣad':{hi:'केन उपनिषद',ta:'கேன உபநிடதம்'},
+  'Kāśī Annapūrṇā temple tradition':{hi:'काशी की अन्नपूर्णा मन्दिर-परम्परा',ta:'காசி அன்னபூரணி கோயில் மரபு'},
   'Kāśī Khaṇḍa, Skanda Purāṇa':{hi:'काशी खण्ड, स्कन्द पुराण',ta:'காசி காண்டம், ஸ்கந்த புராணம்'},
   'Mahābhārata':{hi:'महाभारत',ta:'மகாபாரதம்'},
   "Mudhal Tiruvantāti, with the commentators' account":{hi:'मुदल तिरुवन्तादि और व्याख्याकारों की कथा',ta:'முதல் திருவந்தாதி மற்றும் உரையாசிரியர் மரபு'},

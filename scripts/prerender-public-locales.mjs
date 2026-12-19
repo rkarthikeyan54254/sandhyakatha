@@ -122,7 +122,8 @@ function formatIsoDate(iso, locale) {
 }
 
 const WORK_NATIVE = {
-  'Tamil Palani temple tradition': { 'hi-IN': 'पलनी मंदिर की तमिल परंपरा', 'ta-IN': 'பழனிக் கோயில் மரபு' }
+  'Tamil Palani temple tradition': { 'hi-IN': 'पलनी मंदिर की तमिल परंपरा', 'ta-IN': 'பழனிக் கோயில் மரபு' },
+  'Kāśī Annapūrṇā temple tradition': { 'hi-IN': 'काशी की अन्नपूर्णा मन्दिर-परम्परा', 'ta-IN': 'காசி அன்னபூரணி கோயில் மரபு' }
 };
 
 function nativeSourceLine(source, locale) {

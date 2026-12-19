@@ -2,8 +2,8 @@
   "id": "durva-kubera-scale",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-19",
   "title": "The Blade of Grass Kubera Couldn't Outweigh",
   "tease": "Kubera puts his treasury, his wife and his city on a scale. One blade of grass offered to Gaṇeśa still weighs more.",
   "source": {
@@ -15,7 +15,8 @@
     "traditionNote": "This telling follows the complete Dūrvā-māhātmya sequence in the Gaṇeśa Purāṇa, including the later weighing test. Popular retellings often end earlier, after the poor couple's single blade satisfies Gaṇeśa. We keep the complete sequence rather than merging or shortening its shape.",
     "parallels": [],
     "checkedAgainst": [
-      "Greg Bailey, trans., Gaṇeśapurāṇa: Upāsanākhaṇḍa (Harrassowitz, 1995), chapters 66–68"
+      "Greg Bailey, trans., Gaṇeśapurāṇa: Upāsanākhaṇḍa (Harrassowitz, 1995), chapters 66–68",
+      "Gaṇeśa Purāṇa, Sanskrit Documents Upāsanākhaṇḍa 65–67 (66–68 in Bailey)"
     ],
     "variants": [
       {

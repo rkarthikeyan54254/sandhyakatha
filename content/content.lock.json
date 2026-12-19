@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "stories": {
     "abhimanyu-spiral": {
       "version": 2,
@@ -22,9 +22,9 @@
       "hash": "5a6e1cea84c26f62"
     },
     "annapurna-bhiksha": {
-      "version": 2,
+      "version": 3,
       "status": "published",
-      "hash": "2429a86f9bccdc77"
+      "hash": "3384494ed13312ef"
     },
     "appar-spade": {
       "version": 1,
@@ -112,7 +112,7 @@
       "hash": "8f4ec0e495222777"
     },
     "durva-kubera-scale": {
-      "version": 2,
+      "version": 3,
       "status": "published",
       "hash": "827df84194ffbab5"
     },
@@ -137,9 +137,9 @@
       "hash": "3dbd5e8fdf0c36aa"
     },
     "ganesha-moon": {
-      "version": 2,
+      "version": 3,
       "status": "published",
-      "hash": "1c462f9013531ba0"
+      "hash": "3bddb342a3cfa769"
     },
     "gargi-questions": {
       "version": 1,
@@ -202,9 +202,9 @@
       "hash": "f5465976d46c2e2b"
     },
     "kena-blade-grass": {
-      "version": 2,
+      "version": 3,
       "status": "published",
-      "hash": "991a5082f0cab78a"
+      "hash": "d3b78d6152631781"
     },
     "krishna-embassy": {
       "version": 2,
@@ -227,9 +227,9 @@
       "hash": "ef4bd255fe803450"
     },
     "lakshmi-leaves-indra": {
-      "version": 2,
+      "version": 3,
       "status": "published",
-      "hash": "5dd3f5f625051d0f"
+      "hash": "a406b0e54fba4746"
     },
     "last-grain": {
       "version": 1,
@@ -272,9 +272,9 @@
       "hash": "26e8e00974d1dabe"
     },
     "nachiketa-three-nights": {
-      "version": 2,
+      "version": 3,
       "status": "published",
-      "hash": "3d5c9957b618c119"
+      "hash": "1463a4f9c1c44b23"
     },
     "nammalvar-silence": {
       "version": 3,

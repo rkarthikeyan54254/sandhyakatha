@@ -2,8 +2,8 @@
   "id": "kena-blade-grass",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-19",
   "title": "The Gods Who Could Not Burn a Blade of Grass",
   "tease": "The gods win a victory and begin to think the victory is theirs. Then a mysterious being places a single blade of grass before them.",
   "source": {
@@ -365,6 +365,19 @@
   "close": {
     "question": "Why do you think the test is a blade of grass instead of something grand?",
     "seed": "The point is not the size of the task. It is whether the power truly belongs to you.",
-    "ifTheyAsk": []
+    "ifTheyAsk": [
+      {
+        "q": "Why didn’t Agni’s and Vāyu’s powers work?",
+        "a": "The text leaves their failure a mystery. Their claim that they can burn or carry everything breaks down when they are asked to move or burn a single blade of grass."
+      },
+      {
+        "q": "Who was the yakṣa?",
+        "a": "After the yakṣa disappears, Umā Haimavatī tells Indra that it was Brahman, the power behind the gods’ victory."
+      },
+      {
+        "q": "Did the gods win the battle themselves?",
+        "a": "They gloried in the victory. Umā explains that it came through Brahman, which they had left out when they claimed the credit."
+      }
+    ]
   }
 }

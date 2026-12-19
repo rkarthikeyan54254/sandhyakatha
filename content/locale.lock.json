@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "locales": {
     "hi-IN/abhimanyu-spiral": {
       "sourceVersion": 2,
@@ -22,9 +22,9 @@
       "hash": "55bab24f81d3209e"
     },
     "hi-IN/annapurna-bhiksha": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "b06f2457df2b83f0"
+      "hash": "09216ea6d28d48c3"
     },
     "hi-IN/appar-spade": {
       "sourceVersion": 1,
@@ -79,7 +79,7 @@
     "hi-IN/chariot-and-horses": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "a72641190053cde7"
+      "hash": "ed0377abea8742db"
     },
     "hi-IN/churning-ocean": {
       "sourceVersion": 3,
@@ -109,12 +109,12 @@
     "hi-IN/durga-mahishasura": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "149676211eeb3b8b"
+      "hash": "f0b9ad8e3a3db818"
     },
     "hi-IN/durva-kubera-scale": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "dc97b9f1e09cf4c5"
+      "hash": "7a630b979c8d5996"
     },
     "hi-IN/ekalavya-thumb": {
       "sourceVersion": 1,
@@ -134,12 +134,12 @@
     "hi-IN/ganesha-condition": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "04ee527a7e88a1d1"
+      "hash": "c705ff39249e3a9f"
     },
     "hi-IN/ganesha-moon": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "93ee86a3d96c002f"
+      "hash": "67015e1ba7455b94"
     },
     "hi-IN/gargi-questions": {
       "sourceVersion": 1,
@@ -159,7 +159,7 @@
     "hi-IN/hanuman-own-ramayana": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "b9409298e6f6135c"
+      "hash": "bf07fe047fd6d384"
     },
     "hi-IN/hanuman-reminded": {
       "sourceVersion": 1,
@@ -189,7 +189,7 @@
     "hi-IN/kali-stops": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "e2437503ab313cf9"
+      "hash": "fe2158616cf6ced6"
     },
     "hi-IN/karaikkal-mangoes": {
       "sourceVersion": 2,
@@ -202,9 +202,9 @@
       "hash": "685109495e462965"
     },
     "hi-IN/kena-blade-grass": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "e6a35941e4bee8d1"
+      "hash": "164cde5f845604fd"
     },
     "hi-IN/krishna-embassy": {
       "sourceVersion": 2,
@@ -214,7 +214,7 @@
     "hi-IN/kubera-feast": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "ccdcd0fb81cc3bfd"
+      "hash": "9e62e0ddd03fb50d"
     },
     "hi-IN/kulasekhara-march": {
       "sourceVersion": 1,
@@ -227,9 +227,9 @@
       "hash": "771061812c044a89"
     },
     "hi-IN/lakshmi-leaves-indra": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "fbd18984409f3d78"
+      "hash": "c3ce79a09e57718f"
     },
     "hi-IN/last-grain": {
       "sourceVersion": 1,
@@ -249,7 +249,7 @@
     "hi-IN/maitreyi-wealth": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "baf006b78b1646ea"
+      "hash": "d33d37aeaecf6059"
     },
     "hi-IN/manikkavasakar-vaigai": {
       "sourceVersion": 1,
@@ -272,9 +272,9 @@
       "hash": "e86ac4c4cc5cd2c6"
     },
     "hi-IN/nachiketa-three-nights": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "c0611fe6bcc0eef1"
+      "hash": "73008b6feb7dfec7"
     },
     "hi-IN/nammalvar-silence": {
       "sourceVersion": 3,
@@ -299,7 +299,7 @@
     "hi-IN/panar-shoulders": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "81f9525af7a87ac8"
+      "hash": "b923dc9d6293f4da"
     },
     "hi-IN/parvati-decides": {
       "sourceVersion": 3,
@@ -359,7 +359,7 @@
     "hi-IN/satyakama-truth": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "a0a6798c3dfff636"
+      "hash": "a65bb043c13d58d4"
     },
     "hi-IN/savitri-yama": {
       "sourceVersion": 2,
@@ -374,7 +374,7 @@
     "hi-IN/shakambhari": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "84d82bcfa236bc95"
+      "hash": "2d09ac53a488585d"
     },
     "hi-IN/shatrughna-lavana-gate": {
       "sourceVersion": 1,
@@ -409,7 +409,7 @@
     "hi-IN/sukra-spout": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "29eceedb5c9a98ce"
+      "hash": "f5663bb2a915be89"
     },
     "hi-IN/sundarar-court": {
       "sourceVersion": 1,
@@ -419,7 +419,7 @@
     "hi-IN/svetaketu-salt": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "0e8b3a708b9d48f7"
+      "hash": "27bde32c6f10f0b6"
     },
     "hi-IN/syamantaka-mani": {
       "sourceVersion": 1,
@@ -444,7 +444,7 @@
     "hi-IN/two-birds": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "ca41c096ffe7302b"
+      "hash": "142bbecec647ea64"
     },
     "hi-IN/upakosala-fires": {
       "sourceVersion": 1,
@@ -502,9 +502,9 @@
       "hash": "009490bed321bc14"
     },
     "ta-IN/annapurna-bhiksha": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "ae27239939b94bd7"
+      "hash": "5f16cab3c03ebd4d"
     },
     "ta-IN/appar-spade": {
       "sourceVersion": 1,
@@ -559,7 +559,7 @@
     "ta-IN/chariot-and-horses": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "19c1dc8984d4cefe"
+      "hash": "27e4dc43b0b05b68"
     },
     "ta-IN/churning-ocean": {
       "sourceVersion": 3,
@@ -589,12 +589,12 @@
     "ta-IN/durga-mahishasura": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "c42b77fcb5fbeb1d"
+      "hash": "8b3c10c16cdcb011"
     },
     "ta-IN/durva-kubera-scale": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "d75eafc859e0d4bf"
+      "hash": "021969f6165da0ef"
     },
     "ta-IN/ekalavya-thumb": {
       "sourceVersion": 1,
@@ -614,12 +614,12 @@
     "ta-IN/ganesha-condition": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "042c58e339eb4168"
+      "hash": "229ffb8242a9a06e"
     },
     "ta-IN/ganesha-moon": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "f5fb40362a573a62"
+      "hash": "291f4e04431a51a3"
     },
     "ta-IN/gargi-questions": {
       "sourceVersion": 1,
@@ -639,7 +639,7 @@
     "ta-IN/hanuman-own-ramayana": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "0cdd55d57fe41edb"
+      "hash": "c6f0b0ff9112bc1a"
     },
     "ta-IN/hanuman-reminded": {
       "sourceVersion": 1,
@@ -669,7 +669,7 @@
     "ta-IN/kali-stops": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "8a6f7f2194eb1b59"
+      "hash": "b2359d31e89a95f1"
     },
     "ta-IN/karaikkal-mangoes": {
       "sourceVersion": 2,
@@ -682,9 +682,9 @@
       "hash": "500e99e42d7c6bdf"
     },
     "ta-IN/kena-blade-grass": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "4d327e87dba1073d"
+      "hash": "7e1f643539fc2e58"
     },
     "ta-IN/krishna-embassy": {
       "sourceVersion": 2,
@@ -694,7 +694,7 @@
     "ta-IN/kubera-feast": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "0de2ee8fc2e8e496"
+      "hash": "0ad05d31d06bc0a3"
     },
     "ta-IN/kulasekhara-march": {
       "sourceVersion": 1,
@@ -707,9 +707,9 @@
       "hash": "cccd63e16c7b4994"
     },
     "ta-IN/lakshmi-leaves-indra": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "574b2cece72bd182"
+      "hash": "9019378aac272955"
     },
     "ta-IN/last-grain": {
       "sourceVersion": 1,
@@ -729,7 +729,7 @@
     "ta-IN/maitreyi-wealth": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "023703fb53907bcc"
+      "hash": "b69e000ae1114510"
     },
     "ta-IN/manikkavasakar-vaigai": {
       "sourceVersion": 1,
@@ -752,9 +752,9 @@
       "hash": "9f27ad4f5ab92d6a"
     },
     "ta-IN/nachiketa-three-nights": {
-      "sourceVersion": 2,
+      "sourceVersion": 3,
       "status": "approved",
-      "hash": "d588d3043b7d54e1"
+      "hash": "102b3cb2a5b60049"
     },
     "ta-IN/nammalvar-silence": {
       "sourceVersion": 3,
@@ -779,7 +779,7 @@
     "ta-IN/panar-shoulders": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "e162b5eb193448dc"
+      "hash": "ad10d3eadca86340"
     },
     "ta-IN/parvati-decides": {
       "sourceVersion": 3,
@@ -839,7 +839,7 @@
     "ta-IN/satyakama-truth": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "e385d38f69df7c69"
+      "hash": "c15f750b9b1bb386"
     },
     "ta-IN/savitri-yama": {
       "sourceVersion": 2,
@@ -854,7 +854,7 @@
     "ta-IN/shakambhari": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "7f398fa19670cbc7"
+      "hash": "ace0983e1d3bf75a"
     },
     "ta-IN/shatrughna-lavana-gate": {
       "sourceVersion": 1,
@@ -889,7 +889,7 @@
     "ta-IN/sukra-spout": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "04c0213e9fe259f3"
+      "hash": "a60506b23271f959"
     },
     "ta-IN/sundarar-court": {
       "sourceVersion": 1,
@@ -899,7 +899,7 @@
     "ta-IN/svetaketu-salt": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "5139658292ae0022"
+      "hash": "fc58a296a9be59fa"
     },
     "ta-IN/syamantaka-mani": {
       "sourceVersion": 1,
@@ -924,7 +924,7 @@
     "ta-IN/two-birds": {
       "sourceVersion": 2,
       "status": "approved",
-      "hash": "ce29f7654ab729a7"
+      "hash": "6a03e4c86f07c127"
     },
     "ta-IN/upakosala-fires": {
       "sourceVersion": 1,

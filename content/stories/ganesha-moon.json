@@ -2,8 +2,8 @@
   "id": "ganesha-moon",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-19",
   "title": "The Night We Don't Look at the Moon",
   "tease": "Families are careful about looking at the Moon on one night of Bhādrapada. The Gaṇeśa Purāṇa tells why.",
   "source": {
@@ -12,10 +12,11 @@
     "work": "Gaṇeśa Purāṇa",
     "locus": "Upāsanā Khaṇḍa, chapter 62 — Description of the Moon's Curse and Favour",
     "stability": "variant",
-    "traditionNote": "This telling follows Gaṇeśa Purāṇa, Upāsanā Khaṇḍa 62. Popular tellings often have the Moon laugh after Gaṇeśa falls from his mouse following a feast of modakas. This chapter gives a different scene: the Moon laughs at Gaṇeśa's fierce form while he is obstructing Brahmā's creation. We keep the two tellings separate.",
+    "traditionNote": "The Gaṇeśa Purāṇa gives the fruit to Kumāra (Kārttikeya). The Moon then laughs at Gaṇeśa’s fierce form while he interrupts Brahmā’s work. In the older Tamil and Hindi Shorts, Gaṇeśa receives the fruit. The printed text is numbered chapter 62 in Bailey and 61 in Sanskrit Documents.",
     "parallels": [],
     "checkedAgainst": [
-      "Greg Bailey, trans., Gaṇeśapurāṇa: Upāsanākhaṇḍa (Harrassowitz, 1995), chapter 62"
+      "Greg Bailey, trans., Gaṇeśapurāṇa: Upāsanākhaṇḍa (Harrassowitz, 1995), chapter 62",
+      "Gaṇeśa Purāṇa, Sanskrit Documents Upāsanākhaṇḍa 61, especially 61.1–8"
     ],
     "variants": [
       {
@@ -26,8 +27,8 @@
     ],
     "sourcing": [
       {
-        "claim": "Nārada brings Śiva a special fruit; young Gaṇeśa asks for it, Brahmā advises that it be given to him, and Śiva gives it to Gaṇeśa.",
-        "locus": "Upāsanā Khaṇḍa 62.1–4"
+        "claim": "Nārada brings Śiva a rare fruit, Gaṇeśa and Kumāra ask for it, and Śiva gives it to the younger Kumāra on Brahmā’s advice. Gaṇeśa grows angry.",
+        "locus": "Upāsanākhaṇḍa 62.1–4 in Bailey; 61.1–4 in Sanskrit Documents"
       },
       {
         "claim": "Gaṇeśa obstructs Brahmā's creation and assumes a fierce appearance; Candra sees him and laughs in ridicule.",
@@ -134,7 +135,7 @@
   "lengths": {
     "short": {
       "minutes": 3,
-      "words": 301,
+      "words": 300,
       "blocks": [
         {
           "t": "p",
@@ -142,7 +143,7 @@
         },
         {
           "t": "p",
-          "text": "«Nārada» had brought a special fruit to «Śiva». Young «Gaṇeśa» asked for it, and the fruit was given to him. Afterwards, when «Brahmā» returned to his work of creation, «Gaṇeśa» placed an extraordinary obstacle in his way and appeared in a fierce form."
+          "text": "«Nārada» brings a rare fruit to «Śiva»’s home on «Kailāsa». «Gaṇeśa» and his younger brother Kumāra both ask for it. On «Brahmā»’s advice, Śiva gives the fruit to Kumāra. Angry, Gaṇeśa interrupts Brahmā’s work of creation and appears in a fierce form."
         },
         {
           "t": "p",
@@ -202,7 +203,7 @@
     },
     "full": {
       "minutes": 6,
-      "words": 650,
+      "words": 651,
       "blocks": [
         {
           "t": "p",
@@ -210,7 +211,7 @@
         },
         {
           "t": "p",
-          "text": "It begins at «Śiva»'s home on «Kailāsa». «Nārada» arrives carrying a new fruit and gives it to «Śiva». Young «Gaṇeśa» asks for it. «Śiva» turns to «Brahmā» and asks who should receive the fruit; «Brahmā» says it should go to the young boy, and «Śiva» gives it to «Gaṇeśa»."
+          "text": "It begins at «Śiva»’s home on «Kailāsa». «Nārada» brings a rare fruit. «Gaṇeśa» and his younger brother Kumāra, whom we also call «Kārttikeya», both ask for it. Śiva turns to «Brahmā» and asks who should receive the fruit. Brahmā names Kumāra, and Śiva gives it to him. Gaṇeśa is angry."
         },
         {
           "t": "p",

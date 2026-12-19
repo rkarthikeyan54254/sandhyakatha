@@ -2,8 +2,8 @@
   "id": "nachiketa-three-nights",
   "schemaVersion": "1.0",
   "status": "published",
-  "version": 2,
-  "updated": "2026-09-21",
+  "version": 3,
+  "updated": "2026-12-19",
   "title": "The Boy Who Waited Three Nights",
   "tease": "A father, angry in the middle of a sacrifice, says he gives his son to Death. The boy goes, arrives at Death’s house, and waits there three nights unfed.",
   "source": {
@@ -326,6 +326,19 @@
   "close": {
     "question": "Why do you think Naciketā uses his third boon on a question instead of on something easier to enjoy?",
     "seed": "A reward is only valuable if it helps answer the question you actually came with.",
-    "ifTheyAsk": []
+    "ifTheyAsk": [
+      {
+        "q": "Did Naciketā really go to Death’s house?",
+        "a": "In the Upaniṣad’s story, he reaches Yama’s house after his father’s words and waits there for three nights while Yama is away."
+      },
+      {
+        "q": "Why did Yama ask him to choose a different boon?",
+        "a": "Yama says even the gods once doubted the answer to this question. He offers wealth, long life and pleasures. Naciketā turns them down because they end and still leave his question unanswered."
+      },
+      {
+        "q": "What were the first two boons?",
+        "a": "First, he asks to go home to a father who welcomes him in peace. Second, he asks Yama to teach him the fire ritual that leads to heaven."
+      }
+    ]
   }
 }
