@@ -20,6 +20,7 @@ import { join } from 'node:path';
 import { displayTerm } from './lib/lexicon-display.mjs';
 import { approvedHeroUrl } from './lib/media.mjs';
 import { renderStoryShare } from './lib/story-share.mjs';
+import { narration } from './lib/narration.mjs';
 import { renderPublicFull } from './lib/public-renditions.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
@@ -240,7 +241,7 @@ ${renderStoryShare({ title: s.title, url })}
   ${s.audience.careNote ? `<p class="c"><b>Before you begin.</b> ${esc(s.audience.careNote)}</p>` : ''}
 </div>
 <div class="meta"><span>Ages ${s.audience.minAge}+</span><span>${r.minutes} min aloud</span>${s.values.map(v => `<span>${esc(v)}</span>`).join('')}</div>
-${hero ? `<figure class="storyart"><div class="storyart-frame"><img src="${esc(hero)}" alt="Illustration for ${esc(s.title)}" loading="eager" decoding="async"></div><figcaption>Illustration</figcaption></figure>` : ''}
+${narration(s.id, 'en')}${hero ? `<figure class="storyart"><div class="storyart-frame"><img src="${esc(hero)}" alt="Illustration for ${esc(s.title)}" loading="eager" decoding="async"></div><figcaption>Illustration</figcaption></figure>` : ''}
 <main>${body}</main>
 <div class="turn"><span class="e">Now turn to your child</span>
   <p>${render(s.close.question, new Set())}</p>

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "hanuman-tail",
+    "lang": "en",
+    "src": "/media/narration/hanuman-tail/en-full-68214e773a86.mp3",
+    "seconds": 229,
+    "script": "10cf130d9f2d465f18c76f4933d153ecc394db1e7dfa33304df1004957dd461c"
+  },
+  {
+    "id": "hanuman-tail",
+    "lang": "hi",
+    "src": "/media/narration/hanuman-tail/hi-full-fb49c1798265.mp3",
+    "seconds": 172,
+    "script": "4c548155e6ec1334b41b1a7307f28eac1d01626f914076cec08208627b84589d"
+  },
+  {
+    "id": "hanuman-tail",
+    "lang": "ta",
+    "src": "/media/narration/hanuman-tail/ta-full-96541b1c312a.mp3",
+    "seconds": 170,
+    "script": "218c6b689704e7ea946cfb16a67cb9e6930ecf7024b301bbc8081e4805e02efb"
+  }
+]

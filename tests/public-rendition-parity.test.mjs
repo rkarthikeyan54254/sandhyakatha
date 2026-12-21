@@ -41,6 +41,7 @@ describe('real reviewed locale runtime and public rendering', () => {
       'scripts/prerender-public-locales.mjs', 'scripts/public-locale-gates.mjs',
       'scripts/lib/media.mjs', 'scripts/lib/locale-content.mjs', 'scripts/lib/locale-paths.mjs',
       'scripts/lib/rendition-parity.mjs', 'scripts/lib/release-rendition-parity.mjs', 'scripts/lib/legacy-parity-seal.mjs', 'scripts/lib/public-renditions.mjs',
+      'scripts/lib/narration.mjs', 'src/narration.json',
       'scripts/lib/runtime-locale-editions.mjs', 'scripts/lib/story-share.mjs', 'src/lib/story-share-copy.json',
       'content/locale.lock.json', `content/stories/${id}.json`,
       `content/locales/hi/${id}.json`, `content/locales/ta/${id}.json`, `public/og/${id}.jpg`];

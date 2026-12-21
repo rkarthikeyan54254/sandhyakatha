@@ -1,4 +1,5 @@
-import { useRef, useState } from 'react';
+import tracks from '../narration.json';
+import { createElement, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import StoryShare from './StoryShare';
 import { storyPath } from '../lib/route';
@@ -41,6 +42,7 @@ export default function Reader({ story, lex, next, tomorrow, readBefore, hasProf
   const sharePath = story.audience.gated ? storyPath(story.id, true, locale) : story.publicPath ?? storyPath(story.id, false, locale);
   if (!r) return <><p role="status">{ui.tellingUnavailable}</p>
     <StoryShare title={story.title} href={sharePath} locale={locale} /></>;
+  const track = tracks.find(t => t.id === story.id && t.lang === ui.language);
   const heardLabel = `${r.minutes} ${copy.minutes}`;
 
   function completeStory() {
@@ -73,6 +75,9 @@ export default function Reader({ story, lex, next, tomorrow, readBefore, hasProf
           {readBefore && <p className="again"><b>{copy.readBefore}</b></p>}
         </div>
 
+        {track && createElement('story-audio', {
+          key: track.src, lang: track.lang, 'data-src': track.src, 'data-seconds': track.seconds
+        })}
         {story.hero && (
           <figure className="storyart readerart">
             <div className="storyart-frame">
