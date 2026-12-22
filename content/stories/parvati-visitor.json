@@ -1,9 +1,9 @@
 {
   "id": "parvati-visitor",
   "schemaVersion": "1.0",
-  "status": "in-review",
-  "version": 1,
-  "updated": "2026-10-04",
+  "status": "published",
+  "version": 2,
+  "updated": "2026-12-22",
   "title": "Pārvatī and the Visitor Who Questioned Her Choice",
   "tease": "An aged ascetic asks why Pārvatī seeks Śiva. When his questions turn into criticism, she tells him what she sees in Śiva—and discovers who has come to visit.",
   "source": {
@@ -43,7 +43,9 @@
         "claim": "The visitor reveals himself as Śiva, acknowledges her steadfastness, asks forgiveness for the test, and Pārvatī rejoices.",
         "locus": "28.41–50"
       }
-    ]
+    ],
+    "reviewedBy": "Rama",
+    "reviewedOn": "2026-12-22"
   },
   "audience": {
     "minAge": 8,
@@ -76,50 +78,8 @@
       "role": "lead"
     }
   ],
+  "fullOnly": true,
   "lengths": {
-    "short": {
-      "minutes": 3,
-      "blocks": [
-        {
-          "t": "p",
-          "text": "«Pārvatī» had come to the forest to perform tapas, a long and demanding practice. She wished to marry «Śiva». One day an aged ascetic arrived, carrying a staff and an umbrella."
-        },
-        {
-          "t": "p",
-          "text": "«Pārvatī» welcomed him with care, as she would welcome any guest who came to the forest. The visitor asked why she was undertaking such difficult tapas. Her friend told him whom «Pārvatī» hoped to marry, and «Pārvatī» confirmed it herself."
-        },
-        {
-          "t": "p",
-          "text": "The ascetic began to question her choice. He described «Śiva»'s matted hair, the ash on his body, the snakes around him and the bull he rode. Why, he asked, would the daughter of a mountain king choose someone so unlike the husband people expected for her?"
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "«Pārvatī» listened, then answered. The visitor could see the ash and the snakes, she said, but he had not understood the one who wore them. «Śiva» was not measured by fine clothes, wealth or a family name."
-        },
-        {
-          "t": "p",
-          "text": "She had not begun her tapas because she had failed to notice how «Śiva» appeared. She knew the form he took and still wished to reach him. Even when the visitor spoke of his ash as something unclean, «Pārvatī» asked why the gods themselves honoured it."
-        },
-        {
-          "t": "p",
-          "text": "The ascetic tried to speak again. «Pārvatī» turned to her friend: she did not want to hear more words against «Śiva». She was ready to leave, keeping the choice she had made."
-        },
-        {
-          "t": "beat"
-        },
-        {
-          "t": "p",
-          "text": "Before she could go, the visitor changed. The aged ascetic was «Śiva» himself, come in disguise to see and test her. Now he stood before her in the form she had longed to see."
-        },
-        {
-          "t": "slow",
-          "text": "«Śiva» asked her to forgive the test and spoke of their bond. «Pārvatī» rejoiced. She had seen past the visitor's arguments to the person she had sought all along—and the one she sought had come to meet her."
-        }
-      ]
-    },
     "full": {
       "minutes": 6,
       "blocks": [

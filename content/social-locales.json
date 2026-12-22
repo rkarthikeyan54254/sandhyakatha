@@ -2571,6 +2571,34 @@
               "mode": "firstSentence"
             }
           ]
+        },
+        "parvati-visitor": {
+          "hook": {
+            "from": "title",
+            "mode": "full"
+          },
+          "blocks": [
+            {
+              "index": 0,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 2,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 7,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 12,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 23,
+              "mode": "firstSentence"
+            }
+          ]
         }
       }
     },
@@ -5148,6 +5176,34 @@
             },
             {
               "index": 10,
+              "mode": "firstSentence"
+            }
+          ]
+        },
+        "parvati-visitor": {
+          "hook": {
+            "from": "title",
+            "mode": "full"
+          },
+          "blocks": [
+            {
+              "index": 0,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 1,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 7,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 11,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 15,
               "mode": "firstSentence"
             }
           ]

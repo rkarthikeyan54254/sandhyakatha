@@ -311,6 +311,11 @@
       "status": "approved",
       "hash": "9b7754546a660d72"
     },
+    "hi-IN/parvati-visitor": {
+      "sourceVersion": 2,
+      "status": "approved",
+      "hash": "8dde52669a7bb4bc"
+    },
     "hi-IN/prahlada-pillar": {
       "sourceVersion": 3,
       "status": "approved",
@@ -800,6 +805,11 @@
       "sourceVersion": 3,
       "status": "approved",
       "hash": "4f2e70350a584985"
+    },
+    "ta-IN/parvati-visitor": {
+      "sourceVersion": 2,
+      "status": "approved",
+      "hash": "e97732a706031480"
     },
     "ta-IN/prahlada-pillar": {
       "sourceVersion": 3,
