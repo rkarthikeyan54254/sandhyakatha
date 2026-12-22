@@ -2768,6 +2768,36 @@
           }
         ]
       }
+    },
+    "janabai-grinding": {
+      "reel": {
+        "hook": {
+          "mode": "full",
+          "from": "title"
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "mode": "firstSentence"
+          },
+          {
+            "index": 1,
+            "mode": "firstSentence"
+          },
+          {
+            "index": 9,
+            "mode": "firstSentence"
+          },
+          {
+            "index": 16,
+            "mode": "firstSentence"
+          },
+          {
+            "index": 24,
+            "mode": "firstSentence"
+          }
+        ]
+      }
     }
   }
 }

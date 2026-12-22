@@ -4646,5 +4646,65 @@
     "gloss": "A name the cowherd girls call Krishna.",
     "aliases": [],
     "display": "Govinda"
+  },
+  "Janābāī": {
+    "id": "janabai",
+    "native": {
+      "deva": "जनाबाई",
+      "taml": "ஜனாபாய்"
+    },
+    "say": "juh-naa-BAA-ee",
+    "kind": "person",
+    "gloss": "Marathi poet and devotee of Viṭṭhal who worked in the household of Nāmdev."
+  },
+  "Janī": {
+    "id": "jani",
+    "native": {
+      "deva": "जनी",
+      "taml": "ஜனி"
+    },
+    "say": "juh-NEE",
+    "kind": "person",
+    "gloss": "The familiar name of Janābāī in this account."
+  },
+  "Viṭṭhal": {
+    "id": "vitthal",
+    "native": {
+      "deva": "विठ्ठल",
+      "taml": "விட்டலன்"
+    },
+    "say": "VIT-thul",
+    "kind": "person",
+    "gloss": "The form of Kṛṣṇa worshipped at Pandharpur in Maharashtra."
+  },
+  "Nāmdev": {
+    "id": "namdev",
+    "native": {
+      "deva": "नामदेव",
+      "taml": "நாமதேவர்"
+    },
+    "say": "NAAM-dayv",
+    "kind": "person",
+    "gloss": "Marathi poet and devotee of Viṭṭhal."
+  },
+  "Goṇābāī": {
+    "id": "gonabai",
+    "native": {
+      "deva": "गोणाबाई",
+      "taml": "கோணாபாய்"
+    },
+    "say": "GOH-naa-baa-ee",
+    "kind": "person",
+    "gloss": "Mother of Nāmdev."
+  },
+  "Viṭhāī": {
+    "id": "vithai",
+    "native": {
+      "deva": "विठाई",
+      "taml": "விட்டாயி"
+    },
+    "say": "vi-THAA-ee",
+    "kind": "person",
+    "gloss": "The name Viṭṭhal gives when asked who helps Janī at the mill."
   }
 }

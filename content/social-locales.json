@@ -2599,6 +2599,34 @@
               "mode": "firstSentence"
             }
           ]
+        },
+        "janabai-grinding": {
+          "hook": {
+            "mode": "full",
+            "from": "title"
+          },
+          "blocks": [
+            {
+              "index": 0,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 2,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 9,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 14,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 23,
+              "mode": "firstSentence"
+            }
+          ]
         }
       }
     },
@@ -5204,6 +5232,34 @@
             },
             {
               "index": 15,
+              "mode": "firstSentence"
+            }
+          ]
+        },
+        "janabai-grinding": {
+          "hook": {
+            "mode": "full",
+            "from": "title"
+          },
+          "blocks": [
+            {
+              "index": 0,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 1,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 8,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 14,
+              "mode": "firstSentence"
+            },
+            {
+              "index": 25,
               "mode": "firstSentence"
             }
           ]

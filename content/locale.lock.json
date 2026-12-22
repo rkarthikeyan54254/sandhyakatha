@@ -186,6 +186,11 @@
       "status": "approved",
       "hash": "9fc50584158bdfa2"
     },
+    "hi-IN/janabai-grinding": {
+      "sourceVersion": 1,
+      "status": "approved",
+      "hash": "a8be6f48da341173"
+    },
     "hi-IN/jatayu-last-flight": {
       "sourceVersion": 1,
       "status": "approved",
@@ -680,6 +685,11 @@
       "sourceVersion": 1,
       "status": "approved",
       "hash": "b7a52aae7a8ae01b"
+    },
+    "ta-IN/janabai-grinding": {
+      "sourceVersion": 1,
+      "status": "approved",
+      "hash": "a6b44c23f83b9600"
     },
     "ta-IN/jatayu-last-flight": {
       "sourceVersion": 1,

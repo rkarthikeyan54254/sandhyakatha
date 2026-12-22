@@ -742,6 +742,14 @@
     {
       "storyId": "parvati-visitor",
       "locale": "ta-IN"
+    },
+    {
+      "storyId": "janabai-grinding",
+      "locale": "hi-IN"
+    },
+    {
+      "storyId": "janabai-grinding",
+      "locale": "ta-IN"
     }
   ],
   "landings": [

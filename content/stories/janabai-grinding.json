@@ -1,0 +1,286 @@
+{
+  "id": "janabai-grinding",
+  "schemaVersion": "1.0",
+  "status": "published",
+  "version": 1,
+  "updated": "2026-12-22",
+  "title": "Who Was Helping Janābāī?",
+  "tease": "Janī sings while Viṭṭhal turns the mill. When Goṇābāī hears her, she wants to know whom Janī has hired.",
+  "source": {
+    "corpus": "sant",
+    "tradition": "north-bhakti",
+    "work": "Mahīpati, Bhaktavijaya",
+    "locus": "Chapter 21, ovis 50–118",
+    "stability": "folk",
+    "traditionNote": "This follows Mahīpati’s Marathi Bhaktavijaya 21.50–118. Janābāī’s attributed abhaṅgas tell of grinding too. Their temple search is not folded into this account. The pendant follows immediately at 119–120.",
+    "checkedAgainst": [
+      "Mahīpati, Bhaktavijaya 21, Abbott translation, section 5, https://www.wisdomlib.org/history/book/bhaktavijaya-stories-of-indian-saints/d/doc1455949.html",
+      "Mahīpati, Bhaktavijaya 21, Abbott translation, section 6, https://www.wisdomlib.org/history/book/bhaktavijaya-stories-of-indian-saints/d/doc1455950.html",
+      "Mahīpati, Bhaktavijaya 21, Abbott translation, section 7, https://www.wisdomlib.org/history/book/bhaktavijaya-stories-of-indian-saints/d/doc1455951.html",
+      "Mahīpati, Bhaktavijaya 21, Abbott translation, section 8, https://www.wisdomlib.org/history/book/bhaktavijaya-stories-of-indian-saints/d/doc1455952.html",
+      "Mahīpati, Bhaktavijaya 21, Abbott translation, section 9, https://www.wisdomlib.org/history/book/bhaktavijaya-stories-of-indian-saints/d/doc1455953.html",
+      "Marathi comparison recorded in October source audit, https://marathi.webdunia.com/article/hinduism-marathi/shri-bhakti-vijay-adhyay-21-124010800046_1.html",
+      "Parallel only, abhaṅgas 259, 257 and 258 in the October source audit, https://www.anantasatsang.org/janabai/abhangas.html"
+    ],
+    "sourcing": [
+      {
+        "claim": "Janī is left out, grieves over caste and receives the unfinished plate after Nāmdev explains her distress.",
+        "locus": "21.50–61"
+      },
+      {
+        "claim": "Viṭṭhal comes hungry, asks for that food and seats Janī beside him before eating.",
+        "locus": "21.62–76"
+      },
+      {
+        "claim": "He wakes Janī, braids her hair and offers to turn the stone while she sings.",
+        "locus": "21.84–89"
+      },
+      {
+        "claim": "Janī sings of the saints, including Nāmdev and the turning temple. Viṭṭhal nods.",
+        "locus": "21.89–102"
+      },
+      {
+        "claim": "Goṇābāī suspects theft. The cane lands on Viṭṭhal, who names himself Viṭhāī.",
+        "locus": "21.103–107"
+      },
+      {
+        "claim": "Nāmdev identifies him and Goṇābāī regrets her act.",
+        "locus": "21.108–111"
+      },
+      {
+        "claim": "Viṭṭhal sets the flour aside, falls asleep and wakes at Janī’s call for dawn worship.",
+        "locus": "21.115–118"
+      }
+    ],
+    "variants": [
+      {
+        "differs": "Who recognises the helper",
+        "tellings": "In Mahīpati, Nāmdev tells his mother. In abhaṅgas attributed to Janābāī, saints find Viṭṭhal singing at her mill after a search.",
+        "weTell": "The household encounter in Bhaktavijaya, ending at dawn."
+      }
+    ],
+    "reviewedBy": "Rama",
+    "reviewedOn": "2026-12-22"
+  },
+  "audience": {
+    "minAge": 8,
+    "sensitivity": [
+      "social-hierarchy",
+      "violence"
+    ],
+    "careNote": "Janī fears caste exclusion. Goṇābāī accuses her of stealing and swings a cane at her. It hits Viṭṭhal. In the same chapter he later leaves his pendant behind and Janī faces a further accusation and a threat of execution. The reading ends before that episode.",
+    "gated": false
+  },
+  "values": [
+    "the work nobody watches"
+  ],
+  "themes": [
+    "devotion",
+    "work",
+    "hospitality"
+  ],
+  "calendar": {
+    "festivals": [],
+    "months": [],
+    "tithi": [],
+    "seasons": [],
+    "weight": 5
+  },
+  "characters": [
+    {
+      "ref": "Janābāī",
+      "role": "lead"
+    },
+    {
+      "ref": "Viṭṭhal",
+      "role": "lead"
+    }
+  ],
+  "fullOnly": true,
+  "lengths": {
+    "full": {
+      "minutes": 6,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "One night, «Viṭṭhal» sat down to eat with the family of his devotee «Nāmdev». Outside stood «Janābāī», who worked in their house. They called her «Janī»."
+        },
+        {
+          "t": "p",
+          "text": "She watched them eating together. «Viṭṭhal» had invited all the others. Why had he left her out?"
+        },
+        {
+          "t": "p",
+          "text": "Was it because of the caste she was born into?"
+        },
+        {
+          "t": "p",
+          "text": "Inside, «Viṭṭhal» wondered why he could hardly eat."
+        },
+        {
+          "t": "p",
+          "text": "«Nāmdev» knew. «Janī» was outside, crying. Could a cow go on eating happily when she heard her calf calling for her?"
+        },
+        {
+          "t": "p",
+          "text": "Could a mother enjoy her food when her baby was crying in the cradle?"
+        },
+        {
+          "t": "p",
+          "text": "«Viṭṭhal» stopped eating. So did everyone else. He washed his hands and sat down on a mat."
+        },
+        {
+          "t": "p",
+          "text": "«Goṇābāī», «Nāmdev»'s mother, called «Janī» over and gave her the plate with the food «Viṭṭhal» had left on it."
+        },
+        {
+          "t": "beat"
+        },
+        {
+          "t": "p",
+          "text": "«Janī» covered the plate. Back in her hut, she waited for «Viṭṭhal» and called to him to come quickly."
+        },
+        {
+          "t": "p",
+          "text": "«Nāmdev» was asleep. «Viṭṭhal» got up from beside him and walked softly over to «Janī»'s hut. He was hungry, he told her."
+        },
+        {
+          "t": "p",
+          "text": "He had sat down to eat with «Nāmdev» without inviting her. That was why he had stopped eating."
+        },
+        {
+          "t": "p",
+          "text": "What could she give him? All she had to offer was her love for him. There was the plate «Goṇābāī» had brought her."
+        },
+        {
+          "t": "p",
+          "text": "But how could she serve him the very food he had left uneaten?"
+        },
+        {
+          "t": "p",
+          "text": "Why hesitate, «Viṭṭhal» asked. It was his own food. That was just what he wanted."
+        },
+        {
+          "t": "p",
+          "text": "Would she bring it?"
+        },
+        {
+          "t": "p",
+          "text": "«Janī» seated him and brought him the plate. This time, before he began to eat, «Viṭṭhal» sat «Janī» down beside him."
+        },
+        {
+          "t": "p",
+          "text": "When he finished, he told her he had eaten his fill."
+        },
+        {
+          "t": "p",
+          "text": "There were still three hours to go before dawn when «Viṭṭhal» came back. «Janī» was asleep. He called her to get up and grind the grain."
+        },
+        {
+          "t": "p",
+          "text": "He had already dusted the mill."
+        },
+        {
+          "t": "p",
+          "text": "He helped her sit up, drew the end of her sari over her head and plaited her hair. He sat her down at the handmill and put the basket of grain within reach."
+        },
+        {
+          "t": "p",
+          "text": "The mill had two stones, one above the other. A handle on the top stone let you turn it."
+        },
+        {
+          "t": "p",
+          "text": "He would turn the stone. All «Janī» had to do was rest her hand on the handle as though she were turning it. And while he ground the grain, would she sing to him?"
+        },
+        {
+          "t": "p",
+          "text": "Now «Janī» was wide awake. She began to sing about the saints. She sang of «Nāmdev» singing the praises of «Hari», and of a temple that turned to face the west for him."
+        },
+        {
+          "t": "p",
+          "text": "Round went the stone. «Viṭṭhal» listened, nodding his head to «Janī»'s song."
+        },
+        {
+          "t": "beat"
+        },
+        {
+          "t": "p",
+          "text": "«Goṇābāī» heard the singing and hurried to the hut. Who had «Janī» called in to help with the grinding? Was it a neighbour?"
+        },
+        {
+          "t": "p",
+          "text": "Had she hired a woman?"
+        },
+        {
+          "t": "p",
+          "text": "«Janī» said nothing."
+        },
+        {
+          "t": "p",
+          "text": "«Goṇābāī» came in with a cane. Flour was running short at home. She accused «Janī» of stealing grain to pay the woman who helped her."
+        },
+        {
+          "t": "p",
+          "text": "She swung the cane at «Janī». It came down on «Viṭṭhal»'s head."
+        },
+        {
+          "t": "p",
+          "text": "And the helper answered her. _I'm «Viṭhāī». I come early to help «Janī» grind the grain._"
+        },
+        {
+          "t": "p",
+          "text": "«Nāmdev» heard them. He told his mother whom she had struck. It was «Viṭṭhal» himself."
+        },
+        {
+          "t": "p",
+          "text": "«Goṇābāī» went home ashamed. Even the gods longed for a glimpse of «Viṭṭhal». Here he was, doing «Janī»'s work for her."
+        },
+        {
+          "t": "p",
+          "text": "And she had gone in with a cane and hit him."
+        },
+        {
+          "t": "beat"
+        },
+        {
+          "t": "p",
+          "text": "Back in the hut, «Viṭṭhal» filled a basket with flour and set it aside. There was a little of the night left. He lay down, and as he was talking to «Janī», he fell asleep."
+        },
+        {
+          "t": "p",
+          "text": "In the east the sky began to grow light."
+        },
+        {
+          "t": "p",
+          "text": "It was «Janī»'s turn to wake «Viṭṭhal». The worshippers would soon be at the temple. What would they do when they found him missing?"
+        },
+        {
+          "t": "p",
+          "text": "It was time to wave the lamps and sing the first songs of the morning."
+        },
+        {
+          "t": "slow",
+          "text": "«Viṭṭhal» sprang up."
+        }
+      ]
+    }
+  },
+  "linked": {
+    "next": "sudama-poha",
+    "reason": "Another visitor and a small offering of food that Kṛṣṇa welcomes."
+  },
+  "close": {
+    "question": "What changed for Janī between the first time Viṭṭhal sat down to eat and the second?",
+    "seed": "The food on the plate stayed the same. This time there was a place for Janī.",
+    "ifTheyAsk": [
+      {
+        "q": "Was Janī stealing?",
+        "a": "No theft is shown. Goṇābāī takes a shortage of flour for proof before she knows who is helping."
+      },
+      {
+        "q": "Who was Viṭhāī?",
+        "a": "That is the name the helper gives. Nāmdev tells his mother that she struck Viṭṭhal."
+      }
+    ]
+  }
+}
