@@ -66,8 +66,7 @@ const card = s => {
         <p class="seed">If they shrug: <b>${esc(s.close.seed)}</b></p>
         ${(s.close.ifTheyAsk ?? []).map(f => `<details><summary>“${esc(f.q)}”</summary><p>${mark(f.a)}</p></details>`).join('')}
       </div>
-      <p class="lab">The short telling</p>
-      ${rendition(s.lengths.short)}
+      ${s.lengths.short ? `<p class="lab">The short telling</p>${rendition(s.lengths.short)}` : ''}
     </div>
 
     <aside class="panel">

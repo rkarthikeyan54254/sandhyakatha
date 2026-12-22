@@ -101,7 +101,7 @@ const hook = choose(
   hookSelector
 );
 
-const narrative = localeDoc.lengths.short.blocks.filter(
+const narrative = (localeDoc.lengths.short ?? localeDoc.lengths.full).blocks.filter(
   block => block.t === 'p' || block.t === 'slow'
 );
 

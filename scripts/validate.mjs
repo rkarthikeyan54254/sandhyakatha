@@ -9,6 +9,7 @@
  *   node scripts/validate.mjs            check everything
  *   node scripts/validate.mjs --strict   warnings become errors (used in CI)
  */
+import { publicationLengthError } from './lib/publication-lengths.mjs';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join, basename } from 'node:path';
@@ -235,8 +236,10 @@ for (const file of files) {
       warn(where, `words says ${r.words}, actual count is ${words}`);
   }
 
-  if (s.status === 'published' && !s.lengths.short)
-    err(at, 'published without a short rendition — publication requires both 3-minute and 6-minute tellings');
+  if (s.status === 'published' || s.fullOnly) {
+    const issue = publicationLengthError(s);
+    if (issue) err(at, issue);
+  }
 
   if (s.lengths.short && s.lengths.full) {
     const t = l => JSON.stringify(s.lengths[l].blocks.map(b => b.text ?? ''));

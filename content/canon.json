@@ -2238,6 +2238,42 @@
       "status": "published",
       "wave": 5,
       "gated": false
+    },
+    {
+      "n": 112,
+      "id": "andal-tiruppavai",
+      "title": "Come Out and Count Us",
+      "corpus": "alvar",
+      "tradition": "tamil-vaishnava",
+      "work": "Āṇḍāḷ, Tiruppāvai",
+      "locus": "Pāsurams 1, 6–9, 14–18, 26–27, 29–30",
+      "stability": "stable",
+      "minAge": 6,
+      "sensitivity": [],
+      "value": "making sure everyone comes along",
+      "hook": "How do you wake a friend who knows every one of your tricks?",
+      "festivals": [],
+      "status": "published",
+      "wave": 5,
+      "gated": false
+    },
+    {
+      "n": 113,
+      "id": "vyaghrapada-tiger-feet",
+      "title": "The Sage Who Asked for Tiger’s Feet",
+      "corpus": "origin",
+      "tradition": "tamil-shaiva",
+      "work": "Chidambaram temple tradition",
+      "locus": "Thillai, the Ananda Tandava and the eastern gopuram",
+      "stability": "regional",
+      "minAge": 6,
+      "sensitivity": [],
+      "value": "asking for a gift to serve another",
+      "hook": "A flower has opened high in a tree. Who will reach it first?",
+      "festivals": [],
+      "status": "published",
+      "wave": 5,
+      "gated": false
     }
   ]
 }

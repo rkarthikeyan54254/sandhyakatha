@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /** Approve a story after reading it aloud:  npm run approve -- <id>
  *  Sets status on the story and the canon together, so the two cannot drift. */
+import { publicationLengthError } from './lib/publication-lengths.mjs';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -30,12 +31,11 @@ if (!s.source.sourcing?.length)
   fail('no sourcing block — claim whitelist must exist before publication');
 if (!s.source.checkedAgainst?.length)
   fail('no checkedAgainst — name the edition/witness first');
-if (!s.lengths.short)
-  fail('no short rendition — publication requires the independently-written 3-minute telling');
-if (!s.lengths.full)
-  fail('no full rendition');
+const issue = publicationLengthError(s);
+if (issue) fail(issue);
 
 for (const [len, gate] of Object.entries(gates)) {
+  if (len === 'short' && s.fullOnly) continue;
   const r = s.lengths[len];
   const words = countWords(r);
   const spoken = readMinutes(r);

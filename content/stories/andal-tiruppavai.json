@@ -1,0 +1,256 @@
+{
+  "id": "andal-tiruppavai",
+  "schemaVersion": "1.0",
+  "status": "published",
+  "version": 1,
+  "updated": "2026-12-22",
+  "title": "Come Out and Count Us",
+  "tease": "How do you wake a friend who knows every one of your tricks?",
+  "source": {
+    "reviewedBy": "Rama",
+    "reviewedOn": "2026-12-22",
+    "stability": "stable",
+    "corpus": "alvar",
+    "tradition": "tamil-vaishnava",
+    "work": "Āṇḍāḷ, Tiruppāvai",
+    "locus": "Pāsurams 1, 6–9, 14–18, 26–27, 29–30",
+    "traditionNote": "Andal sings in the voice of a cowherd girl. These doorways belong to her poem. The illustration uses her familiar floral portrait, while the girls set flowers aside during their vow in verse 2.",
+    "checkedAgainst": [
+      "Tiruppāvai, Tamil verses and commentary, https://www.srimatham.com/uploads/5/5/4/9/5549439/tiruppavai.pdf",
+      "Doorway exchange, https://thiruppavai.org/en/pasuram/15/"
+    ],
+    "sourcing": [
+      {
+        "claim": "Birds, curd churning, the girls’ vow and the poet’s name and town",
+        "locus": "1, 6–7, 30"
+      },
+      {
+        "claim": "Friends hold back the group, call to a mother and remind a friend of her promise.",
+        "locus": "8–9, 14"
+      },
+      {
+        "claim": "The little parrot answers and asks if everyone has come.",
+        "locus": "15"
+      },
+      {
+        "claim": "The gate, household, Nappinnai, drum, feast and prayer for lifelong service across births.",
+        "locus": "16–18, 26–27, 29"
+      }
+    ]
+  },
+  "audience": {
+    "minAge": 6,
+    "sensitivity": [],
+    "gated": false
+  },
+  "values": [
+    "making sure everyone comes along"
+  ],
+  "themes": [
+    "tamil",
+    "alvar"
+  ],
+  "characters": [
+    {
+      "ref": "Āṇḍāḷ",
+      "role": "lead"
+    },
+    {
+      "ref": "Kṛṣṇa",
+      "role": "present"
+    }
+  ],
+  "fullOnly": true,
+  "lengths": {
+    "full": {
+      "minutes": 6,
+      "words": 662,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Two little birds are having a very long conversation. Keesu, keesu, says one. Keesu, keesu, answers the other."
+        },
+        {
+          "t": "p",
+          "text": "A girl is lying in bed. Outside her house a whole company of girls have come to find out how she can possibly sleep through all that talking."
+        },
+        {
+          "t": "p",
+          "text": "And if she can sleep through the birds, what about the curd?"
+        },
+        {
+          "t": "p",
+          "text": "Listen."
+        },
+        {
+          "t": "p",
+          "text": "In the cowherds’ village the women have begun to make butter. A cord goes round the handle of a wooden churn. Pull one end and the churn spins one way in the pot of curd."
+        },
+        {
+          "t": "p",
+          "text": "Pull the other end and back it goes."
+        },
+        {
+          "t": "p",
+          "text": "Now imagine a whole village making butter. Imagine all the little gold ornaments on the women’s necks swinging together as their hands go back and forth."
+        },
+        {
+          "t": "p",
+          "text": "Can you hear the jingle above the swish of the curd?"
+        },
+        {
+          "t": "p",
+          "text": "The girls outside can hear it beautifully. And by now there’s another sound at the door, quite close to the sleeper’s ear."
+        },
+        {
+          "t": "p",
+          "text": "They’re singing the names of the one they’ve come to take her to see. «Nārāyaṇa». «Keśava»."
+        },
+        {
+          "t": "p",
+          "text": "_So you’re going to lie there and listen to us sing, are you? You’re supposed to be our leader!_"
+        },
+        {
+          "t": "beat"
+        },
+        {
+          "t": "p",
+          "text": "Whose voice do you think that is?"
+        },
+        {
+          "t": "p",
+          "text": "It belongs to «Āṇḍāḷ», a poet from «Śrīvilliputtūr». In her thirty Tamil songs called the «Tiruppāvai», she has come to live among the cowherd girls of «Kṛṣṇa»’s own village."
+        },
+        {
+          "t": "p",
+          "text": "It’s «Mārgaḻi». The girls have undertaken a vow together, and long before the sun comes up they’re on their way to «Kṛṣṇa»."
+        },
+        {
+          "t": "p",
+          "text": "Only, at house after house, somebody is still in bed."
+        },
+        {
+          "t": "p",
+          "text": "At one door they have news of the buffaloes. The eastern sky is growing pale and the buffaloes are already out nibbling grass."
+        },
+        {
+          "t": "p",
+          "text": "The buffaloes have wandered off in every direction. And the girls? They very nearly did the same."
+        },
+        {
+          "t": "p",
+          "text": "Some of the girls were all for going on ahead. _We stopped them,_ the friends call in. _We came to fetch you._"
+        },
+        {
+          "t": "p",
+          "text": "At another house there are lamps burning all around, incense drifting through the rooms and a girl asleep on a lovely soft bed."
+        },
+        {
+          "t": "p",
+          "text": "Her mother is there. Perhaps they’ll have better luck with her."
+        },
+        {
+          "t": "p",
+          "text": "_Auntie, won’t you wake her? Has somebody put a spell on your daughter to make her sleep like this?_"
+        },
+        {
+          "t": "p",
+          "text": "And then they come to the house of a girl who made a very particular promise."
+        },
+        {
+          "t": "p",
+          "text": "She was going to get up first and wake everybody else."
+        },
+        {
+          "t": "p",
+          "text": "In the pond in her own back garden the red water lilies have opened. The other lilies have folded up their petals. The holy men in their brick-red clothes are on their way to blow the conch at the temple."
+        },
+        {
+          "t": "p",
+          "text": "And who has come to wake whom?"
+        },
+        {
+          "t": "beat"
+        },
+        {
+          "t": "p",
+          "text": "At last we come to a door where you can hear both sides of the conversation."
+        },
+        {
+          "t": "p",
+          "text": "_Little parrot! Are you still asleep?_"
+        },
+        {
+          "t": "p",
+          "text": "_There’s no need to shout so! I’m coming._"
+        },
+        {
+          "t": "p",
+          "text": "_Oh, we know that clever tongue of yours. We’ve known it a good long while._"
+        },
+        {
+          "t": "p",
+          "text": "_You’re the clever ones. Oh, very well, let it be my fault._"
+        },
+        {
+          "t": "p",
+          "text": "_Then hurry up! What are you doing in there that the rest of us don’t have to do?_"
+        },
+        {
+          "t": "p",
+          "text": "_Is everybody there?_"
+        },
+        {
+          "t": "p",
+          "text": "_Yes! Come out and count us._"
+        },
+        {
+          "t": "p",
+          "text": "Now it’s the gate of «Kṛṣṇa»’s own house they stand before. There’s a flag flying above it. They ask the keeper to undo the fastening on the great jewelled doors."
+        },
+        {
+          "t": "p",
+          "text": "They’ve come to sing «Kṛṣṇa» awake."
+        },
+        {
+          "t": "p",
+          "text": "And when they speak to him, we find out what brought them all this way in the small hours of the morning."
+        },
+        {
+          "t": "p",
+          "text": "They’ve been asking for a drum, a parai. But there’s something they want from «Govinda» that no drum can give them."
+        },
+        {
+          "t": "p",
+          "text": "_For seven times seven births, let us belong to you. Let us serve you alone._"
+        },
+        {
+          "t": "p",
+          "text": "Think of the girl who wanted to know if everybody was there."
+        },
+        {
+          "t": "p",
+          "text": "Listen to the little word «Āṇḍāḷ» keeps bringing back, even when she asks for seven times seven births."
+        },
+        {
+          "t": "slow",
+          "text": "Us."
+        }
+      ]
+    }
+  },
+  "close": {
+    "question": "Who would you go back for if your friends were already on their way?",
+    "seed": "There’s joy in making sure a friend gets to come along.",
+    "ifTheyAsk": [
+      {
+        "q": "Did Andal really go from door to door?",
+        "a": "The doors are in her poem. Andal sings as one of the cowherd girls. In the last verse she gives us her own name, Kothai, and her town, Villiputtur."
+      },
+      {
+        "q": "Why ask for a drum?",
+        "a": "The parai is a drum the girls ask for in connection with their vow. In the twenty-ninth song they tell Govinda what they want beyond that day’s observance, to be his and serve him through every birth."
+      }
+    ]
+  }
+}

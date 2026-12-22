@@ -134,7 +134,7 @@ function pickHook() {
 function selectedBody() {
   if (!spec?.blocks?.length) return [];
 
-  const blocks = s.lengths.short.blocks.filter(b => b.t === 'p' || b.t === 'slow');
+  const blocks = (s.lengths.short ?? s.lengths.full).blocks.filter(b => b.t === 'p' || b.t === 'slow');
 
   return spec.blocks.map((sel, i) => {
     const block = blocks[sel.index];

@@ -64,7 +64,7 @@ function englishEdition({ root, id }) {
   else rawHook = canonRow?.hook || story.tease;
   const hook = choose(rawHook, hookSpec, plain, policy.sentenceSeparator);
 
-  const narrative = story.lengths.short.blocks.filter(
+  const narrative = (story.lengths.short ?? story.lengths.full).blocks.filter(
     block => block.t === 'p' || block.t === 'slow'
   );
   const bodies = spec.blocks.map((selector, i) => {
@@ -140,7 +140,7 @@ function localeEdition({ root, id, locale }) {
   )) throw new Error(`${lockKey}: locale is not on the public allowlist`);
 
   const reviewChecks = [
-    localeDoc.review?.nativeReadAloud?.short?.status,
+    localeDoc.review?.nativeReadAloud?.[localeDoc.lengths.short ? 'short' : 'full']?.status,
     localeDoc.review?.languageEditor?.status,
     localeDoc.review?.sourceFidelity?.status
   ];
@@ -154,7 +154,7 @@ function localeEdition({ root, id, locale }) {
   const rawHook = hookSpec.from === 'title' ? localeDoc.title : localeDoc.tease;
   const hook = choose(rawHook, hookSpec, plain, policy.sentenceSeparator);
 
-  const narrative = localeDoc.lengths.short.blocks.filter(
+  const narrative = (localeDoc.lengths.short ?? localeDoc.lengths.full).blocks.filter(
     block => block.t === 'p' || block.t === 'slow'
   );
   const bodies = spec.blocks.map((selector, i) => {

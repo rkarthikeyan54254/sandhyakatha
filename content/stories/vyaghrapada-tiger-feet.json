@@ -1,0 +1,258 @@
+{
+  "id": "vyaghrapada-tiger-feet",
+  "schemaVersion": "1.0",
+  "status": "published",
+  "version": 1,
+  "updated": "2026-12-22",
+  "title": "The Sage Who Asked for Tiger’s Feet",
+  "tease": "A flower has opened high in a tree. Who will reach it first?",
+  "source": {
+    "reviewedBy": "Rama",
+    "reviewedOn": "2026-12-22",
+    "stability": "regional",
+    "corpus": "origin",
+    "tradition": "tamil-shaiva",
+    "work": "Chidambaram temple tradition",
+    "locus": "Thillai, the Ananda Tandava and the eastern gopuram",
+    "traditionNote": "The Chidambaram temple account places the sages’ vision on Thai Poosam. The temple also celebrates Nataraja during Margazhi at Thiruvathirai.",
+    "checkedAgainst": [
+      "Chidambaram Nataraja Temple, https://www.chidambaramnataraja.org/about_temple.html",
+      "H. Krishna Sastri, South-Indian Images of Gods and Goddesses, eastern tower, https://en.wikisource.org/wiki/Page:South-Indian_Images_of_Gods_and_Goddesses.djvu/104"
+    ],
+    "variants": [
+      {
+        "differs": "Which tiger features are described.",
+        "tellings": "The temple story gives the sage a tiger’s feet and eyesight. The eastern tower carving also shows claws on his hands.",
+        "weTell": "The boon as described in the temple story."
+      }
+    ],
+    "sourcing": [
+      {
+        "claim": "The sage gathers flowers before bees visit.",
+        "locus": "Temple account, The Ananda Thaandava"
+      },
+      {
+        "claim": "Tiger feet and sight help him climb before dawn.",
+        "locus": "Temple account, Vyagrapathar"
+      },
+      {
+        "claim": "Adishesha comes as Patanjali and the two sages worship and witness the dance.",
+        "locus": "Temple account, The Ananda Thaandava"
+      },
+      {
+        "claim": "Dancing posture, golden hall and the flower basket on the tower.",
+        "locus": "Temple account, posture and Ponnambalam. Sastri, eastern gopura."
+      }
+    ]
+  },
+  "audience": {
+    "minAge": 6,
+    "sensitivity": [],
+    "gated": false
+  },
+  "values": [
+    "asking for a gift to serve another"
+  ],
+  "themes": [
+    "tamil",
+    "flowers"
+  ],
+  "characters": [
+    {
+      "ref": "Vyāghrapāda",
+      "role": "lead"
+    },
+    {
+      "ref": "Patañjali",
+      "role": "present"
+    },
+    {
+      "ref": "Śiva",
+      "role": "present"
+    }
+  ],
+  "fullOnly": true,
+  "lengths": {
+    "full": {
+      "minutes": 6,
+      "words": 655,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "How early would you have to get up in the morning to beat a bee to a flower?"
+        },
+        {
+          "t": "p",
+          "text": "You could go as soon as you saw the first bit of sun coming through the trees. By then you could see which flowers had opened, and which were still rolled up tight in their buds."
+        },
+        {
+          "t": "p",
+          "text": "There’s just one difficulty. By then a bee could see them too."
+        },
+        {
+          "t": "p",
+          "text": "And a bee can fly."
+        },
+        {
+          "t": "p",
+          "text": "In the forest of «Tillai», where the temple of «Cidambaram» stands today, there lived a sage who wanted to get to the flowers first."
+        },
+        {
+          "t": "p",
+          "text": "He gathered them for «Śiva». Of all the flowers in the forest, the ones he wanted to lay before the «Śiva» linga were those that had just opened, so fresh that no bee had yet dipped into them for nectar."
+        },
+        {
+          "t": "p",
+          "text": "He would have to go out while it was still dark."
+        },
+        {
+          "t": "beat"
+        },
+        {
+          "t": "p",
+          "text": "Have you ever stood under a tree in the dark and looked up?"
+        },
+        {
+          "t": "p",
+          "text": "Where there’s a little bit of sky between the leaves you can make out the shape of a branch. But try finding the place where a flower joins its stalk."
+        },
+        {
+          "t": "p",
+          "text": "And suppose you could see it. How would you get up there?"
+        },
+        {
+          "t": "p",
+          "text": "You’d need feet that could hold fast to the trunk of a tree while you climbed. You’d need to be able to stand on a branch and reach out for a flower without losing your footing."
+        },
+        {
+          "t": "p",
+          "text": "There was a creature with just such feet. And it could see in the dark."
+        },
+        {
+          "t": "p",
+          "text": "The sage prayed to «Śiva» for the feet of a tiger."
+        },
+        {
+          "t": "p",
+          "text": "And for a tiger’s eyesight."
+        },
+        {
+          "t": "p",
+          "text": "«Śiva» granted him both."
+        },
+        {
+          "t": "p",
+          "text": "Now the sage could go into the forest well before dawn. He could see his way up through the branches, climb to where the flowers were opening and pick them for his Lord."
+        },
+        {
+          "t": "p",
+          "text": "By the time the bees came visiting, the sage could have his flowers gathered for worship."
+        },
+        {
+          "t": "p",
+          "text": "And that is how he came to be called «Vyāghrapāda». Say it a little at a time."
+        },
+        {
+          "t": "p",
+          "text": "Vyaghra, a tiger. Pada, a foot."
+        },
+        {
+          "t": "p",
+          "text": "In Tamil they call him Pulikkal Munivar, the sage with the tiger’s feet."
+        },
+        {
+          "t": "beat"
+        },
+        {
+          "t": "p",
+          "text": "Far away from «Tillai», another devotee had heard something wonderful about «Śiva»."
+        },
+        {
+          "t": "p",
+          "text": "You know the great serpent on whose coils Lord «Viṣṇu» rests? His name is «Ādiśeṣa»."
+        },
+        {
+          "t": "p",
+          "text": "What had come to his ears was the news of a dance. «Śiva» had danced for sheer joy, and «Ādiśeṣa» longed to see that dance for himself."
+        },
+        {
+          "t": "p",
+          "text": "He had the Lord’s blessing to go to «Tillai» as a sage called «Patañjali». There, in time, he would see the dance."
+        },
+        {
+          "t": "p",
+          "text": "And who should be in that forest already, gathering flowers in the dark?"
+        },
+        {
+          "t": "p",
+          "text": "«Patañjali» joined «Vyāghrapāda». Together the two sages worshipped «Śiva» in the form of the linga at «Tillai»."
+        },
+        {
+          "t": "p",
+          "text": "Then the day came when «Śiva» danced before them."
+        },
+        {
+          "t": "beat"
+        },
+        {
+          "t": "p",
+          "text": "Look at a picture of «Naṭarāja», Lord of the Dance. Can you find the little drum held up in one hand? On the other side, in another hand, a flame dances too."
+        },
+        {
+          "t": "p",
+          "text": "Look beyond the tips of his fingers. A great ring of fire surrounds the dancer. The whole universe is there in that circle."
+        },
+        {
+          "t": "p",
+          "text": "One palm faces you. It’s the gesture that tells you there’s nothing to fear."
+        },
+        {
+          "t": "p",
+          "text": "Follow the sweep of the arm that crosses his body. Where is that hand pointing?"
+        },
+        {
+          "t": "p",
+          "text": "Down towards a foot."
+        },
+        {
+          "t": "p",
+          "text": "One foot rests firmly on the little figure who stands for ignorance. The other, the one the hand points to, is lifted clear into the air."
+        },
+        {
+          "t": "p",
+          "text": "This is the Ananda Tandavam, the dance of bliss that «Patañjali» had come so far to see."
+        },
+        {
+          "t": "p",
+          "text": "And beside him stood «Vyāghrapāda»."
+        },
+        {
+          "t": "p",
+          "text": "When you go to «Cidambaram», look up at the eastern tower. There’s a carving there of the sage with the tiger’s claws."
+        },
+        {
+          "t": "p",
+          "text": "You can tell what he came to the forest to do, even if nobody tells you his name."
+        },
+        {
+          "t": "slow",
+          "text": "There’s a flower basket on his shoulder."
+        }
+      ]
+    }
+  },
+  "close": {
+    "question": "If you could borrow one gift from an animal, what would you do with it?",
+    "seed": "A gift can help us do something we already love doing for someone else.",
+    "ifTheyAsk": [
+      {
+        "q": "Was there anything wrong with the bees?",
+        "a": "Bees visit flowers for food and help carry pollen from flower to flower. The sage had a particular wish for his offering. He found a way to arrive earlier and left the bees free to go about their work."
+      },
+      {
+        "q": "Can we still see what the sages saw?",
+        "a": "The temple worships Shiva as Nataraja in Chidambaram. His dancing form lets us follow the gesture of his hand to his lifted foot, a sign of refuge. The story tells of the special grace of seeing the Lord himself dance."
+      }
+    ]
+  }
+}
