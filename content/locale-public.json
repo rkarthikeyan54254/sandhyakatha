@@ -718,6 +718,22 @@
     {
       "storyId": "manikkavasakar-vaigai",
       "locale": "ta-IN"
+    },
+    {
+      "storyId": "andal-tiruppavai",
+      "locale": "ta-IN"
+    },
+    {
+      "storyId": "andal-tiruppavai",
+      "locale": "hi-IN"
+    },
+    {
+      "storyId": "vyaghrapada-tiger-feet",
+      "locale": "ta-IN"
+    },
+    {
+      "storyId": "vyaghrapada-tiger-feet",
+      "locale": "hi-IN"
     }
   ],
   "landings": [

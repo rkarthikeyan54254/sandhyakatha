@@ -1650,6 +1650,40 @@
           "file": null
         }
       }
+    },
+    "andal-tiruppavai": {
+      "canonStatus": "published",
+      "storyVersion": 1,
+      "image": {
+        "status": "approved",
+        "type": "illustration",
+        "file": "/media/stories/andal-tiruppavai/hero.webp",
+        "reviewedBy": "Rama",
+        "reviewedOn": "2026-12-22"
+      },
+      "voiceover": {
+        "en": {
+          "status": "not_started",
+          "file": null
+        }
+      }
+    },
+    "vyaghrapada-tiger-feet": {
+      "canonStatus": "published",
+      "storyVersion": 1,
+      "image": {
+        "status": "approved",
+        "type": "illustration",
+        "file": "/media/stories/vyaghrapada-tiger-feet/hero.webp",
+        "reviewedBy": "Rama",
+        "reviewedOn": "2026-12-22"
+      },
+      "voiceover": {
+        "en": {
+          "status": "not_started",
+          "file": null
+        }
+      }
     }
   }
 }

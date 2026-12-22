@@ -4508,5 +4508,143 @@
       "Mena",
       "Menai"
     ]
+  },
+  "Vyāghrapāda": {
+    "id": "vyaghrapada",
+    "native": {
+      "deva": "व्याघ्रपाद",
+      "taml": "வியாக்ரபாதர்"
+    },
+    "say": "VYAA-ghra-paa-da",
+    "kind": "person",
+    "gloss": "The sage who asked for a tiger’s feet to gather flowers for Shiva.",
+    "aliases": [
+      "Vyaghrapada"
+    ],
+    "display": "Vyaghrapada"
+  },
+  "Patañjali": {
+    "id": "patanjali",
+    "native": {
+      "deva": "पतंजलि",
+      "taml": "பதஞ்சலி"
+    },
+    "say": "pa-TAN-ja-li",
+    "kind": "person",
+    "gloss": "The sage who came to Thillai to see Shiva dance.",
+    "aliases": [
+      "Patanjali"
+    ],
+    "display": "Patanjali"
+  },
+  "Ādiśeṣa": {
+    "id": "adishesha",
+    "native": {
+      "deva": "आदिशेष",
+      "taml": "ஆதிசேஷன்"
+    },
+    "say": "AA-di-shay-sha",
+    "kind": "being",
+    "gloss": "The serpent on whose coils Vishnu rests.",
+    "aliases": [
+      "Adishesha"
+    ],
+    "display": "Adishesha"
+  },
+  "Naṭarāja": {
+    "id": "nataraja",
+    "native": {
+      "deva": "नटराज",
+      "taml": "நடராசர்"
+    },
+    "say": "na-ta-RAA-ja",
+    "kind": "being",
+    "gloss": "Shiva as Lord of the Dance.",
+    "aliases": [
+      "Nataraja"
+    ],
+    "display": "Nataraja"
+  },
+  "Tillai": {
+    "id": "thillai",
+    "native": {
+      "deva": "तिल्लै",
+      "taml": "தில்லை"
+    },
+    "say": "THIL-lai",
+    "kind": "place",
+    "gloss": "The forest where the sages worshipped Shiva.",
+    "aliases": [
+      "Thillai"
+    ],
+    "display": "Thillai"
+  },
+  "Cidambaram": {
+    "id": "chidambaram",
+    "native": {
+      "deva": "चिदंबरम",
+      "taml": "சிதம்பரம்"
+    },
+    "say": "chi-DAM-ba-ram",
+    "kind": "place",
+    "gloss": "The Tamil temple town where Nataraja dances.",
+    "aliases": [
+      "Chidambaram"
+    ],
+    "display": "Chidambaram"
+  },
+  "Tiruppāvai": {
+    "id": "tiruppavai",
+    "native": {
+      "deva": "तिरुप्पावै",
+      "taml": "திருப்பாவை"
+    },
+    "say": "ti-rup-PAA-vai",
+    "kind": "term",
+    "gloss": "Andal’s thirty Tamil songs of the cowherd girls’ vow.",
+    "aliases": [
+      "Tiruppavai"
+    ],
+    "display": "Tiruppavai"
+  },
+  "Mārgaḻi": {
+    "id": "margazhi",
+    "native": {
+      "deva": "मार्गज़ि",
+      "taml": "மார்கழி"
+    },
+    "say": "MAAR-ga-zhi",
+    "kind": "term",
+    "gloss": "The Tamil month when families sing the Tiruppavai.",
+    "aliases": [
+      "Margazhi"
+    ],
+    "display": "Margazhi"
+  },
+  "Keśava": {
+    "id": "kesava",
+    "native": {
+      "deva": "केशव",
+      "taml": "கேசவன்"
+    },
+    "say": "KAY-sha-va",
+    "kind": "being",
+    "gloss": "A name of Krishna.",
+    "aliases": [
+      "Kesava"
+    ],
+    "display": "Kesava"
+  },
+  "Govinda": {
+    "id": "govinda",
+    "native": {
+      "deva": "गोविंद",
+      "taml": "கோவிந்தா"
+    },
+    "say": "go-VIN-da",
+    "kind": "being",
+    "gloss": "A name the cowherd girls call Krishna.",
+    "aliases": [],
+    "display": "Govinda"
   }
 }

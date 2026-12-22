@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-22",
   "locales": {
     "hi-IN/abhimanyu-spiral": {
       "sourceVersion": 2,
@@ -20,6 +20,11 @@
       "sourceVersion": 2,
       "status": "approved",
       "hash": "55bab24f81d3209e"
+    },
+    "hi-IN/andal-tiruppavai": {
+      "sourceVersion": 1,
+      "status": "approved",
+      "hash": "3872d9f2139c692b"
     },
     "hi-IN/annapurna-bhiksha": {
       "sourceVersion": 3,
@@ -471,6 +476,11 @@
       "status": "approved",
       "hash": "d764f6b51d6a0cb8"
     },
+    "hi-IN/vyaghrapada-tiger-feet": {
+      "sourceVersion": 1,
+      "status": "approved",
+      "hash": "99367a7b4a2dea0a"
+    },
     "hi-IN/yaksha-lake": {
       "sourceVersion": 3,
       "status": "approved",
@@ -500,6 +510,11 @@
       "sourceVersion": 2,
       "status": "approved",
       "hash": "009490bed321bc14"
+    },
+    "ta-IN/andal-tiruppavai": {
+      "sourceVersion": 1,
+      "status": "approved",
+      "hash": "7ce1ded75c72a2dd"
     },
     "ta-IN/annapurna-bhiksha": {
       "sourceVersion": 3,
@@ -950,6 +965,11 @@
       "sourceVersion": 2,
       "status": "approved",
       "hash": "bb08e7593e6d249b"
+    },
+    "ta-IN/vyaghrapada-tiger-feet": {
+      "sourceVersion": 1,
+      "status": "approved",
+      "hash": "4ac6c29253f1b9d2"
     },
     "ta-IN/yaksha-lake": {
       "sourceVersion": 3,

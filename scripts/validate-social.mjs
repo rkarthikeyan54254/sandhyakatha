@@ -27,7 +27,7 @@ const published = canon.filter(c => c.status === 'published');
 
 const errors = [];
 const err = (id, msg) => errors.push(`${id}: ${msg}`);
-const narrativeBlocks = s => s.lengths.short.blocks.filter(b => b.t === 'p' || b.t === 'slow');
+const narrativeBlocks = s => (s.lengths.short ?? s.lengths.full).blocks.filter(b => b.t === 'p' || b.t === 'slow');
 
 for (const c of published) {
   const cfg = entries[c.id]?.reel;
