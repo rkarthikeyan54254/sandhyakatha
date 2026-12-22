@@ -19,5 +19,47 @@
     "src": "/media/narration/hanuman-tail/ta-full-96541b1c312a.mp3",
     "seconds": 170,
     "script": "218c6b689704e7ea946cfb16a67cb9e6930ecf7024b301bbc8081e4805e02efb"
+  },
+  {
+    "id": "ganesha-circles",
+    "lang": "en",
+    "src": "/media/narration/ganesha-circles/en-full-caa2261fc0c8.mp3",
+    "seconds": 181,
+    "script": "e5f75f046685f849e57a4e6c0c9a622d9cbd1d0b5f8777af95b826bd85c81973"
+  },
+  {
+    "id": "ganesha-circles",
+    "lang": "hi",
+    "src": "/media/narration/ganesha-circles/hi-full-bad90f5d70b6.mp3",
+    "seconds": 170,
+    "script": "4b0b1b0557a6b7f909db5442f400c75e153c4730d28e5aa90cfe3146b08db799"
+  },
+  {
+    "id": "ganesha-circles",
+    "lang": "ta",
+    "src": "/media/narration/ganesha-circles/ta-full-d4ecdb38e47f.mp3",
+    "seconds": 173,
+    "script": "c4cddb2a99c7680e9e2c23fb02c3278a48b83f79d315c6b710abe525749fd608"
+  },
+  {
+    "id": "hanuman-ring-sita",
+    "lang": "en",
+    "src": "/media/narration/hanuman-ring-sita/en-full-95d476e9f7d9.mp3",
+    "seconds": 218,
+    "script": "fc790b7592a8339ee8337f96f0dd8972079860134d4f4e6a461ecdaefbbc5d5d"
+  },
+  {
+    "id": "hanuman-ring-sita",
+    "lang": "hi",
+    "src": "/media/narration/hanuman-ring-sita/hi-full-de601063d482.mp3",
+    "seconds": 164,
+    "script": "de6c7c9143963193f668565daeb5bf0c1b2ecc2e15f7929e943258c50033030f"
+  },
+  {
+    "id": "hanuman-ring-sita",
+    "lang": "ta",
+    "src": "/media/narration/hanuman-ring-sita/ta-full-e90054df42c0.mp3",
+    "seconds": 168,
+    "script": "6758949698171035ff6ae4697c7733513f8bed5d733973042ece1a757c635ddf"
   }
 ]
