@@ -56,6 +56,10 @@ class StoryAudio extends HTMLElement {
       root.querySelector('path').setAttribute('d', audio.paused ? 'M6 3L21 12 6 21Z' : 'M5 4h5v16H5zM14 4h5v16h-5z');
     };
     update();
+    // Keep the storytelling pace on initial load and after a retry.
+    audio.defaultPlaybackRate = 0.9;
+    audio.playbackRate = audio.defaultPlaybackRate;
+    audio.preservesPitch = true;
     audio.src = this.dataset.src;
     audio.onplay = audio.onpause = audio.onended = update;
     audio.ontimeupdate = () => showTime(audio.currentTime);
